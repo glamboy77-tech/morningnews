@@ -1,0 +1,361 @@
+{
+  "timestamp": "2026-11-29T06:01:31.650867",
+  "date": "20261129",
+  "data": [
+    {
+      "keyword": "임금교섭",
+      "reason": "포스코 파업 및 합의",
+      "score": 16.7,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "‘창사 첫 파업’ 포스코, 5개월 진통 끝 임금 교섭 타결… 기본급 2.6% 인상",
+        "‘창사 첫 파업’ 포스코, 5개월 진통 끝 임금 교섭 타결… 기본급 2.6% 인상"
+      ],
+      "representative_article": {
+        "title": "‘창사 첫 파업’ 포스코, 5개월 진통 끝 임금 교섭 타결… 기본급 2.6% 인상",
+        "link": "https://www.chosun.com/economy/money/2026/11/28/37V5JR24OBDUDHH5L3N6FBUEEI/",
+        "source": "조선일보-경제",
+        "published_dt": "2026-11-28 18:01:03",
+        "match_score": 16.7
+      },
+      "related_articles": [
+        {
+          "title": "‘창사 첫 파업’ 포스코, 5개월 진통 끝 임금 교섭 타결… 기본급 2.6% 인상",
+          "link": "https://www.chosun.com/economy/money/2026/11/28/37V5JR24OBDUDHH5L3N6FBUEEI/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-11-28 18:01:03",
+          "match_score": 16.7
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "AI 데이터센터",
+      "reason": "정부 메가프로젝트 GW급 착공",
+      "score": 46.8,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽"
+      ],
+      "representative_article": {
+        "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+        "source": "AI타임스",
+        "published_dt": "2026-11-29 08:05:00",
+        "match_score": 46.8
+      },
+      "related_articles": [
+        {
+          "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+          "source": "AI타임스",
+          "published_dt": "2026-11-29 08:05:00",
+          "match_score": 46.8
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체 관세",
+      "reason": "삼성·SK 리스크 재부상",
+      "score": 37.23,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'"
+      ],
+      "representative_article": {
+        "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+        "link": "https://www.yna.co.kr/view/AKR20261128000200003",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-11-29 05:31:20",
+        "match_score": 37.23
+      },
+      "related_articles": [
+        {
+          "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+          "link": "https://www.yna.co.kr/view/AKR20261128000200003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-11-29 05:31:20",
+          "match_score": 37.23
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "앞두고",
+      "score": 20.7,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "정치",
+        "테크"
+      ],
+      "sample_titles": [
+        "또 사과? 장외집회 개최?…국힘, 계엄사태 2년 앞두고 혼란·고심",
+        "“내 아내는 9만5천원 받고 나는 왜 5만원?”…실손 세대 따라 보험금 달랐다",
+        "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "또 사과? 장외집회 개최?…국힘, 계엄사태 2년 앞두고 혼란·고심",
+        "link": "https://www.yna.co.kr/view/AKR20261128050000001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-11-29 05:00:00",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "또 사과? 장외집회 개최?…국힘, 계엄사태 2년 앞두고 혼란·고심",
+          "link": "https://www.yna.co.kr/view/AKR20261128050000001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 05:00:00",
+          "match_score": 38.67
+        },
+        {
+          "title": "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVJXclBmT3NBY3JFYkdzVlA2OEhCQTlibWR1RXR0R1pUa2dKWkp2RC01VVhwakpxVHFLdlo5VDUyM1lqcktwWTBYX1lUTGZpdGh4OGlPV0VRRVJEQW96R2hCZ2xzTzJTSVUzV1FzNTNxSnJGQWZMZTlMSFU1d0lZUEhYYmN4REJwcmpLcHZ5Yw?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-11-23 09:00:02",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대한민국",
+      "score": 15.8,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "기업/산업",
+        "테크"
+      ],
+      "sample_titles": [
+        "부산 디자인기업 2곳, 대한민국 디자인대상 산업포장",
+        "누리호 4차 발사 성공, 대한민국 민간 우주시대의 문을 열다 - 사이언스타임즈"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "부산 디자인기업 2곳, 대한민국 디자인대상 산업포장",
+        "link": "https://www.yna.co.kr/view/AKR20261127107100051",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-11-28 09:02:01",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "부산 디자인기업 2곳, 대한민국 디자인대상 산업포장",
+          "link": "https://www.yna.co.kr/view/AKR20261127107100051",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-11-28 09:02:01",
+          "match_score": 37.67
+        },
+        {
+          "title": "누리호 4차 발사 성공, 대한민국 민간 우주시대의 문을 열다 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13c3JsUzUzLU9YQjNVT1Q4RjJnSTRZazZiWktLS1JrMTdkS3Z1Q19QTGdzS1I1akFSV0tlamdvWkdTRXpiUXhKZ0dnUE9FX1NDVkRDOUlPd1U?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2025-11-28 17:00:00",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "경험을",
+      "score": 15.0,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "기업/산업",
+        "테크"
+      ],
+      "sample_titles": [
+        "[게임위드인] 'GTA 6'가 몰입의 경험을 만들어낸 비법은",
+        "AI에 아기의 1,000일 경험을 학습시켰다 - 사이언스타임즈"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "AI에 아기의 1,000일 경험을 학습시켰다 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJkZVo2RHJ5aFJhMGtDTnJxVmRHVTNIcFFwaXc0X2JCaW1UcWQ4M3V4OE9WOURQc19aX0N3RmRZSmFfcjlCQ2puRHh0ZVE4R3l1LVRZRFNKbEs3YS1CU2g0MGtMam9SWXh6MDkyTWhRTzc1bXBNbEFjYWJJZlVLMEpmTjc5bTAyM19nNGktdw?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-11-26 09:08:11",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "AI에 아기의 1,000일 경험을 학습시켰다 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJkZVo2RHJ5aFJhMGtDTnJxVmRHVTNIcFFwaXc0X2JCaW1UcWQ4M3V4OE9WOURQc19aX0N3RmRZSmFfcjlCQ2puRHh0ZVE4R3l1LVRZRFNKbEs3YS1CU2g0MGtMam9SWXh6MDkyTWhRTzc1bXBNbEFjYWJJZlVLMEpmTjc5bTAyM19nNGktdw?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-11-26 09:08:11",
+          "match_score": 37.34
+        },
+        {
+          "title": "[게임위드인] 'GTA 6'가 몰입의 경험을 만들어낸 비법은",
+          "link": "https://www.yna.co.kr/view/AKR20261127158200017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-11-28 11:00:00",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "스페인",
+      "score": 13.7,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "임대료 규제, 주택난의 해결책일까 원인일까…스페인의 교훈[딥다이브]",
+        "스페인 총선 D-1…산체스 8년 집권 연장 vs 보수 페이호 정권교체"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "임대료 규제, 주택난의 해결책일까 원인일까…스페인의 교훈[딥다이브]",
+        "link": "https://www.donga.com/news/Economy/article/all/20261127/135103081/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-11-28 10:00:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "임대료 규제, 주택난의 해결책일까 원인일까…스페인의 교훈[딥다이브]",
+          "link": "https://www.donga.com/news/Economy/article/all/20261127/135103081/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-28 10:00:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "스페인 총선 D-1…산체스 8년 집권 연장 vs 보수 페이호 정권교체",
+          "link": "https://www.donga.com/news/Inter/article/all/20261128/135106874/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-28 08:41:28",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "러시아",
+      "score": 10.7,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "러 캄차카서 규모 6.7 지진…“인명·재산 피해 가능성 낮아”",
+        "“우크라가 러시아 땅이라면 러시아는 몽골 땅”"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "“우크라가 러시아 땅이라면 러시아는 몽골 땅”",
+        "link": "https://www.donga.com/news/Inter/article/all/20261128/135106907/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-11-28 08:59:15",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "“우크라가 러시아 땅이라면 러시아는 몽골 땅”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261128/135106907/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-28 08:59:15",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "주민들",
+      "score": 10.7,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "도로 쏟아진 숯 10t에 망연자실 운전자…인근 주민들 달려오더니",
+        "이스라엘 공영방송 “이스라엘軍, 팔레스타인 주민 인간 방패 삼아” 파장"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "도로 쏟아진 숯 10t에 망연자실 운전자…인근 주민들 달려오더니",
+        "link": "https://www.donga.com/news/Inter/article/all/20261128/135107429/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-11-28 14:30:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "도로 쏟아진 숯 10t에 망연자실 운전자…인근 주민들 달려오더니",
+          "link": "https://www.donga.com/news/Inter/article/all/20261128/135107429/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-28 14:30:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "산체스",
+      "score": 10.7,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "임대료 규제, 주택난의 해결책일까 원인일까…스페인의 교훈[딥다이브]",
+        "스페인 총선 D-1…산체스 8년 집권 연장 vs 보수 페이호 정권교체"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "스페인 총선 D-1…산체스 8년 집권 연장 vs 보수 페이호 정권교체",
+        "link": "https://www.donga.com/news/Inter/article/all/20261128/135106874/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-11-28 08:41:28",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "스페인 총선 D-1…산체스 8년 집권 연장 vs 보수 페이호 정권교체",
+          "link": "https://www.donga.com/news/Inter/article/all/20261128/135106874/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-28 08:41:28",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
