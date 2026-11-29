@@ -1,0 +1,372 @@
+{
+  "timestamp": "2026-11-30T06:01:47.217221",
+  "date": "20261130",
+  "data": [
+    {
+      "keyword": "조작제명",
+      "reason": "한동훈 법무장관의 무효 소송 진행",
+      "score": 33.27,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "한동훈 \"조작제명 바로잡겠다\"…10개월 만에 제명 무효 소송(종합2보)",
+        "한동훈 \"조작제명 바로잡겠다…내주 무효소송·가처분 신청\""
+      ],
+      "representative_article": {
+        "title": "한동훈 \"조작제명 바로잡겠다\"…10개월 만에 제명 무효 소송(종합2보)",
+        "link": "https://www.yna.co.kr/view/AKR20261129034652001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-11-29 20:36:25",
+        "match_score": 33.27
+      },
+      "related_articles": [
+        {
+          "title": "한동훈 \"조작제명 바로잡겠다\"…10개월 만에 제명 무효 소송(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261129034652001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 20:36:25",
+          "match_score": 33.27
+        },
+        {
+          "title": "한동훈 \"조작제명 바로잡겠다…내주 무효소송·가처분 신청\"",
+          "link": "https://www.yna.co.kr/view/AKR20261129034600001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 14:46:38",
+          "match_score": 33.27
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 39.6,
+      "article_count": 8,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "재건축 앞둔 강남 아파트 또 참변…“은마 화재 때도 설마 했는데” - 한겨레",
+        "2028년 ‘절벽’ 지나 2030년대 입주 몰린다 … 향후 20년 서울 공급 대해부 [손품100]",
+        "강남 고가단지 '줄하락' … 3년10개월 만에 최대폭"
+      ],
+      "llm_candidate": false,
+      "rank": 2,
+      "representative_article": {
+        "title": "재건축 앞둔 강남 아파트 또 참변…“은마 화재 때도 설마 했는데” - 한겨레",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mbGdScUZwRGNjRnBJcDctMi1TUTlmbjZsSVV0bE9BclhtUmJXUG5mX2FSbkdXVEZBeGNjcHpXbXZLRGc4MzdmSDhFMjk2ODBrblp6Ty14VThmVUkwVkZaUkpkYzNPN3BMdFBKUER1aUR5UQ?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-11-30 00:45:00",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "재건축 앞둔 강남 아파트 또 참변…“은마 화재 때도 설마 했는데” - 한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mbGdScUZwRGNjRnBJcDctMi1TUTlmbjZsSVV0bE9BclhtUmJXUG5mX2FSbkdXVEZBeGNjcHpXbXZLRGc4MzdmSDhFMjk2ODBrblp6Ty14VThmVUkwVkZaUkpkYzNPN3BMdFBKUER1aUR5UQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-11-30 00:45:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "“불패라던 강남 고가 아파트, 줄줄이 꺾였다”…KB 상위 50곳 1.06% 하락",
+          "link": "https://www.mk.co.kr/news/realestate/12220914",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-11-29 14:34:31",
+          "match_score": 37.49
+        },
+        {
+          "title": "“서울 자가 꿈깨자”…서울 거주자의 경기 아파트 매수 4년새 최대",
+          "link": "https://www.mk.co.kr/news/realestate/12220895",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-11-29 14:02:52",
+          "match_score": 37.49
+        },
+        {
+          "title": "재초환 부담·기부채납 의무 없어… 다시 주목받는 아파트 리모델링",
+          "link": "https://www.chosun.com/economy/real_estate/2026/11/30/VFDW457XV5D6BDC2MWACXZ7Y5U/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-11-30 00:33:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 38.3,
+      "article_count": 5,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "김민석, 천안서 반도체 소부장 기업 간담회 개최",
+        "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\"",
+        "김민석, 천안서 반도체 소부장 기업 간담회 개최"
+      ],
+      "llm_candidate": false,
+      "rank": 3,
+      "representative_article": {
+        "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최",
+        "link": "https://www.yna.co.kr/view/AKR20261129040500001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-11-30 05:00:03",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최",
+          "link": "https://www.yna.co.kr/view/AKR20261129040500001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-30 05:00:03",
+          "match_score": 38.67
+        },
+        {
+          "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\"",
+          "link": "https://www.yna.co.kr/view/AKR20261127144900002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-11-29 12:00:08",
+          "match_score": 37.83
+        },
+        {
+          "title": "AI 반도체 호황, 금융이 변수 - 광주드림",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zS3QzTGduSzIzeWVTSFhaaEJDR2tHOFo4NEdpc0xDZWp2ZS1PLWV1RlMyRjJ5azB0bE9PTTB4V3dOdGREVjZJWUI3T0FfVTdZbUo1ZU1XUEc0cFdsU2lJcmlCVHZpQjdvQ3c?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-11-30 00:00:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "‘반도체 초과이익’ 576조원 어디로?… 올해 소비로 갈 몫은 1%뿐",
+          "link": "https://www.chosun.com/economy/economy_general/2026/11/30/KPTRDDABYFHCDL5SLJNVUZOZEU/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-11-30 00:31:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "러시아",
+      "score": 16.3,
+      "article_count": 4,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "‘재무장’ 나선 獨, 내년 국방비 사상최대 1097억 유로",
+        "이란, 머스크의 스타링크 활용해 미군 공격했다",
+        "푸틴 “우크라는 러시아 땅”에… 최측근의 반론[지금, 이 사람]"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "푸틴 “우크라는 러시아 땅”에… 최측근의 반론[지금, 이 사람]",
+        "link": "https://www.donga.com/news/Inter/article/all/20261129/135111653/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-11-30 04:30:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "푸틴 “우크라는 러시아 땅”에… 최측근의 반론[지금, 이 사람]",
+          "link": "https://www.donga.com/news/Inter/article/all/20261129/135111653/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-30 04:30:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대한민국",
+      "score": 20.7,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "정치",
+        "테크"
+      ],
+      "sample_titles": [
+        "이낙연, 울산 찾아 '더 나은 대한민국' 주제 특강",
+        "진옥동 신한금융 회장에 '사회연대경제 발전' 대통령 표창",
+        "누리호 4차 발사 성공, 대한민국 민간 우주시대의 문을 열다 - 사이언스타임즈"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "이낙연, 울산 찾아 '더 나은 대한민국' 주제 특강",
+        "link": "https://www.yna.co.kr/view/AKR20261129041900057",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-11-29 16:46:53",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "이낙연, 울산 찾아 '더 나은 대한민국' 주제 특강",
+          "link": "https://www.yna.co.kr/view/AKR20261129041900057",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 16:46:53",
+          "match_score": 38.67
+        },
+        {
+          "title": "누리호 4차 발사 성공, 대한민국 민간 우주시대의 문을 열다 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13c3JsUzUzLU9YQjNVT1Q4RjJnSTRZazZiWktLS1JrMTdkS3Z1Q19QTGdzS1I1akFSV0tlamdvWkdTRXpiUXhKZ0dnUE9FX1NDVkRDOUlPd1U?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2025-11-28 17:00:00",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "앞두고",
+      "score": 17.7,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "정치",
+        "테크"
+      ],
+      "sample_titles": [
+        "趙의장 \"예산안, 법정시한 내 합의 처리해야…여야 독려할 것\"",
+        "타이베이 지킨 국민당, 타이중 탈환 민진당… 대만 대선앞 복잡해진 셈법",
+        "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVJXclBmT3NBY3JFYkdzVlA2OEhCQTlibWR1RXR0R1pUa2dKWkp2RC01VVhwakpxVHFLdlo5VDUyM1lqcktwWTBYX1lUTGZpdGh4OGlPV0VRRVJEQW96R2hCZ2xzTzJTSVUzV1FzNTNxSnJGQWZMZTlMSFU1d0lZUEhYYmN4REJwcmpLcHZ5Yw?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-11-23 09:00:02",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVJXclBmT3NBY3JFYkdzVlA2OEhCQTlibWR1RXR0R1pUa2dKWkp2RC01VVhwakpxVHFLdlo5VDUyM1lqcktwWTBYX1lUTGZpdGh4OGlPV0VRRVJEQW96R2hCZ2xzTzJTSVUzV1FzNTNxSnJGQWZMZTlMSFU1d0lZUEhYYmN4REJwcmpLcHZ5Yw?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-11-23 09:00:02",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "디지털",
+      "score": 17.7,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "대형병원, AI 통합 플랫폼 경쟁…가상병원 가동·연동 규격 확정",
+        "미래형 디지털 주거환경 구현… 분양가 상한제 적용 주목 - 한국일보",
+        "콜로세움 앞에서 “여성 폭력 추방”"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "미래형 디지털 주거환경 구현… 분양가 상한제 적용 주목 - 한국일보",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VcnFNOXFmOG5TMVdqUjJaZkUwOWxvaDBjcmM3bnhraEViTWpRaDY4THcyZFRVeVRBRHdDdUJGVVZvTk1Jb0FqQUk4V3ZYREg2MlZmUFM3QkE1UUQ3ZC1RbzRoVW5EamllMlhfOTZ0Z1FJT1Qyc3hB0gFzQVVfeXFMT3RLT09HV0o1ZFlHTU5CUUxpMnBCM0VzTUxsVl9la1pkRVFmMjhJYlp0ZDF0SkFyQlN4LXdEU1ZTNVExVzdEZ29zOWh6LU5nY3hYT05yZlBHMjhNbVotV3FsN1JmNjdXMWNpR2NSemV6WmF3OA?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-11-30 05:10:00",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "미래형 디지털 주거환경 구현… 분양가 상한제 적용 주목 - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VcnFNOXFmOG5TMVdqUjJaZkUwOWxvaDBjcmM3bnhraEViTWpRaDY4THcyZFRVeVRBRHdDdUJGVVZvTk1Jb0FqQUk4V3ZYREg2MlZmUFM3QkE1UUQ3ZC1RbzRoVW5EamllMlhfOTZ0Z1FJT1Qyc3hB0gFzQVVfeXFMT3RLT09HV0o1ZFlHTU5CUUxpMnBCM0VzTUxsVl9la1pkRVFmMjhJYlp0ZDF0SkFyQlN4LXdEU1ZTNVExVzdEZ29zOWh6LU5nY3hYT05yZlBHMjhNbVotV3FsN1JmNjdXMWNpR2NSemV6WmF3OA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-11-30 05:10:00",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "score": 16.9,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+        "코스피 급락에 실적 직격탄… 저축銀 3분기 순익 70% 뚝",
+        "韓 개미 10명 중 7명 돈 잃었는데…“1년 뒤엔 오른다” 반등 기대감 여전"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "코스피 급락에 실적 직격탄… 저축銀 3분기 순익 70% 뚝",
+        "link": "https://www.mk.co.kr/news/economy/12221096",
+        "source": "매일경제-경제",
+        "published_dt": "2026-11-29 17:16:12",
+        "match_score": 28.66
+      },
+      "related_articles": [
+        {
+          "title": "코스피 급락에 실적 직격탄… 저축銀 3분기 순익 70% 뚝",
+          "link": "https://www.mk.co.kr/news/economy/12221096",
+          "source": "매일경제-경제",
+          "published_dt": "2026-11-29 17:16:12",
+          "match_score": 28.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "현대차그룹",
+      "score": 17.3,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "GPU·미래 모빌리티 지원…국민성장펀드 4.3조 승인",
+        "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+        "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "현대차그룹, 미국 모하비 사막서 지구 883바퀴 달리며 테스트",
+        "link": "https://www.yna.co.kr/view/AKR20261129019600003",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-11-29 10:00:28",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "현대차그룹, 미국 모하비 사막서 지구 883바퀴 달리며 테스트",
+          "link": "https://www.yna.co.kr/view/AKR20261129019600003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-11-29 10:00:28",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}

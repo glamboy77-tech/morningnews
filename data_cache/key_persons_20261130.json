@@ -1,0 +1,316 @@
+{
+  "timestamp": "2026-11-30T06:01:40.426819",
+  "date": "20261130",
+  "data": {
+    "이재명": {
+      "articles": [
+        {
+          "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261129041351001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 17:53:16",
+          "description": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 29일 주택시장 동향과 관련해 &quot;핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112906430001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": [
+            {
+              "source": "연합뉴스-정치",
+              "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+              "link": "https://www.yna.co.kr/view/AKR20261129041300001"
+            },
+            {
+              "source": "연합뉴스-정치",
+              "title": "[속보] 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
+              "link": "https://www.yna.co.kr/view/AKR20261129041400001"
+            },
+            {
+              "source": "매일경제-부동산",
+              "title": "[속보] 李대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
+              "link": "https://www.mk.co.kr/news/politics/12221054"
+            }
+          ]
+        },
+        {
+          "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
+          "link": "https://www.yna.co.kr/view/AKR20261129045900001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 17:43:48",
+          "description": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 29일 김정은 북한 국무위원장의 방중이 임박했다는 관측이 나오는 데 대해 &quot;가능성은 있지만 확...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112906440001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "정상/외교",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "李 “난 동맹파이자 자주파… 北 핵전력은 최후 방어용”",
+          "link": "https://www.chosun.com/politics/diplomacy-defense/2026/11/30/LI75HRW3XVBRVD5TCRISQ7CRHE/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-11-30 00:44:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/EBGGGS3EQ5CMTPBYQEIYAJ32GU.jpg?auth=3e41567c92f839ae718415934c556246975374dfa5b96eb72e2c0fceea97bcd7&smart=true&width=1600&height=900",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "정상/외교",
+          "is_representative": false,
+          "related_full_sources": [
+            {
+              "source": "조선일보-정치",
+              "title": "李 “난 동맹파이자 자주파... 北 핵전력은 최후 방어용”",
+              "link": "https://www.chosun.com/politics/politics_general/2026/11/29/Y7JIK6MIFFC6LFCND5UH6CC3SE/"
+            }
+          ]
+        },
+        {
+          "title": "李대통령 “핵심지 집값 수십억씩 떨어져”",
+          "link": "https://www.chosun.com/politics/politics_general/2026/11/30/3ZQCHJU5INGUBMHZZ7XHXC4ZHI/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-11-30 00:45:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "李 “난 동맹파이자 자주파... 北 핵전력은 최후 방어용”",
+          "link": "https://www.chosun.com/politics/politics_general/2026/11/29/Y7JIK6MIFFC6LFCND5UH6CC3SE/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-11-29 21:09:41",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/GTS3S57S2RAXDA4DQ2KQZVKX6Q.JPG?auth=bd4b6c0f4d4e1e6a4a4792d10e27930233cc8d6ead4dad1d8fde3ba4124e84ad&smart=true&width=5639&height=3172",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "李 “기업보다 정부 역할 더 커...정치적 운명 걸고 호남팹 조성”",
+          "link": "https://www.chosun.com/politics/politics_general/2026/11/29/BS53VVZTO5ARZANQAGN4EFZCAY/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-11-29 20:11:57",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/3WEP6QO5MFH2PIFLISTX56B4KU.JPG?auth=5b9ba181c4385190cf518fe26566978bf2f1cdea0ef1ff0c9ac8391dfefbd8d9&smart=true&width=5014&height=2820",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "李 “난 백돌이... 트럼프와 골프, 쉬운 일정 아냐”",
+          "link": "https://www.chosun.com/politics/blue_house/2026/11/29/UDNMG7W3TBG4LPENG5AK4BE4YI/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-11-29 17:36:34",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/RWLUIZT7TFH2PPKU7ATDXI47ZY.JPG?auth=406c47ff44d81219d35e943b9b5b90db6651da0b34f6274bf9059ede4707915f&smart=true&width=5625&height=3164",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "임광현 \"李대통령, 자본시장대전환위 공동위원장안 단박에 '노'\"",
+          "link": "https://www.yna.co.kr/view/AKR20261129016600001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 09:43:09",
+          "description": "(서울=연합뉴스) 설승은 기자 = 임광현 대통령 비서실장은 29일 김용범 메리츠지주 부회장을 필두로 해 민간위원으로만 구성된 자본시장 대전환 위...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/23/PYH2026112313850001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "李대통령 \"자본시장委에 전권 부여 …'빈말' 안한다\"",
+          "link": "https://www.mk.co.kr/news/economy/12221115",
+          "source": "매일경제-경제",
+          "published_dt": "2026-11-29 17:20:00",
+          "description": "이재명 대통령이 '자본시장 대전환위원회(가칭)' 출범 과정을 공개하며 위원장에 선임된 김용범 메리츠금융지주 부회장에게 힘을 실어줬다. \n이 대통령은 29일 춘추관 기자간담회에서 \"..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/30100041/",
+          "image_url": "",
+          "source_type": "economy",
+          "source_weight": 1.2,
+          "source_badge": "경제",
+          "priority_score": 2,
+          "related_full_sources": []
+        }
+      ],
+      "count": 9,
+      "role": "한국 대통령"
+    },
+    "김정은": {
+      "articles": [
+        {
+          "title": "李대통령 \"김정은 방중 가능성 있지만 확정 아냐…담담히 대응\"",
+          "link": "https://www.yna.co.kr/view/AKR20261129045900001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 17:43:48",
+          "description": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 29일 김정은 북한 국무위원장의 방중이 임박했다는 관측이 나오는 데 대해 &quot;가능성은 있지만 확...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112906440001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "정상/외교",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "김정은-시진핑 초밀착… 올해 두번째 회담 임박",
+          "link": "https://www.donga.com/news/Politics/article/all/20261130/135111948/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-30 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112117.1.jpg\" vspace=\"10\" />김정은 북한 국무위원장이 곧 중국을 방문해 시진핑(習近平) 중국 국가주석과 만날 것으로 알려졌다. 시 주석의 6월 국빈 방북에 이은 김 위원장의 당일치기 방중 한 달 만에 두 번째 방중으로 북-중이 이례적인 밀착에 나서는 것이다. 정부 소식통은 29일 “북-중 간 김 위원장 방중에 대한 논의가 있었던 것으로 안다”며 “조만간 김 위원장의 이동 가능성이 있다”고 말했다. 이달 중순에는 비공개로 북한 측 인사들이 방중한 것으로 전해졌다. 김 위원장 방중을 준비하는 차원일 가능성이 높다는 분석이다. 실제로 이날 북-중 접경지에서는 김 위원장의 방중 준비 정황이 곳곳에서 포착됐다. 북한 신의주와 연결되는 압록강철교 바로 앞에 위치한 중국 단둥의 중롄 호텔은 이날 동아일보에 “다음 달 4일까지 전체 객실 예약이 불가능하다”고 밝혔다. 북-중 연결 열차가 다니는 철로 주변에는 28일 가림막이 설치됐다가 29일 오후 철거됐다. 김 위원장이 지난해 9월 중국 전승절 행사에 참석하러 전용 열차를",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112117.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        },
+        {
+          "title": "김정은 방중 임박했나…단둥 호텔 “12월 4일까지 예약 안 받아”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261129/135109058/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-29 13:24:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109166.1.jpg\" vspace=\"10\" />김정은 북한 국무위원장이 조만간 중국을 방문할 것이라는 전망이 나오는 가운데 북중을 잇는 철교 앞 호텔이 일반 투숙객의 예약을 받지 않고 있는 것으로 확인됐다. 김 위원장의 방중이 임박했다는 평가가 나오고 있다.북중 접경지역인 중국 랴오닝성 단둥 중롄호텔 관계자는 29일 본보에 “단체 예약이 잡혀 있어서 다음달 4일까지는 전체 객실 예약이 불가능하다”고 밝혔다. 중국의 호텔 예약 플랫폼에서도 이날부터 다음 달 4일까지 해당 호텔의 객실을 예약할 수 없는 상태다.중롄호텔은 김 위원장이 방중할 때 이용하는 열차가 지나는 압록강 철교 바로 앞에 위치해 있다. 지난해 9월 김 위원장이 중국 전승절 행사 참석을 위해 방중했을 때도 8월 31일부터 9월 5일까지 일반 투숙객을 받지 않았다. 당시 김 위원장은 9월 1일 평양을 출발해 2일 베이징에 도착했고, 5일 귀국했다. 일본 교도통신도 단둥의 북중 연결 철로 주변에 가림막이 새로 설치됐다고 29일 보도했다. 지난해 9월 김 위원장의 방",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135109166.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        },
+        {
+          "title": "“단둥 철로에 가림막 등장…김정은·시진핑, 12월 초 회담 가능성”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261129/135108762/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-29 11:31:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135108754.3.jpg\" vspace=\"10\" />김정은 북한 국무위원장과 시진핑 중국 국가주석이 다음 달 초 중국에서 정상회담을 개최하는 방안이 검토되고 있다고 일본 교도통신이 29일 보도했다.교도통신은 외교 소식통을 인용해 양국 정상이 12월 초 정상회담을 개최하는 방안이 부상하고 있으며, 김 위원장이 중국 내 여러 도시를 방문하는 방향으로 검토가 진행되고 있다고 전했다.앞서 김 위원장은 지난달 북한과 접경한 중국 랴오닝성 단둥을 당일 일정으로 방문한 바 있다.김 위원장의 방중 가능성을 시사하는 정황도 포착됐다. 이날 밤 단둥에선 북한과 중국을 잇는 철로 주변에 공사용 가림막이 설치됐다. 교도통신은 27일 오전까지만 해도 가림막이 설치돼 있지 않았던 사실을 현지에서 확인했다고 밝혔다.관계국은 김 위원장이 열차를 이용해 이동할 가능성이 있다고 보고 북한의 동향을 예의주시하고 있다.지난해 9월 김 위원장이 전용 열차를 타고 단둥을 거쳐 중국에 입국했을 때도 철로 주변에 가림막이 설치됐다. 당시 열차가 통과하기 직전 주변에",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/29/135108754.3.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        }
+      ],
+      "count": 4,
+      "role": "북한 국무위원장"
+    },
+    "한동훈": {
+      "articles": [
+        {
+          "title": "한동훈 \"조작제명 바로잡겠다\"…10개월 만에 제명 무효 소송(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261129034652001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 20:36:25",
+          "description": "(서울=연합뉴스) 이정현 노선웅 기자 = 무소속 한동훈 의원은 29일 자신에 대한 국민의힘 중앙윤리위원회의 제명 처분이 조작됐다는 의혹이 제기된...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112905180001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "사법/의혹",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "한동훈 “제명 무효 소송”… 법정싸움으로 가는 野野갈등",
+          "link": "https://www.chosun.com/politics/assembly/2026/11/30/V2GDF3QUAZBXROZ62224QKHQMY/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-11-30 00:42:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "당내 정국",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "한동훈 \"조작제명 바로잡겠다…내주 무효소송·가처분 신청\"",
+          "link": "https://www.yna.co.kr/view/AKR20261129034600001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-29 14:46:38",
+          "description": "(서울=연합뉴스) 이정현 노선웅 기자 = 무소속 한동훈 의원은 29일 자신에 대한 국민의힘 중앙윤리위원회의 제명 처분이 조작됐다는 의혹이 제기된...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112905180001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "사법/의혹",
+          "is_representative": true,
+          "related_full_sources": [
+            {
+              "source": "연합뉴스-정치",
+              "title": "[속보] 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"",
+              "link": "https://www.yna.co.kr/view/AKR20261129033000001"
+            }
+          ]
+        }
+      ],
+      "count": 3,
+      "role": "법무장관"
+    }
+  }
+}
