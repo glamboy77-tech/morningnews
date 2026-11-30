@@ -1,0 +1,448 @@
+{
+  "timestamp": "2026-12-01T06:01:56.834704",
+  "date": "20261201",
+  "data": [
+    {
+      "keyword": "재건축 수주",
+      "reason": "대규모 부동산 재건축 사업 집중 보도",
+      "score": 30.29,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "호반건설, 3712억 안산 주공4단지 재건축 수주…올해 누적 1.5조",
+        "DL이앤씨, 9309억 광명 하안주공9단지 재건축 수주"
+      ],
+      "representative_article": {
+        "title": "호반건설, 3712억 안산 주공4단지 재건축 수주…올해 누적 1.5조",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/11/30/2026113001288.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-11-30 11:29:51",
+        "match_score": 30.29
+      },
+      "related_articles": [
+        {
+          "title": "호반건설, 3712억 안산 주공4단지 재건축 수주…올해 누적 1.5조",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/11/30/2026113001288.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-11-30 11:29:51",
+          "match_score": 30.29
+        },
+        {
+          "title": "DL이앤씨, 9309억 광명 하안주공9단지 재건축 수주",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/11/30/2026113002609.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-11-30 17:50:18",
+          "match_score": 30.29
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "특검 임명",
+      "reason": "이임성 특검 임명과 정치적 영향",
+      "score": 32.27,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "이임성 조작기소특검 임명…정치 논란·인력난·증거수집 '암초'"
+      ],
+      "representative_article": {
+        "title": "이임성 조작기소특검 임명…정치 논란·인력난·증거수집 '암초'",
+        "link": "https://www.yna.co.kr/view/AKR20261130167500004",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-11-30 19:32:44",
+        "match_score": 32.27
+      },
+      "related_articles": [
+        {
+          "title": "이임성 조작기소특검 임명…정치 논란·인력난·증거수집 '암초'",
+          "link": "https://www.yna.co.kr/view/AKR20261130167500004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-30 19:32:44",
+          "match_score": 32.27
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 94.0,
+      "article_count": 16,
+      "source_count": 8,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "국힘, 김민석 '국민배당' 제안에 \"지지율 바닥에 돈 뿌리기\"",
+        "김민석, 소부장 기업 찾아 \"반도체 성과 공유·확산 고민\"",
+        "경제성장보다 더 불어나는 정부 지출…2030년 나랏돈 1000조 넘게 쓴다"
+      ],
+      "llm_candidate": false,
+      "rank": 3,
+      "representative_article": {
+        "title": "김민석, 소부장 기업 찾아 \"반도체 성과 공유·확산 고민\"",
+        "link": "https://www.yna.co.kr/view/AKR20261130135800001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-11-30 16:12:35",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "김민석, 소부장 기업 찾아 \"반도체 성과 공유·확산 고민\"",
+          "link": "https://www.yna.co.kr/view/AKR20261130135800001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-11-30 16:12:35",
+          "match_score": 37.67
+        },
+        {
+          "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
+          "link": "https://www.yna.co.kr/view/AKR20261130143700008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-11-30 16:35:57",
+          "match_score": 37.67
+        },
+        {
+          "title": "전남광주교육청, 4개 대학과 '반도체 공동실습센터' 구축",
+          "link": "https://www.yna.co.kr/view/AKR20261130158800054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-11-30 17:55:52",
+          "match_score": 37.67
+        },
+        {
+          "title": "'삼성 자회사 반도체 기술유출 가담' 혐의 로펌 대표변호사 영장",
+          "link": "https://www.yna.co.kr/view/AKR20261130146100004",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-11-30 16:58:12",
+          "match_score": 37.67
+        },
+        {
+          "title": "10월 반도체·자동차 부진에 생산·소비·투자 '트리플 감소'",
+          "link": "https://www.mk.co.kr/news/economy/12221944",
+          "source": "매일경제-경제",
+          "published_dt": "2026-11-30 17:36:27",
+          "match_score": 37.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "정상회담",
+      "score": 24.7,
+      "article_count": 7,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "트럼프엔 ‘노쇼’, 시진핑 국빈초청엔 ‘응답’…美, 김정은 방중 주시",
+        "김정은 첫 국빈방중… 시진핑 방미前 회담",
+        "“다카이치 총리, 李대통령과 ‘가라오케 회동’ 가능성”"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "김정은, 오늘부터 국빈 방중 공식 일정 돌입…시진핑과 정상회담",
+        "link": "https://www.donga.com/news/Politics/article/all/20261201/135119230/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-01 04:16:03",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "김정은, 오늘부터 국빈 방중 공식 일정 돌입…시진핑과 정상회담",
+          "link": "https://www.donga.com/news/Politics/article/all/20261201/135119230/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-01 04:16:03",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 34.8,
+      "article_count": 6,
+      "source_count": 4,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "호반건설, 3712억 안산 주공4단지 재건축 수주…올해 누적 1.5조",
+        "“28억 아파트 사는데 월수입 120만원”…생활고 호소하는 은퇴부부",
+        "\"곧 재건축인데‥\" 또 화재 '사망' 대치동 아파트 가보니 - MBC 뉴스"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "“28억 아파트 사는데 월수입 120만원”…생활고 호소하는 은퇴부부",
+        "link": "https://www.etnews.com/20261130000483",
+        "source": "전자신문",
+        "published_dt": "2026-11-30 17:57:50",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "“28억 아파트 사는데 월수입 120만원”…생활고 호소하는 은퇴부부",
+          "link": "https://www.etnews.com/20261130000483",
+          "source": "전자신문",
+          "published_dt": "2026-11-30 17:57:50",
+          "match_score": 38.09
+        },
+        {
+          "title": "\"곧 재건축인데‥\" 또 화재 '사망' 대치동 아파트 가보니 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vNFNoRWhOYmRoVFVnVXAzYzYxdjd2bnNJQXVjWnVnOFB0NU5pZmRjeG1XT0UtdE9mNWdIRGVUZlVnZUxVV2N3T2c0ZHVYcFcxZUJfSzBWTXdDSmRKNG1zREszdDA5eGdZNnNfNUNEdUxkMmJqeUhEZ9IBeEFVX3lxTE5OdUhiYkdadkdUaHphTXE0Yk9QZ1NGWVZpNjk4cG95cGZZWVVRYVB3bkJKdWRMeDU5Uk5ESHRqd0N6QnNpSFVhRUpfLVNFM3JZdDRNSDZyMHJVQVhCZHhQTGhfbGNteC1MTVNNbDNvRWJlNDBienpNSg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-11-30 20:36:41",
+          "match_score": 37.71
+        },
+        {
+          "title": "서울시, 송도 4200억 아파트 시공한 DL이앤씨에 영업정지 사전 통보…처분 가능성은",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/11/30/2026113002305.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-11-30 16:18:46",
+          "match_score": 37.49
+        },
+        {
+          "title": "부수지 않고 새 아파트로... 재초환 없는 리모델링 붐 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzFQOW1sZS1PNE4zVTN6X3ZJNFlMSnhlanJmWk9KNHBqVG54V3JXYm4zalVqTnl1ekRrOG9CU1V3SV9kWUVfQURiVGVudGVCQ0FmX2tHTjZJZEpaME14ekNMSGJwUTJ1a25OaTFqSU9pcDVjcnNuTUcyM1RWNEZIN1hMZ3NoTF9J?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-01 02:56:04",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "하이닉스",
+      "score": 34.0,
+      "article_count": 6,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "외국인 '3개월여만 최대' 2.8조 순매수…삼전닉스, 7∼11% 급등(종합)",
+        "“하이닉스, 강화 학습시대의 엔비디아”",
+        "SK하이닉스의 미국 AI 메모리 반도체 공급 강화 전략 - 머니터링"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "SK하이닉스의 미국 AI 메모리 반도체 공급 강화 전략 - 머니터링",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EcDNOZ245SzUyZnd3OTdkcW16MkxuV2NqUF9haUhpTzBNZFd5X19xbGdBRDBQY2tZRnM0ckt4ekhQVklyc2VFZzh2aHMzZw?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-11-30 19:48:22",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "SK하이닉스의 미국 AI 메모리 반도체 공급 강화 전략 - 머니터링",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EcDNOZ245SzUyZnd3OTdkcW16MkxuV2NqUF9haUhpTzBNZFd5X19xbGdBRDBQY2tZRnM0ckt4ekhQVklyc2VFZzh2aHMzZw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-11-30 19:48:22",
+          "match_score": 36.96
+        },
+        {
+          "title": "한은 \"반도체 호황, 삼성·SK하이닉스 쏠림 심화…국내 파급효과 제한\" - 청년일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81RzRBazZuY0wxMDRYaHF3Yktwc3BtdklQME16dHpXU1hrQnltcXRzYjdzT0RhUmlhelg2NUdrZVBuTGZ0RHQ3YzVoRm1FY3VpOGQtZFFQcVoteURpT1dVdlhZTTIwWUU?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-11-30 12:08:34",
+          "match_score": 36.96
+        },
+        {
+          "title": "美 청문회 서는 젠슨 황에 쏠린 눈…삼성·SK하이닉스 HBM 등 K반도체 영향은? - 미디어데일",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tTzBLU1NJTHB6TGNESk5mYWx3Nk1EUG5vM0lhNVBJWk5xcDFtZkhPZHM3ampyUk1ITVBSSEc4NzAzZEVyc0hyeXpCaW5LUkhHNFZFVmlRZTNjVzJjaUZQd08wMXlNVVE0T2Iw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-11-30 12:06:44",
+          "match_score": 36.96
+        },
+        {
+          "title": "“하이닉스, 강화 학습시대의 엔비디아”",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/01/IDGXEBVEHJHIDPGJ5YGZSEVUX4/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-01 00:32:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "score": 35.1,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "[연합뉴스 이 시각 헤드라인] - 18:00",
+        "태영건설, 380억원 유상증자…신한투자증권 등에 제3자배정",
+        "코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은 - 중앙일보"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "블룸버그 “코스피 폭등락 이례적…닷컴버블 붕괴때 나스닥에 견줄 만”",
+        "link": "https://www.donga.com/news/Inter/article/all/20261130/135115602/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-11-30 15:11:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "블룸버그 “코스피 폭등락 이례적…닷컴버블 붕괴때 나스닥에 견줄 만”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261130/135115602/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-11-30 15:11:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은 - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YTUdoOFJhY21oWUtGOWJlck4tTy1FMFNIZmptd3dQcDJnb3lQc0FYWWtiN19PWVY3bWcwcXA3ZE80QzVQZXFCVWpHTWtkRGhMRTVMbFFn?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-11-30 23:39:15",
+          "match_score": 36.96
+        },
+        {
+          "title": "코스피 6% 넘게 급등…증안펀드 규모 키운다 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oN0Jvb2wyTlNZVTZLazRGMDNDQVdQa2p5ckZxZ2luS0huX2VjR0RHZUFLaUtVSE9GN1hXX0dzdFE3U252c3c4NVZIQjd2Zkw0YVJNUzBqdWh0X0wxWE9EOUFoZUo3Zw?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-11-30 21:36:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "아리바이오 코스피 직행 노크…'5년 동맹' 삼진제약에 쏠린 눈 - 데일리팜",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nenh3UU1VM2VXNVN6dnFyc3ktQW1fSlVJTEpoLTRNcXJCSllpTzNBTzlodHJiVVRSX3FvRGtCc1JGVUVNV3E2SlNTUGpnMjRzNjdDX1VB?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-11-30 20:46:42",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "새로운",
+      "score": 26.1,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "테크"
+      ],
+      "sample_titles": [
+        "범죄자 60%가 2030…李대통령, '마약과의 전면전' 선포",
+        "LIG아큐버, 인도 시장 본격 진출…5G 무선 최적화수요 공략",
+        "앤트로픽, 차기 AI 모델 개발 작업 최소 6주 연기…안전·보안 강화"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-01-23 17:00:00",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-01-23 17:00:00",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국민의힘",
+      "score": 36.1,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "국힘, 오늘 의총…'조작징계 의혹' 당권파-친한계 충돌 전망",
+        "국힘, 내달 2일 서울공소청 앞 '조작기소 특검 규탄' 장외집회",
+        "노무현정부 정책실장 지낸 김병준 前한국당 비대위원장 별세(종합)"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”",
+        "link": "https://www.etnews.com/20261130000376",
+        "source": "전자신문",
+        "published_dt": "2026-11-30 14:52:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”",
+          "link": "https://www.etnews.com/20261130000376",
+          "source": "전자신문",
+          "published_dt": "2026-11-30 14:52:00",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "지난해",
+      "score": 25.4,
+      "article_count": 5,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "‘쉬었음’ 청년 10명 중 8명은 경력있는데...거꾸로 가는 취업대책",
+        "LGU+서 지난해 근로자 사망 사고…산재 인정돼 중대재해 공시",
+        "서울 인허가·착공 급증 … 공급 청신호"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "LGU+서 지난해 근로자 사망 사고…산재 인정돼 중대재해 공시",
+        "link": "https://www.yna.co.kr/view/AKR20261130145400017",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-11-30 16:59:34",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "LGU+서 지난해 근로자 사망 사고…산재 인정돼 중대재해 공시",
+          "link": "https://www.yna.co.kr/view/AKR20261130145400017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-11-30 16:59:34",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
