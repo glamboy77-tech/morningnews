@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-12-02T06:01:52.288266",
+  "date": "20261202",
+  "data": {
+    "이재명": {
+      "articles": [
+        {
+          "title": "李대통령, 오늘 재외공관장 보고 청취…정상외교 후속조치 점검",
+          "link": "https://www.yna.co.kr/view/AKR20261201170200001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 05:00:02",
+          "description": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령은 2일 청와대에서 대사와 총영사 등 재외공관장으로부터 업무보고를 받는다.",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120106810001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "정상/외교",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "유시민 \"李대통령, 尹 닮아가\"…최민희 징계 \"與 망해가는 증상\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261201185151001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-01 21:49:10",
+          "description": "(서울=연합뉴스) 박재하 기자 = 범여권 논객 유시민 작가는 1일 이재명 대통령을 향해 &quot;점점 더 윤석열 전 대통령과 닮아가고 있다&quot;고 말했다.",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201185151001_01_i_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "Science/Tech",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "李대통령, 신임 법무부 차관에 서정민 동부지방공소청장 임명",
+          "link": "https://www.yna.co.kr/view/AKR20261201169300001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-01 17:26:26",
+          "description": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 1일 신임 법무부 차관으로 서정민 현 서울동부지방공소청장을 임명했다고 김성완 청와대 대변인이 ...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201169300001_02_i_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "사법/의혹",
+          "is_representative": true,
+          "related_full_sources": [
+            {
+              "source": "연합뉴스-정치",
+              "title": "[속보] 신임 법무부 차관에 서정민 서울동부지방공소청장",
+              "link": "https://www.yna.co.kr/view/AKR20261201166100001"
+            }
+          ]
+        },
+        {
+          "title": "靑, 李 ‘밑창 떨어진 등산화’ 거짓말 논란에 라벨 공개하며 반박",
+          "link": "https://www.chosun.com/politics/politics_general/2026/12/01/BK6CXXOVPRDX5O5TPM7YPJRMYQ/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-01 11:03:15",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/OLVB5ZZ7UNAJ7AZRUJYRMHQQMQ.jpg?auth=6a6b368f5505ef8e84d0d6db88fa211c919703a7e290bc32f218c70bf8bb1c72&smart=true&width=1080&height=608",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "입법/정책",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "李, 세종 중학교 흉기 사건 애도… “흉악범, 가석방 없는 무기형 신속 추진”",
+          "link": "https://www.chosun.com/politics/politics_general/2026/12/01/M4L7GCYBGRCUZB47I2L2FLK47M/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-01 10:20:53",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "정상/외교",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "이 대통령 “AI 시대에 주소 하나씩 열람이라니”…부동산 등기 전면 공개 주문",
+          "link": "https://www.mk.co.kr/news/realestate/12222752",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-01 14:42:58",
+          "description": "이재명 대통령은 1일 부동산 등기 데이터를 일반 국민에게 전면 공개하는 방안을 강구하라고 주문했다. 건별로 수수료를 내야 열람할 수 있는 현행 방식을 손봐 인공지능(AI)을 활용한..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/50300009/",
+          "image_url": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.cb0bc18c0f404744823a242e08ea7836_R.jpg",
+          "source_type": "realestate",
+          "source_weight": 1.15,
+          "source_badge": "부동산",
+          "priority_score": 1,
+          "related_full_sources": []
+        },
+        {
+          "title": "‘국빈’ 김정은 숙소는…李대통령도 묵었던 댜오위타이 가능성",
+          "link": "https://www.donga.com/news/Inter/article/all/20261201/135122312/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-01 14:44:59",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135122313.1.jpg\" vspace=\"10\" />김정은 북한 노동당 총비서가 처음으로 중국을 국빈 방문함에 따라 그가 어디에 묵을지에 관심이 쏠린다.1일 외교가에 따르면 중국의 ‘당 대 당’ 외교를 담당하는 중국 공산당 대외연락부는 전날 대변인 명의로 “시진핑 주석의 초청에 따라 김정은 총비서가 중국을 국사(國事) 방문할 예정”이라고 밝혔다. 국사 방문은 국빈 방문을 뜻한다.중국 측은 김 총비서의 방중 시점을 발표하지 않았다. 다만 김 총비서는 전용열차를 타고 전날 평양을 떠났고, 이날 오후 베이징에 도착할 것으로 예상된다.2012년 집권한 김 총비서의 중국 방문은 이번이 7번째지만, 국빈 방문이 명시된 것은 처음이다. 시 주석의 지난 6월 국빈 방북에 대한 답방 차원으로 해석된다.김 총비서는 2018년 3월, 5월, 6월 등 세 차례 중국을 방문했고, 2차 북미 정상회담을 앞둔 2019년 1월에도 중국을 찾았다. 코로나19 기간 대외 활동을 자제해 온 그는 지난해 9월 중국 전승절 80주년 행사에 참석하기 위해 중국을 방",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135122313.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        }
+      ],
+      "count": 7,
+      "role": "한국 대통령"
+    }
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "timestamp": "2026-12-02T06:02:01.389116",
+  "date": "20261202",
+  "data": [
+    {
+      "keyword": "AI 전환",
+      "reason": "기업의 AI 관련 대규모 투자 및 기술 개발 언급",
+      "score": 15.88,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "크래프톤, 데이터센터·GPU 확보에 5천억 투자…AI전환 속도(종합)"
+      ],
+      "representative_article": {
+        "title": "크래프톤, 데이터센터·GPU 확보에 5천억 투자…AI전환 속도(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261201146651008",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-01 16:31:25",
+        "match_score": 15.88
+      },
+      "related_articles": [
+        {
+          "title": "크래프톤, 데이터센터·GPU 확보에 5천억 투자…AI전환 속도(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261201146651008",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-01 16:31:25",
+          "match_score": 15.88
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "개인정보 유출",
+      "reason": "한화생명 해킹 사건 관련 이슈",
+      "score": 37.08,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출"
+      ],
+      "representative_article": {
+        "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
+        "link": "https://www.yna.co.kr/view/AKR20261201161300002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-01 16:50:20",
+        "match_score": 37.08
+      },
+      "related_articles": [
+        {
+          "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
+          "link": "https://www.yna.co.kr/view/AKR20261201161300002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-01 16:50:20",
+          "match_score": 37.08
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 61.9,
+      "article_count": 11,
+      "source_count": 7,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "전남광주 정치권·시민사회 \"개혁신당, 국가균형발전에 역행\"(종합)",
+        "백산 \"美 팹리스 업체 주식 133억원어치 취득…지분율 1%\"",
+        "신한증권, 12월 코스피 4,600∼6,100 전망…\"증안펀드, 악순환 멈출 계기\""
+      ],
+      "llm_candidate": false,
+      "rank": 3,
+      "representative_article": {
+        "title": "전남광주시·시군구, 반도체 조성·한파 대책 협력",
+        "link": "https://www.yna.co.kr/view/AKR20261201160400054",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-01 17:00:36",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "전남광주시·시군구, 반도체 조성·한파 대책 협력",
+          "link": "https://www.yna.co.kr/view/AKR20261201160400054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-01 17:00:36",
+          "match_score": 37.67
+        },
+        {
+          "title": "반도체로 9개월 새 영업익 2.3조…SK에코플랜트, 애물단지서 '보물단지'로",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/01/2026120102196.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-01 15:25:45",
+          "match_score": 37.49
+        },
+        {
+          "title": "구글 이어 아마존도 자체 개발 AI 반도체 외부 판매, 삼성전자 HBM과 파운드리 고객사 다변화 기회 - 비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMXhlZkhyWkg1dHl1VHM0LXQ2R1hMRWVnYWZZTUNkZk9ERkp1cmZVV2dKQkNETTRhbXVlN080VzdoNzVYNm1fNHBQaWdmZkZnUDZ3UGVlRlRQTnRlQkVpNlZKdE5PQ2FfWHVNM2phMkxpM3M?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-01 15:19:46",
+          "match_score": 36.96
+        },
+        {
+          "title": "젠슨 황 복귀에 숨 고른 반도체, AI 투자 지속성이 중장기 성패 가른다 - 데이터투자",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDR1otN2ZTVEstT05Ea1BFSHQySmU3eC1hdXpKTWZaTUFaa1NHc3BqbnhWZVV4TEpmQlpQN0ZJUkV5cDE4aThTTHlaWk5BaFl5TkdRX3J2TTJqVENpNElBcWV1cHJ0S2ZRSE1UT1Zqa2VzZUk?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-01 14:23:47",
+          "match_score": 36.96
+        },
+        {
+          "title": "HBM 관련주 강세… SK하이닉스·한미반도체 등 AI 메모리 공급망 확대 박차 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rVEliX29EMlYzdHV5VXZ5S2F5Z0lLdWxQMkFmSmdXM0JJeV9INTY4SVg1dGNrMURpcGh5RTI4UUkzd2ZtSm5QVXZfamxmNUZJMzZDLUtqR2c5aGZ4U2JnaGd1T2pMVU1iTndfUngtWGUzemPSAXdBVV95cUxOS2ZXa2c0ZTJ3Tm5KMDFCc2hxODZ3NW9jdXJtOU5WUFB5QzJ0VkpMUDJhRG1ROWZUc21XSVJvb3djOHFiX0Vac18wZUJQeV9EVmI1WnRPOHd2TGViRWxtUzRpSXBFcUQ5Y0JVM3FZTDJRMFIyOHlYdw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-01 10:59:36",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "나온다",
+      "score": 30.2,
+      "article_count": 7,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "“은퇴 후 따박따박 배당률 10% 나온다”…26조 몰린 ‘이 ETF’ 투자 주의보",
+        "테슬라 FSD v15, 화려한 3D 화면 이면엔 '4연속 급제동'·연산 한계 논란",
+        "건설사 5곳 모두 외면한 미아2구역…세 번째 입찰 낸다"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "“은퇴 후 따박따박 배당률 10% 나온다”…26조 몰린 ‘이 ETF’ 투자 주의보",
+        "link": "https://www.mk.co.kr/news/stock/12222671",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-01 13:52:00",
+        "match_score": 28.66
+      },
+      "related_articles": [
+        {
+          "title": "“은퇴 후 따박따박 배당률 10% 나온다”…26조 몰린 ‘이 ETF’ 투자 주의보",
+          "link": "https://www.mk.co.kr/news/stock/12222671",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-01 13:52:00",
+          "match_score": 28.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 43.1,
+      "article_count": 7,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "은마·신현대 20% 하락… 3년 10개월 만에 최대 낙폭 맞은 강남 아파트",
+        "은마·신현대 20% 하락… 3년 10개월 만에 최대 낙폭 맞은 강남 아파트",
+        "40년 된 아파트가 60억…대치선경 재건축 설계에 8곳 몰렸다"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "40년 된 아파트가 60억…대치선경 재건축 설계에 8곳 몰렸다",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/01/2026120102369.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-01 15:53:49",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "40년 된 아파트가 60억…대치선경 재건축 설계에 8곳 몰렸다",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/01/2026120102369.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-01 15:53:49",
+          "match_score": 38.09
+        },
+        {
+          "title": "구로 구축 아파트도 1.6억 쑥…재개발·G밸리 정비에 철도 호재까지",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/01/2026120102015.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-01 14:45:37",
+          "match_score": 38.09
+        },
+        {
+          "title": "은마아파트, 재건축 추정비례율 82.19%로 산출 - 한국주택경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIa2ZENjlIT3JYT2RJYzRQd0FGd1JIV3haSVo5WnZrYXp6TDRacEVPUFhfcDV2WThmYzF2LUl0THVkV1pEbURfQzIzcnVDa2JsUHNtdWhReW1LOVpnWlN2U3VKeUZreVI2?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-01 10:51:46",
+          "match_score": 37.71
+        },
+        {
+          "title": "하버드 출신 서울대 교수 \"강북아파트도 노동강성 빼고 하락세…결정타는 금리인상\"",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/01/2026120100975.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-01 15:28:47",
+          "match_score": 37.49
+        },
+        {
+          "title": "군인·다자녀 청약통장 사들여 수도권 아파트 당첨...경찰, 거래참여한 118명 검거",
+          "link": "https://www.mk.co.kr/news/society/12222629",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-01 12:22:02",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 32.9,
+      "article_count": 7,
+      "source_count": 3,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "감사원, 윤 정부 당시 ‘文 부동산 통계 감사’ 직원 10명 파면 등 중징계",
+        "하버드 출신 서울대 교수 \"강북아파트도 노동강성 빼고 하락세…결정타는 금리인상\"",
+        "호주·캐나다·뉴질랜드 집값 10~30% 폭락…한국도 따라가나"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "내년 부동산개발시장은 '먹구름'…\"수요자 규제 완화 시급\"",
+        "link": "https://www.yna.co.kr/view/AKR20261201161700003",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-01 17:10:08",
+        "match_score": 37.83
+      },
+      "related_articles": [
+        {
+          "title": "내년 부동산개발시장은 '먹구름'…\"수요자 규제 완화 시급\"",
+          "link": "https://www.yna.co.kr/view/AKR20261201161700003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-01 17:10:08",
+          "match_score": 37.83
+        },
+        {
+          "title": "이 대통령 “AI 시대에 주소 하나씩 열람이라니”…부동산 등기 전면 공개 주문",
+          "link": "https://www.mk.co.kr/news/realestate/12222752",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-01 14:42:58",
+          "match_score": 37.49
+        },
+        {
+          "title": "은평구 응암동 e편한세상백련산 84.72㎡ 11억 800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12222336",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-01 09:02:33",
+          "match_score": 37.49
+        },
+        {
+          "title": "감사원, 윤 정부 당시 ‘文 부동산 통계 감사’ 직원 10명 파면 등 중징계",
+          "link": "https://www.chosun.com/politics/politics_general/2026/12/01/MVQ3QGSMQVCKJDDSY7SIP4EFNI/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-01 10:23:59",
+          "match_score": 29.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "플랫폼",
+      "score": 28.0,
+      "article_count": 6,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "K-뷰티 수출 지원 AI 플랫폼 개통…22개국 규제·절차 한눈에",
+        "강원도·카카오 손잡고 소상공인 판로 확대…온라인 매출 껑충",
+        "오픈AI·AWS 한층 밀착… 샘 올트먼 “GPT 보안 특화 모델, 출시 당일 AWS에 제공”"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "K-뷰티 수출 지원 AI 플랫폼 개통…22개국 규제·절차 한눈에",
+        "link": "https://www.yna.co.kr/view/AKR20261201157600530",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-01 16:38:19",
+        "match_score": 28.82
+      },
+      "related_articles": [
+        {
+          "title": "K-뷰티 수출 지원 AI 플랫폼 개통…22개국 규제·절차 한눈에",
+          "link": "https://www.yna.co.kr/view/AKR20261201157600530",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-01 16:38:19",
+          "match_score": 28.82
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "앞두고",
+      "score": 28.3,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "정치",
+        "테크"
+      ],
+      "sample_titles": [
+        "여야, 예산 시한 하루 앞두고 벼랑 끝 논의…막판 신경전(종합)",
+        "부천시장 경선 경쟁자 '성추행 무고' 사주한 캠프 관계자 실형",
+        "유럽 ‘우경화 바람’… 스페인 우파 집권 이어 스웨덴도 연임 성공"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVJXclBmT3NBY3JFYkdzVlA2OEhCQTlibWR1RXR0R1pUa2dKWkp2RC01VVhwakpxVHFLdlo5VDUyM1lqcktwWTBYX1lUTGZpdGh4OGlPV0VRRVJEQW96R2hCZ2xzTzJTSVUzV1FzNTNxSnJGQWZMZTlMSFU1d0lZUEhYYmN4REJwcmpLcHZ5Yw?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-11-23 09:00:02",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "[COP31] 폐막을 앞두고 ‘합의 결렬’과 ‘과학 흔들기’에 갇힌 안탈리아 COP31 기후총회 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVJXclBmT3NBY3JFYkdzVlA2OEhCQTlibWR1RXR0R1pUa2dKWkp2RC01VVhwakpxVHFLdlo5VDUyM1lqcktwWTBYX1lUTGZpdGh4OGlPV0VRRVJEQW96R2hCZ2xzTzJTSVUzV1FzNTNxSnJGQWZMZTlMSFU1d0lZUEhYYmN4REJwcmpLcHZ5Yw?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-11-23 09:00:02",
+          "match_score": 37.34
+        },
+        {
+          "title": "여야, 예산 시한 하루 앞두고 벼랑 끝 논의…막판 신경전(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261201087651001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-01 17:17:28",
+          "match_score": 29.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "score": 34.7,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "백산 \"美 팹리스 업체 주식 133억원어치 취득…지분율 1%\"",
+        "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
+        "신한증권, 12월 코스피 4,600∼6,100 전망…\"증안펀드, 악순환 멈출 계기\""
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261201144051008",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-01 16:02:38",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261201144051008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-01 16:02:38",
+          "match_score": 37.67
+        },
+        {
+          "title": "신한증권, 12월 코스피 4,600∼6,100 전망…\"증안펀드, 악순환 멈출 계기\"",
+          "link": "https://www.yna.co.kr/view/AKR20261201140700008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-01 15:38:26",
+          "match_score": 37.67
+        },
+        {
+          "title": "코스피, 외국인 매수로 4거래일 연속 상승…5200선 마감",
+          "link": "https://www.etnews.com/20261201000418",
+          "source": "전자신문",
+          "published_dt": "2026-12-01 16:42:15",
+          "match_score": 37.49
+        },
+        {
+          "title": "\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fcExNMklfZHNfWEZlN19hQ3NMN3oyWG1UbXpNOXVWb2Fta3J6WjhZUkpXRldaR205azg1ZDRQTEE2M1VvQ09sclRsSExJMlVCTWRHeV9SUXN6dkNlVUpkdUNnU3VxbGlB0gFuQVVfeXFMUFVpd3paenhGOUJ2aTNmaFlSTmFoVEtHMkhrb0xDZVMzZ2k1dzIxQkpHTG1wWmNjZlp4VmNMSEltWkxETDdHeG1Gazc0eVRDZFBCTmhxYXRSaFhCazFpSXFKeUNqRnVKZHE3Y3UzM2c?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-01 17:20:18",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "트럼프",
+      "score": 24.1,
+      "article_count": 6,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "핵보유 묵인… 北中 정상, 위험한 ‘베이징 연대’",
+        "신분위장 北해커에 놀란 FBI “가짜 구직자 침투, AI로 차단”",
+        "트럼프도 즐기는 AI 저질 정치선전물 ‘슬로파간다’, 옥스퍼드 올해 단어로"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "PGA 김주형, 트럼프·머스크와 한자리에…추수감사절 깜짝 모임",
+        "link": "https://www.donga.com/news/Inter/article/all/20261201/135122864/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-01 16:09:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "PGA 김주형, 트럼프·머스크와 한자리에…추수감사절 깜짝 모임",
+          "link": "https://www.donga.com/news/Inter/article/all/20261201/135122864/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-01 16:09:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "트럼프도 즐기는 AI 저질 정치선전물 ‘슬로파간다’, 옥스퍼드 올해 단어로",
+          "link": "https://www.donga.com/news/Inter/article/all/20261201/135123871/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-01 17:13:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
