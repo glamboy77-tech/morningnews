@@ -1,0 +1,332 @@
+{
+  "timestamp": "2026-12-03T06:01:55.869205",
+  "date": "20261203",
+  "data": {
+    "이재명": {
+      "articles": [
+        {
+          "title": "李대통령, 김용범 자본시장대전환위원장에 \"대통령에 직보하라\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202174700001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 18:09:37",
+          "description": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 2일 오후 청와대에서 자본시장대전환위원회 위원장을 맡은 김용범 메리츠금융지주 부회장을 면담하고...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120219750001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "deduped_sources": [
+            {
+              "source": "연합뉴스-경제",
+              "title": "李대통령, 김용범 자본시장대전환위원장에 \"대통령에 직보하라\"",
+              "link": "https://www.yna.co.kr/view/AKR20261202174700001"
+            }
+          ],
+          "priority_score": 3,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "李대통령, 이태현 KBS 사장 임명…'국민추천위' 거쳐 제청",
+          "link": "https://www.yna.co.kr/view/AKR20261202178900001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 18:47:56",
+          "description": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 2일 이태현 한국방송공사(KBS) 사장 후보자에 대한 임명안을 재가했다고 김성완 청와대 대변인...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/24/PYH2026112407980001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "정상/외교",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "“李 대통령 공소취소 위해 文 정권 비리부터 면죄부”",
+          "link": "https://www.chosun.com/politics/2026/12/03/DWKTGGZS45FBVHBSPSSUTJ23X4/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-03 03:00:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/QVU4DW6ND5B47FBH6QYVDGX3YI.png?auth=1852e8bc5983534b939747377dba2d89a549aa8f3b609e0cc38d46c3e0514f46&smart=true&width=1920&height=1080",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "사법/의혹",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "與, 조희대 탄핵 사유로 “소송 지휘권 남용”… 李선거법 사건 등 걸어",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/04/HC5HCVMDMZET7KTHCJMMGGO4GY/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-03 00:55:18",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/6KN3RXQRM5MMTLFQCDP3AJRN2E.jpg?auth=a73bd5c0ab7365e9ee07ea7514bdaa8a81d974f202a7b683368269151fdf7f5a&smart=true&width=1722&height=1207",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "당내 정국",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "李, 유시민에 응수? “권력을 잃었을 때 극단적 광인 행태”",
+          "link": "https://www.chosun.com/politics/politics_general/2026/12/03/33IJAFRFOVGXLPIKI5S6ZYHFQU/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-03 00:49:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "당내 정국",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "재외공관장 153명 부른 李… 北中 정상회담 언급은 없어",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/03/Y5OCB6LIENGBRLPHAPRRMWOT3E/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-03 00:49:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "정상/외교",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "李대통령 \"한지, 유네스코 등재 자랑스러워…세계화 지원할 것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202154300001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 16:48:23",
+          "description": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 2일 &apos;한지 제작의 전통 지식과 기술 및 문화적 실천&apos;이 유네스코 인류무형문화유산으로 등재된 ...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120211560000501_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "related_full_sources": []
+        },
+        {
+          "title": "G20서 트럼프 만날 李, 북핵 논의 ‘韓패싱 우려’ 해소 과제",
+          "link": "https://www.donga.com/news/Politics/article/all/20261203/135133863/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135131840.4.jpg\" vspace=\"10\" />아시아태평양경제협력체(APEC) 정상회의를 계기로 열린 미-중-러 정상회담과 김정은 북한 국무위원장의 국빈 방중으로 한반도 정세가 출렁이는 가운데 정부의 북핵 외교가 중대 기로에 섰다는 관측이 나온다. 도널드 트럼프 미국 대통령이 북-미 대화 재개 추진에 나선 가운데 북한과 미-중-러가 잇따라 회동하며 북한 문제에 대한 논의에 나서 ‘페이스메이커(pacemaker)’를 내건 한국이 설 자리를 좀처럼 확보하지 못하고 있기 때문이다. 이에 따라 이재명 대통령이 이달 중순 미국 마이애미 주요 20개국(G20) 정상회의를 계기로 추진 중인 한미 정상회담 등을 통해 정부가 ‘한국 패싱’ 우려를 불식시켜야 하는 부담을 안게 됐다는 지적이다. ● 李 대통령 “국제 정세 날로 복잡해져” 이재명 대통령은 2일 재외공관장 153명이 참석한 가운데 열린 생중계 업무 보고에서 “국제 정세가 날로 복잡해지고 있고, 글로벌 경제 안보 환경도 매우 불확실성이 높아지고 있다”고 말했다. 북한 문제를 논의한",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135131840.4.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        }
+      ],
+      "count": 8,
+      "role": "한국 대통령"
+    },
+    "강성묵": {
+      "articles": [
+        {
+          "title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
+          "link": "https://www.mk.co.kr/news/economy/12224495",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 22:43:04",
+          "description": "하나은행의 새 사령탑에 강성묵 하나금융지주 부회장 겸 하나증권 대표이사 사장(사진)이 내정됐다. 강 후보자는 하나은행에서 영업 현장을 두루 경험한 '영업통'으로, 증권사 대표를 맡..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/30100041/",
+          "image_url": "https://pimg.mk.co.kr/news/cms/202612/03/20261203_01170110000002_M00.jpg",
+          "source_type": "economy",
+          "source_weight": 1.2,
+          "source_badge": "경제",
+          "priority_score": 2,
+          "related_full_sources": []
+        },
+        {
+          "title": "차기 하나은행장에 강성묵 하나금융 부회장",
+          "link": "https://www.yna.co.kr/view/AKR20261202181151002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-02 19:16:18",
+          "description": "(서울=연합뉴스) 채새롬 기자 = 차기 하나은행장 후보로 강성묵 하나금융지주 부회장 겸 하나증권 대표가 내정됐다.",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/economy.xml",
+          "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202181151002_01_i_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "sector": "금융",
+          "related_full_sources": []
+        },
+        {
+          "title": "[속보] 차기 하나은행장에 강성묵 하나금융 부회장",
+          "link": "https://www.mk.co.kr/news/economy/12224396",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 19:16:26",
+          "description": "차기 하나은행장 후보로 강성묵 하나금융지주 부회장 겸 하나증권 대표가 내정됐다. 2일 하나금융지주에 따르면 그룹임원후보추천위원회(임추위)는 하나은행장 후보로 강성묵 하나금융지주 부..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/30100041/",
+          "image_url": "https://pimg.mk.co.kr/news/cms/202612/02/news-p.v1.20261202.244ac5a0ca184f00819d28668168f8c0_R.jpg",
+          "source_type": "economy",
+          "source_weight": 1.2,
+          "source_badge": "경제",
+          "priority_score": 2,
+          "sector": "금융",
+          "related_full_sources": []
+        },
+        {
+          "title": "신임 하나은행장에 강성묵…은행·증권 두루거친 영업통",
+          "link": "https://www.mk.co.kr/news/economy/12224495",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 22:43:04",
+          "description": "하나은행의 새 사령탑에 강성묵 하나금융지주 부회장 겸 하나증권 대표이사 사장(사진)이 내정됐다. 강 후보자는 하나은행에서 영업 현장을 두루 경험한 '영업통'으로, 증권사 대표를 맡..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/30100041/",
+          "image_url": "https://pimg.mk.co.kr/news/cms/202612/03/20261203_01170110000002_M00.jpg",
+          "source_type": "economy",
+          "source_weight": 1.2,
+          "source_badge": "경제",
+          "priority_score": 2,
+          "sector": "금융",
+          "related_full_sources": []
+        }
+      ],
+      "count": 4,
+      "role": "하나은행장"
+    },
+    "김정은": {
+      "articles": [
+        {
+          "title": "\"北 운용가능 핵탄두 상당 증가…김정은 핵 사용 오판 가능성도\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202090351504",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 18:09:45",
+          "description": "(서울=연합뉴스) 홍규빈 기자 = 북한이 운용할 수 있는 핵탄두 수량이 상당히 늘어난 가운데 김정은 국무위원장이 핵 사용을 오판할 가능성도 있다...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112606990004200_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "정상/외교",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "“中은 의지할 이웃” 김정은 발언, 北 발표선 빠져",
+          "link": "https://www.chosun.com/politics/politics_general/2026/12/03/LXER4Q3YHZEZPGRM6NPEU6IO6Q/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-03 00:51:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "정상/외교",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "日 매체 “김정은, 中 톈진 시찰 후 귀국길 오른 듯”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261203/135134367/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 05:20:07",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135134368.1.jpg\" vspace=\"10\" />김정은 북한 국무위원장이 2일 중국 톈진 시찰을 마치고 귀국길에 오른 것으로 보인다고 일본 언론이 보도했다. 지난달 30일부터 시작된 김 위원장의 첫 국빈 방중 일정이 마무리 단계에 접어든 것으로 보인다.일본 민영방송 뉴스 네트워크 NNN은 중국을 방문 중인 김 위원장이 이날 오후 베이징을 전용열차로 출발한 뒤 톈진을 시찰하고 귀국길에 오른 것으로 보인다고 보도했다.NNN은 외교 관계자들을 인용해 김 위원장을 태운 특별열차가 베이징에서 남동쪽으로 약 120㎞ 떨어진 톈진에 도착했다고 전했다.톈진에서는 이날 오후 도시계획을 소개하는 전시시설 주변에 삼엄한 경계가 펼쳐졌다. NNN은 김 위원장이 이 시설을 방문해 시찰한 것으로 보인다고 전했다.이어 김 위원장이 톈진을 떠나 귀국길에 오른 것으로 추정된다고 보도했다. 다만 구체적인 출발 시각이나 귀국 경로 등은 공개하지 않았다.앞서 김 위원장은 이날 베이징에서 시진핑 중국 국가주석 부부가 주최한 다과회에 참석했다. 다과회는 중국",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135134368.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        }
+      ],
+      "count": 3,
+      "role": "북한 국무위원장"
+    },
+    "트럼프": {
+      "articles": [
+        {
+          "title": "G20서 트럼프 만날 李, 북핵 논의 ‘韓패싱 우려’ 해소 과제",
+          "link": "https://www.donga.com/news/Politics/article/all/20261203/135133863/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135131840.4.jpg\" vspace=\"10\" />아시아태평양경제협력체(APEC) 정상회의를 계기로 열린 미-중-러 정상회담과 김정은 북한 국무위원장의 국빈 방중으로 한반도 정세가 출렁이는 가운데 정부의 북핵 외교가 중대 기로에 섰다는 관측이 나온다. 도널드 트럼프 미국 대통령이 북-미 대화 재개 추진에 나선 가운데 북한과 미-중-러가 잇따라 회동하며 북한 문제에 대한 논의에 나서 ‘페이스메이커(pacemaker)’를 내건 한국이 설 자리를 좀처럼 확보하지 못하고 있기 때문이다. 이에 따라 이재명 대통령이 이달 중순 미국 마이애미 주요 20개국(G20) 정상회의를 계기로 추진 중인 한미 정상회담 등을 통해 정부가 ‘한국 패싱’ 우려를 불식시켜야 하는 부담을 안게 됐다는 지적이다. ● 李 대통령 “국제 정세 날로 복잡해져” 이재명 대통령은 2일 재외공관장 153명이 참석한 가운데 열린 생중계 업무 보고에서 “국제 정세가 날로 복잡해지고 있고, 글로벌 경제 안보 환경도 매우 불확실성이 높아지고 있다”고 말했다. 북한 문제를 논의한",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135131840.4.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        },
+        {
+          "title": "의회 나온 젠슨황, 中연루 의혹에 “모른다” 일관… 트럼프는 거듭 두둔",
+          "link": "https://www.donga.com/news/Inter/article/all/20261202/135133776/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135131820.4.jpg\" vspace=\"10\" />첨단 인공지능(AI) 반도체의 중국 유출 의혹 등에 휩싸인 젠슨 황 엔비디아 최고경영자(CEO)가 1일 미 의회에 출석해 장시간 비공개 조사를 받았다. 이 자리에서 황 CEO는 불륜 상대로, 중국 정보기관과 연계됐다는 의혹을 받고 있는 앨리스 황(중국명 황러)에게 기밀 정보를 제공한 적이 없고, 엔비디아는 미국의 수출통제법을 준수해 왔다고 주장했다. 도널드 트럼프 미국 대통령도 이날 거듭 황 CEO를 두둔했다. 하지만 이날 의회 조사에 참여한 집권 공화당 소속 의원들조차 황 CEO가 명확한 설명이나 답변을 하지 않았다고 비판했다. 여기에 앨리스 황과 연계된 중국 기업들이 미국의 대중 수출 금지 대상인 첨단 AI 반도체를 확보한 기록이 확인돼 파문은 커지고 있다. 반도체 수출 통제 책임론에 휩싸인 하워드 러트닉 미 상무장관은 10일 상원 청문회에 출석하기로 했다가 돌연 입장을 번복하는 등 트럼프 행정부가 의회 조사에 비협조적이란 지적이 제기된다.● “황, ‘모른다’와 ‘기억나지 않",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/02/135131820.4.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        },
+        {
+          "title": "美 인구 236년 만에 처음으로 감소 전망… 트럼프 反이민 강경책에 이민자 수 급감",
+          "link": "https://www.donga.com/news/Inter/article/all/20261202/135133784/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135134345.1.jpg\" vspace=\"10\" />‘이민자의 나라’ 미국의 올해 인구가 1790년 인구 통계 자료를 수집한 이래 236년 만에 처음으로 줄어들 거라는 전망이 나왔다. 도널드 트럼프 행정부의 강경한 반이민 정책으로 이민자 수가 급감한 데 따른 것이다. 미 싱크탱크 브루킹스연구소는 1일 발표한 보고서에서 올해 미국을 떠나는 이민자가 미국으로 들어오는 이민자보다 34만∼89만 명 많을 것으로 분석했다. 지난해와 올해 미국의 출생아 수는 사망자보다 약 50만 명 많을 것으로 추산된다. 연구진이 제시한 범위의 중간값인 61만5000명을 기준으로 계산하면 올해 미국 총인구가 줄어들 거라는 결론이 나온다. 2023년만 해도 미 인구조사국은 2081년은 돼야 인구가 줄 거라고 예측했는데, 트럼프 2기 행정부 출범 2년 만에 인구 감소가 현실로 다가온 것이다. 브루킹스연구소는 “출국자가 늘었다기보다는 입국자가 급감한 영향이 크다”고 분석했다. 미국 입국자 수는 2024년 470만 명에서 지난해 약 260만 명으로 거의 반 토막",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/03/135134345.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": [
+            {
+              "source": "동아일보-국제",
+              "title": "美인구 236년 만에 처음으로 감소 전망…反이민 강경책에 이민자 급감",
+              "link": "https://www.donga.com/news/Inter/article/all/20261203/135129485/1"
+            }
+          ]
+        }
+      ],
+      "count": 3,
+      "role": "미국 대통령"
+    }
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "timestamp": "2026-12-03T06:02:05.278368",
+  "date": "20261203",
+  "data": [
+    {
+      "keyword": "예산안",
+      "reason": "내년도 예산안 본회의 통과 반복 언급",
+      "score": 42.28,
+      "article_count": 3,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+        "與, 예산안 통과에 \"하루라도 빨리 민생 어려움 덜겠다\"",
+        "혁신당, 與·국힘 '예산안 합의 처리'에 \"10조 넘게 밀실 증액\""
+      ],
+      "representative_article": {
+        "title": "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261202182351001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-02 23:48:53",
+        "match_score": 42.28
+      },
+      "related_articles": [
+        {
+          "title": "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202182351001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 23:48:53",
+          "match_score": 42.28
+        },
+        {
+          "title": "與, 예산안 통과에 \"하루라도 빨리 민생 어려움 덜겠다\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202193000001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-03 00:41:28",
+          "match_score": 39.17
+        },
+        {
+          "title": "혁신당, 與·국힘 '예산안 합의 처리'에 \"10조 넘게 밀실 증액\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202189700001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 21:54:46",
+          "match_score": 37.97
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "BNK금융",
+      "reason": "부산·경남은행 통합 검토 지속 보도",
+      "score": 50.43,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "민주 경남도당 \"BNK금융, 경남·부산은행 합병 논의 중단해야\"",
+        "BNK금융 이사회, '부산·경남은행 통합 검토 제안' 결의",
+        "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지"
+      ],
+      "representative_article": {
+        "title": "BNK금융 이사회, '부산·경남은행 통합 검토 제안' 결의",
+        "link": "https://www.yna.co.kr/view/AKR20261202176800051",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-02 18:24:11",
+        "match_score": 50.43
+      },
+      "related_articles": [
+        {
+          "title": "BNK금융 이사회, '부산·경남은행 통합 검토 제안' 결의",
+          "link": "https://www.yna.co.kr/view/AKR20261202176800051",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-02 18:24:11",
+          "match_score": 50.43
+        },
+        {
+          "title": "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지",
+          "link": "https://www.mk.co.kr/news/economy/12224456",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 21:26:57",
+          "match_score": 50.26
+        },
+        {
+          "title": "민주 경남도당 \"BNK금융, 경남·부산은행 합병 논의 중단해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202156000052",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 16:45:20",
+          "match_score": 36.43
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "종부세",
+      "reason": "종부세 공제 확대 및 관련 정책 언급",
+      "score": 29.86,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "실거주 1주택자 종부세 공제 12억→14억",
+        "1주택자 종부세 공제, 내년부터 비거주 차등"
+      ],
+      "representative_article": {
+        "title": "실거주 1주택자 종부세 공제 12억→14억",
+        "link": "https://www.mk.co.kr/news/economy/12224277",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-02 17:41:04",
+        "match_score": 29.86
+      },
+      "related_articles": [
+        {
+          "title": "실거주 1주택자 종부세 공제 12억→14억",
+          "link": "https://www.mk.co.kr/news/economy/12224277",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 17:41:04",
+          "match_score": 29.86
+        },
+        {
+          "title": "1주택자 종부세 공제, 내년부터 비거주 차등",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/03/4XHJXZJLIJEIZE73CHMYHX5NIU/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-03 00:47:00",
+          "match_score": 27.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 43.9,
+      "article_count": 7,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "“물가 잡히나” 싶었더니 착시였네요…들쑥날쑥 식료품·기름값 뺐더니",
+        "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
+        "“반도체? 비싸면 덜 쓰지, 뭐”…삼전·닉스 ‘비관론’ 나오는데 어쩌나 - 매일경제"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "한 달 새 49% 급락했지만…서학개미, 美 반도체 3배 ETF 4.2조 순매수",
+        "link": "https://www.etnews.com/20261202000292",
+        "source": "전자신문",
+        "published_dt": "2026-12-02 14:03:54",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "한 달 새 49% 급락했지만…서학개미, 美 반도체 3배 ETF 4.2조 순매수",
+          "link": "https://www.etnews.com/20261202000292",
+          "source": "전자신문",
+          "published_dt": "2026-12-02 14:03:54",
+          "match_score": 37.49
+        },
+        {
+          "title": "“반도체? 비싸면 덜 쓰지, 뭐”…삼전·닉스 ‘비관론’ 나오는데 어쩌나 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0X2VJSDZYUzJDLXZYbFgtejJMS3ZBeUNrMlhSTHFWTkZvUTRfbHJnbkZCenBBaW52XzVNWmZoeFBhUjVNSm5FSXdEeEY1WVBrdGhBTHRB?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-02 16:51:05",
+          "match_score": 36.96
+        },
+        {
+          "title": "[거래소 외국인] SK하이닉스·삼성전자 집중 매수… AI 반도체에 베팅 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yMk5hZE1qam42eENqdWpyaUpWUVZKVGZKYWFHZGp3NUhOclFsVVRNR3hTMHQ0bTJHYkFkS0NzSnlGZDdlSVdGdF9yd2pDd2U3bGI4LUNDMzhkM283UkE2RlVtV2NyZzF1NmR4blhqSVUwcXhQcEpR0gF3QVVfeXFMT3IyTmFkTWpqbjZ4Q2p1anJpSlZRVkpUZkphYUdkanc1SE5yUWxVVE1HeFMwdDRtMkdiQWRLQ3NKeUZkN2VJV0Z0X3J3akN3ZTdsYjgtQ0MzOGQzbzdSQTZGVW1XY3JnMXU2ZHhuWGpJVTBxeFBwSlE?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-02 16:28:13",
+          "match_score": 36.96
+        },
+        {
+          "title": "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
+          "link": "https://www.mk.co.kr/news/economy/12224243",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 17:36:50",
+          "match_score": 28.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 36.7,
+      "article_count": 7,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "세낀 집 사들여 공공임대로 돌린다",
+        "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+        "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+        "link": "https://www.mk.co.kr/news/realestate/12224238",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-02 17:36:37",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+          "link": "https://www.mk.co.kr/news/realestate/12224238",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-02 17:36:37",
+          "match_score": 38.09
+        },
+        {
+          "title": "“아파트 4채 중 1채 외지인 매입”…잇단 개발호재에 익산 주택시장 꿈틀",
+          "link": "https://www.mk.co.kr/news/realestate/12223796",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-02 11:19:55",
+          "match_score": 38.09
+        },
+        {
+          "title": "노원구, 첫 모아주택 조합설립인가... 상계동에 최고 26층 아파트 들어선다",
+          "link": "https://www.mk.co.kr/news/realestate/12223737",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-02 10:33:25",
+          "match_score": 38.09
+        },
+        {
+          "title": "강남 대치동 아파트 10억 낮게 내놔도 안 팔린다…10건 중 7건 유찰",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120201459.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-02 12:55:42",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "내년도",
+      "score": 32.4,
+      "article_count": 7,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+        "與, 예산안 통과에 \"하루라도 빨리 민생 어려움 덜겠다\"",
+        "혁신당, 與·국힘 '예산안 합의 처리'에 \"10조 넘게 밀실 증액\""
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261202182351001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-02 23:48:53",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202182351001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 23:48:53",
+          "match_score": 38.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "공소청",
+      "score": 36.5,
+      "article_count": 6,
+      "source_count": 1,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "'캉쿤의혹' 정원오 불송치…'저격수' 김재섭은 공소청이 무혐의(종합2보)",
+        "공소청, '정원오 의혹 제기' 김재섭 선거법 위반 무혐의 결론(종합)",
+        "공소청, '예비후보 매수 혐의' 최원용 평택시장 등 4명 불기소"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "공소청, '정원오 의혹 제기' 김재섭 선거법 위반 무혐의 결론(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261202172451004",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-02 18:36:33",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "공소청, '정원오 의혹 제기' 김재섭 선거법 위반 무혐의 결론(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202172451004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 18:36:33",
+          "match_score": 37.67
+        },
+        {
+          "title": "공소청, '예비후보 매수 혐의' 최원용 평택시장 등 4명 불기소",
+          "link": "https://www.yna.co.kr/view/AKR20261202173300061",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 17:56:26",
+          "match_score": 37.67
+        },
+        {
+          "title": "국힘, 공소청 앞 집회…\"李대통령 재판 재개시 고꾸라질 것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202151300001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 16:44:07",
+          "match_score": 37.67
+        },
+        {
+          "title": "서정민 법무차관 \"공소청 업무적체 심각…정부·국회 이해 구해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202152200004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 16:25:08",
+          "match_score": 37.67
+        },
+        {
+          "title": "'캉쿤의혹' 정원오 불송치…'저격수' 김재섭은 공소청이 무혐의(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261202172452004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-02 23:14:35",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "score": 28.0,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "국제"
+      ],
+      "sample_titles": [
+        "美국채·유가 상승에 국고채 금리 일제히↑…3년물 연 3.739%(종합)",
+        "올해 증시방어 구원투수는 기타법인…'역대최대' 80조원 순매수(종합)",
+        "코스피, 5거래일 연속 상승…5,300선 회복 - 연합뉴스TV"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "코스피, 5거래일 연속 상승…5,300선 회복 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MTJQR2U1NThhYno2dVpkdWxXLXM2UWp1TEo1NXM0ZXlWNWpZX3NVTFZESzduN19YVnVSWXpzVjV2R1FYd1RqSF82dlBvVlZNRDU1OFgyM20xTTNZLXpDY1oyV0wzcUU?oc=5",
+        "source": "키워드-금리환율코스피",
+        "published_dt": "2026-12-02 16:49:00",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "코스피, 5거래일 연속 상승…5,300선 회복 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52MTJQR2U1NThhYno2dVpkdWxXLXM2UWp1TEo1NXM0ZXlWNWpZX3NVTFZESzduN19YVnVSWXpzVjV2R1FYd1RqSF82dlBvVlZNRDU1OFgyM20xTTNZLXpDY1oyV0wzcUU?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-02 16:49:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "코스피 1.22% 올라 5,300선 회복...5거래일 연속 상승 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuZVBIc0pRbDhEUWt5R3BRMEtlVXg0cGZLTE1FNVhLRmxsbmRkanB3eGMyZEU4M0RqSUZVWS1ZNEplbGFDdUVZdUFnUUZfWlppWm53bDlMV2l0cWJUTkE?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-02 16:32:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "코스피 5거래일 연속 상승 마감…외국인 순매수 이어가 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rcF9IUWxwZkRsN0dDRlBsYWdvOHpqbXFXMFBnZVFvSFgzWUNmc3BmVlBRV2s2XzZ4eHVzTlNiR3Z6b1VsNEI1LUhBUnl3X0J5YnhFOGJKejVLSmRwYXR4Ry05RE95Zw?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-02 16:17:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "새로운",
+      "score": 21.4,
+      "article_count": 4,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "부동산",
+        "테크"
+      ],
+      "sample_titles": [
+        "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
+        "전남농협인상에 조동현 차장 등 3인 선정",
+        "5개월 걸려 만든 英 해킹 시험, AI가 5시간여 만에 풀었다"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-01-23 17:00:00",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-01-23 17:00:00",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "이사회",
+      "score": 27.3,
+      "article_count": 4,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "BNK금융 이사회, '부산·경남은행 통합 검토 제안' 결의",
+        "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지",
+        "워싱턴 인태안보연구소 새 소장에 한국계 제니퍼 홍"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지",
+        "link": "https://www.mk.co.kr/news/economy/12224456",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-02 21:26:57",
+        "match_score": 37.66
+      },
+      "related_articles": [
+        {
+          "title": "BNK금융 이사회, 부산·경남은행 통합 검토 만장일치 지지",
+          "link": "https://www.mk.co.kr/news/economy/12224456",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-02 21:26:57",
+          "match_score": 37.66
+        },
+        {
+          "title": "BNK금융 이사회, '부산·경남은행 통합 검토 제안' 결의",
+          "link": "https://www.yna.co.kr/view/AKR20261202176800051",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-02 18:24:11",
+          "match_score": 28.82
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
