@@ -1,0 +1,409 @@
+{
+  "timestamp": "2026-12-04T06:02:28.259311",
+  "date": "20261204",
+  "data": [
+    {
+      "keyword": "청년고용",
+      "reason": "정치 분야 당정협의회에서 청년고용 확대 논의",
+      "score": 41.83,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재"
+      ],
+      "representative_article": {
+        "title": "與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재",
+        "link": "https://www.yna.co.kr/view/AKR20261203190900001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-04 05:00:00",
+        "match_score": 41.83
+      },
+      "related_articles": [
+        {
+          "title": "與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재",
+          "link": "https://www.yna.co.kr/view/AKR20261203190900001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-04 05:00:00",
+          "match_score": 41.83
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "은행장교체",
+      "reason": "경제 부문 KB, 하나, 신한은행장 교체 소식",
+      "score": 20.72,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "KB·하나 이어 신한도 은행장 교체…'변화·혁신'에 무게(종합2보)"
+      ],
+      "representative_article": {
+        "title": "KB·하나 이어 신한도 은행장 교체…'변화·혁신'에 무게(종합2보)",
+        "link": "https://www.yna.co.kr/view/AKR20261203167451002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-03 17:24:33",
+        "match_score": 20.72
+      },
+      "related_articles": [
+        {
+          "title": "KB·하나 이어 신한도 은행장 교체…'변화·혁신'에 무게(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261203167451002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-03 17:24:33",
+          "match_score": 20.72
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 43.8,
+      "article_count": 8,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데",
+        "AI 거품론에…정부, 반도체 전력 전망치 낮추나",
+        "중국 내 AI 반도체시장 대혼란"
+      ],
+      "llm_candidate": false,
+      "rank": 3,
+      "representative_article": {
+        "title": "AI 거품론에…정부, 반도체 전력 전망치 낮추나",
+        "link": "https://www.mk.co.kr/news/economy/12225428",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-03 17:37:01",
+        "match_score": 37.66
+      },
+      "related_articles": [
+        {
+          "title": "AI 거품론에…정부, 반도체 전력 전망치 낮추나",
+          "link": "https://www.mk.co.kr/news/economy/12225428",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-03 17:37:01",
+          "match_score": 37.66
+        },
+        {
+          "title": "IFA, AI·반도체로 전시 확대…\"SK하이닉스도 참여하길\" - 아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fUlZkUmY3VTluUlpmelZRdzQtVF9nZmlBdDZ2Z3NMaDJlaDZMOV9YNmFDNmJjTFhQVXNYak9MY195TzI5dXNUWFJrNA?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-03 17:10:52",
+          "match_score": 36.96
+        },
+        {
+          "title": "[단독] 삼성전자, AI로 반도체 계측 오차 잡는다…美 특허출원 - 뉴스저널리즘",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpS0MzcHJCeGxJVWhuTWsxWWFPNy1fUVAzU01aVzVLN3c1RU5BNS1tU3o0N2JxVHRzQksyOGw0SWktSDZld3JCYTYtTEE3c0JLVEg1NW5wOUxvSG1qMmNEZmxCUDVjZ1g2SlNr?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-03 14:44:53",
+          "match_score": 36.96
+        },
+        {
+          "title": "SK스퀘어, SK하이닉스와 핵심인력 맞교환…AI·반도체 투자 `드라이브` - 디지털데일리",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41dXBsUzZHeXNwazJfa2tGalF4MFpsOEtyOUM3ak51MjFHb09IaFhnaFAtMUtITTk1MFNiMXlZeklNXzdZQU1VdmZ2dGdBdFRKTnBRQ3VtSS1rUlMzdkV4U3R3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-03 13:50:45",
+          "match_score": 36.96
+        },
+        {
+          "title": "중국 내 AI 반도체시장 대혼란",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/04/XKPGN4BUAJDBTKZM4LRVC32QPQ/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-04 00:32:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "금융위",
+      "score": 27.2,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "금융위 신임 사무처장에 전요섭 금융정책국장",
+        "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정 - 금융위원회",
+        "“7% 이자, 3%대 됐네요”…빚 잘 갚은 중저신용자, 대출 문턱 낮춘다"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정 - 금융위원회",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUFOc1htMFlNd28yeWRQZ3JwUmp0bm40Q0NjV0hYZFJiRGtKMHNBQl9IWnRSNG0xSERQS1hKRTVoUUtkbWRnOVlibkN0Q1dJZEFyZkl0WVI1V1lXU1dzd3Rnc1otcHJ0UEZVeVE1bEFXRTJTVS1mNG9DNWdyQkx4dEEwRXY5b1Examc5MFpOQmRTbGtsUWc2RFNRZmpnWlpV?oc=5",
+        "source": "공식-금융위원회",
+        "published_dt": "2026-12-03 16:19:38",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정 - 금융위원회",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUFOc1htMFlNd28yeWRQZ3JwUmp0bm40Q0NjV0hYZFJiRGtKMHNBQl9IWnRSNG0xSERQS1hKRTVoUUtkbWRnOVlibkN0Q1dJZEFyZkl0WVI1V1lXU1dzd3Rnc1otcHJ0UEZVeVE1bEFXRTJTVS1mNG9DNWdyQkx4dEEwRXY5b1Examc5MFpOQmRTbGtsUWc2RFNRZmpnWlpV?oc=5",
+          "source": "공식-금융위원회",
+          "published_dt": "2026-12-03 16:19:38",
+          "match_score": 38.2
+        },
+        {
+          "title": "알림마당 - 금융위원회",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0N3TFptVl9XZUFlbEtjejlMVUFEc2FReEVOUER3Nzc3TGhVS1g3RUF0REdiRVRmSFB0LXk1TkJNYjBQODJYNG5zdTNXRDNrTzRTN2dGMnJxRzl1R2pqYk9TUUplMXFZdEJ4NnFyOEJ0YTZiSW1qQWdZazhyN2diRXVQc1FTR3JweE5yOUc0eXFrQTI0eWhOeXlSMXZzbjNf?oc=5",
+          "source": "공식-금융위원회",
+          "published_dt": "2026-12-03 11:56:41",
+          "match_score": 38.2
+        },
+        {
+          "title": "금융위 신임 사무처장에 전요섭 금융정책국장",
+          "link": "https://www.mk.co.kr/news/economy/12225558",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-03 19:48:16",
+          "match_score": 37.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "트럼프",
+      "score": 27.2,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "국제"
+      ],
+      "sample_titles": [
+        "트럼프 \"금리 내려야\"…FOMC 앞두고 워시 의장과 통화 - 뉴스핌",
+        "美 “김정은과 만남 절박하지 않아” G20 앞두고 北과 줄다리기",
+        "젠슨 황, 엔비디아 개발자회의 깜짝 등장…“2주간 자리 비워서 미안” 농담도"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "“헛것이 보였나”…박물관 관람 중 트럼프 ‘뜻밖의 동선’에 웅성",
+        "link": "https://www.donga.com/news/Inter/article/all/20261203/135138157/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-03 15:32:29",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "“헛것이 보였나”…박물관 관람 중 트럼프 ‘뜻밖의 동선’에 웅성",
+          "link": "https://www.donga.com/news/Inter/article/all/20261203/135138157/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 15:32:29",
+          "match_score": 37.3
+        },
+        {
+          "title": "또 헤그세스 교체설…트럼프 “측근에 후임 누가 적합한지 물어”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261203/135135708/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-03 10:51:58",
+          "match_score": 37.3
+        },
+        {
+          "title": "트럼프 \"금리 내려야\"…FOMC 앞두고 워시 의장과 통화 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TWHAzT3Nqc3U4X1A0RUpXeWs1NURLVEppUG1uaGNwb2RweGg1M0RmMHBRT0hsY2ZKcm5RVGNtc1NaYVdLN3FqT3FNQlQzbVRCaTZfQk9lWTNhWVZW?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-04 05:41:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "내년도",
+      "score": 20.4,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "예산 끝낸 與 '조희대 탄핵' 속도…추진단 \"미룰 이유 없어\"(종합)",
+        "국회 통과한 ‘역대 최대’ 825조 예산안…정부안보다 4조 더 늘렸다",
+        "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "내년도 재생에너지·석유비축 예산 줄줄이 삭감",
+        "link": "https://www.mk.co.kr/news/economy/12225084",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-03 14:22:06",
+        "match_score": 28.66
+      },
+      "related_articles": [
+        {
+          "title": "내년도 재생에너지·석유비축 예산 줄줄이 삭감",
+          "link": "https://www.mk.co.kr/news/economy/12225084",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-03 14:22:06",
+          "match_score": 28.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "스타트업",
+      "score": 21.4,
+      "article_count": 4,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "신세계그룹, 美투자법인 통해 프로메테우스 등 AI회사 지분 투자",
+        "LG전자, 로봇 데이터팩토리 개소… ‘피지컬 AI’ 혈맥 뚫는다",
+        "나무 베고 통째로 운반하는 'AI 벌목 드론'"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "스타트업 판에 롯데물산 등판…2000억 개인 창고 시장 커지나",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/03/2026120302213.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-03 16:50:33",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "스타트업 판에 롯데물산 등판…2000억 개인 창고 시장 커지나",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/03/2026120302213.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-03 16:50:33",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "새로운",
+      "score": 21.4,
+      "article_count": 4,
+      "source_count": 4,
+      "categories": [
+        "기업/산업",
+        "부동산",
+        "테크"
+      ],
+      "sample_titles": [
+        "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
+        "용산·약수·이수 핵심지에도 ‘도공복’ … 들어가기 전에 반드시 확인해야 할 네가지",
+        "스타트업 판에 롯데물산 등판…2000억 개인 창고 시장 커지나"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-01-23 17:00:00",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-01-23 17:00:00",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "인프라",
+      "score": 20.6,
+      "article_count": 4,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "한화운용-JP모건 “AI 투자가 수익률 높일 것”…내년 초 '액티브 TDF' 출시",
+        "AI인프라 힘주는 SK에코플랜트",
+        "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "AI인프라 힘주는 SK에코플랜트",
+        "link": "https://www.mk.co.kr/news/realestate/12225404",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-03 17:30:19",
+        "match_score": 28.49
+      },
+      "related_articles": [
+        {
+          "title": "AI인프라 힘주는 SK에코플랜트",
+          "link": "https://www.mk.co.kr/news/realestate/12225404",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-03 17:30:19",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "정부안",
+      "score": 20.6,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "디지털자산법 공청회서 與도 규제 적정성 우려…국힘 \"재산권 침해\"",
+        "국회 통과한 ‘역대 최대’ 825조 예산안…정부안보다 4조 더 늘렸다",
+        "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "국회 통과한 ‘역대 최대’ 825조 예산안…정부안보다 4조 더 늘렸다",
+        "link": "https://www.mk.co.kr/news/politics/12224706",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-03 08:45:02",
+        "match_score": 38.66
+      },
+      "related_articles": [
+        {
+          "title": "국회 통과한 ‘역대 최대’ 825조 예산안…정부안보다 4조 더 늘렸다",
+          "link": "https://www.mk.co.kr/news/politics/12224706",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-03 08:45:02",
+          "match_score": 38.66
+        },
+        {
+          "title": "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업",
+          "link": "https://www.mk.co.kr/news/economy/12225739",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-04 05:50:25",
+          "match_score": 28.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
