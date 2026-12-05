@@ -1,0 +1,486 @@
+{
+  "timestamp": "2026-12-06T06:02:44.308867",
+  "date": "20261206",
+  "data": [
+    {
+      "keyword": "가계대출",
+      "reason": "대출 목표 초과 및 조이기 지속",
+      "score": 42.48,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속"
+      ],
+      "representative_article": {
+        "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+        "link": "https://www.yna.co.kr/view/AKR20261205043400002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-06 05:50:01",
+        "match_score": 42.48
+      },
+      "related_articles": [
+        {
+          "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+          "link": "https://www.yna.co.kr/view/AKR20261205043400002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-06 05:50:01",
+          "match_score": 42.48
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "모덱서스 인수",
+      "reason": "삼성전자 美 냉각업체 인수 진행",
+      "score": 44.16,
+      "article_count": 4,
+      "source_count": 3,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+        "“삼성전자, 美 냉각업체 모덱서스 인수 근접”...성사 땐 최대 규모 해외 M&A",
+        "삼성전자, 미국 냉각업체 '모덱서스' 인수 막바지 단계 - www.ebn.co.kr"
+      ],
+      "representative_article": {
+        "title": "삼성전자, AI 데이터센터 냉각 시장 정조준…美 모덱서스 인수 초읽기 - 조세일보",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tanBNWnFIY3dUdGlMV0tuU3YzUERvMHJHdktBdWIxZ01hRk5QOXRhTWFTY2JFa3lWaGxPN3RqTDZvVHd6eUVCdGl4TF9vby0zQW1UYy01aEttTWRvSlRR?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-05 11:05:46",
+        "match_score": 44.16
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자, AI 데이터센터 냉각 시장 정조준…美 모덱서스 인수 초읽기 - 조세일보",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tanBNWnFIY3dUdGlMV0tuU3YzUERvMHJHdktBdWIxZ01hRk5QOXRhTWFTY2JFa3lWaGxPN3RqTDZvVHd6eUVCdGl4TF9vby0zQW1UYy01aEttTWRvSlRR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-05 11:05:46",
+          "match_score": 44.16
+        },
+        {
+          "title": "“삼성전자, 美 냉각업체 모덱서스 인수 근접”...성사 땐 최대 규모 해외 M&A",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/05/WXX3R4ZRSZAJPIBINKVF3NROKY/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-05 10:32:37",
+          "match_score": 38.5
+        },
+        {
+          "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+          "link": "https://www.etnews.com/20261205000074",
+          "source": "전자신문",
+          "published_dt": "2026-12-05 14:34:22",
+          "match_score": 34.09
+        },
+        {
+          "title": "삼성전자, 미국 냉각업체 '모덱서스' 인수 막바지 단계 - www.ebn.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNzFpUTRFSUprMTg2N3pIS2pTNVhlckpaQkxYb2dFV09HbmkySE5nNk9Uem1fdkVOUkNOck1GYUtoWjNYc3BORlpHcW9sVF9oaTQ1eEVVN0wzVTA5YUtfdk9ScUxURUdR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-05 12:06:41",
+          "match_score": 28.15
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "개인정보 유출",
+      "reason": "웅진씽크빅과 11번가에서 다수 발생",
+      "score": 44.99,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+        "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+        "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가"
+      ],
+      "representative_article": {
+        "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+        "link": "https://www.etnews.com/20261205000090",
+        "source": "전자신문",
+        "published_dt": "2026-12-05 17:08:02",
+        "match_score": 44.99
+      },
+      "related_articles": [
+        {
+          "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+          "link": "https://www.etnews.com/20261205000090",
+          "source": "전자신문",
+          "published_dt": "2026-12-05 17:08:02",
+          "match_score": 44.99
+        },
+        {
+          "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+          "link": "https://www.yna.co.kr/view/AKR20261205045000030",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-05 17:43:52",
+          "match_score": 44.88
+        },
+        {
+          "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
+          "link": "https://www.chosun.com/economy/industry-company/2026/12/05/GM3DKMJZMM2TSMBXGFTDOYLFGU/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-05 19:22:41",
+          "match_score": 35.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "서울 집값",
+      "reason": "전국 집값 변화 및 군포·수원 급등",
+      "score": 32.09,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
+        "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?"
+      ],
+      "representative_article": {
+        "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
+        "link": "https://www.mk.co.kr/news/realestate/12226792",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-05 09:44:33",
+        "match_score": 32.09
+      },
+      "related_articles": [
+        {
+          "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?",
+          "link": "https://www.mk.co.kr/news/realestate/12226792",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 09:44:33",
+          "match_score": 32.09
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "시스템",
+      "score": 39.8,
+      "article_count": 11,
+      "source_count": 4,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+        "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+        "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+        "link": "https://www.yna.co.kr/view/AKR20261205045000030",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-05 17:43:52",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+          "link": "https://www.yna.co.kr/view/AKR20261205045000030",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-05 17:43:52",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 58.0,
+      "article_count": 10,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+        "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12226901",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-05 17:39:14",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226901",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:14",
+          "match_score": 38.09
+        },
+        {
+          "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226904",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226909",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226908",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226906",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 52.3,
+      "article_count": 9,
+      "source_count": 3,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+        "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
+        "“삼성전자, 美 냉각업체 모덱서스 인수 근접”...성사 땐 최대 규모 해외 M&A"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
+        "link": "https://www.chosun.com/economy/industry-company/2026/12/05/MJTDGNRQMM2TOMZWGRSDIYZRGI/",
+        "source": "조선일보-경제",
+        "published_dt": "2026-12-05 11:42:45",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
+          "link": "https://www.chosun.com/economy/industry-company/2026/12/05/MJTDGNRQMM2TOMZWGRSDIYZRGI/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-05 11:42:45",
+          "match_score": 37.3
+        },
+        {
+          "title": "삼성전자, 국내 기업 첫 수출 2000억달러 돌파…AI 메모리의 힘 - 파이낸셜투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncE1EVkZCNzNlTUdCbzJJaklYNE1oS0Nfam9NTDQ1OGpSZndNS3V3Sl9KcERMQXVfTHcxNDVyV01YWWkyc0E4ZUs4bzRldTM2NVdKYUJvZEFtcElhY3gwRWRpU3NWX09xR0HSAW5BVV95cUxNdGFfWEktN05yUVB0ZWVVZl9sbEJyTjVoN0VuQ205UVp2eFVwVHdLdGwwNGEwOXREZnlYZkxnS0NscWs2RWpmUjFIWW95SGZlN0dJaVVSTnl6NGFocTQyRlQzd2gxX3VLZ1IwN1N6UQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-05 16:59:28",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자·SK하이닉스 반도체 호황이라는데…59.5%에서 24.5%로 낮아진 ‘이 숫자’ - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwMUFtekhPRS1UbC1lVEMtWGdfNVZZOGxIUkVQNi1jbEJkdjRzT2xTZWpGdXJBXzRGdFUxd3E5UEFwUXE3OWpIMmtIV3BWR1VkanIybzg3VjRjZm9XRkFuSGxNVmFWN0c2RHctWQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-06 00:50:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "유럽, 첨단 반도체 생산거점 확보 나선다…삼성전자 첨단 팹 유치 가능성 부상 - 이코노미트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsaTZOcm9tN3VSWmc2YzNUZExBWjVRRmotck15VjZDdEpJYzZyOXZWMXFBQkZPSHFEeS1RY3FtS2FXRE04SG1XdWhfZU9RQjYyWTVWcDhtUW91UXQ4QllzOUN4YkVzZnF0SDhmaFlmazA4Yi1DVTRz?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-05 14:31:27",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자, 美 모덱서스 품나…AI 데이터센터 냉각 빅딜 가시권 - 청년일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sakVEZjViTkJnY0dpdGFxcWdXOG16Y0QzNFBTNkkzYS0zR0dTRGRfMDAtcVExeXpMOFFPQWl6Y1M1S0hxNEk5Q2R6b2xFQUNJd3pqMHJOWFdQUnNVVXJENUVB?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-05 11:59:48",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 54.3,
+      "article_count": 9,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+        "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12226901",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-05 17:39:14",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226901",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:14",
+          "match_score": 38.09
+        },
+        {
+          "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226904",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226909",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226908",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226906",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국토부",
+      "score": 28.4,
+      "article_count": 8,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]",
+        "권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 - 미담플러스",
+        "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 - 미담플러스",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQWFxVV9XNUVNT3l6UjhGQ0VVZTh3ejNVbkYxVnVzU1JqbHVfTE1YRXZJY3lYVUwzQXVvSDZtLVhoMFRSZ0V5ZHp5ZXRqZmNIRFBxQnpqdHRPcjVxdmdxclVR?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-05 22:12:15",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 - 미담플러스",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQWFxVV9XNUVNT3l6UjhGQ0VVZTh3ejNVbkYxVnVzU1JqbHVfTE1YRXZJY3lYVUwzQXVvSDZtLVhoMFRSZ0V5ZHp5ZXRqZmNIRFBxQnpqdHRPcjVxdmdxclVR?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-05 22:12:15",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신고가",
+      "score": 43.7,
+      "article_count": 8,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+        "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12226909",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-05 17:39:25",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226909",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 등촌동 주공10단지 37.67㎡ 8억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226907",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226904",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 28.49
+        },
+        {
+          "title": "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226908",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 28.49
+        },
+        {
+          "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12226906",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-05 17:39:25",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}

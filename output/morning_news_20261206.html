@@ -1,0 +1,2396 @@
+
+        <!DOCTYPE html>
+        <html lang="ko">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Morning News 2026.12.06</title>
+            <link rel="manifest" href="../manifest.json">
+            <script>
+              // Service Worker Registration
+              if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('../sw.js')
+                  .then(registration => {
+                    console.log('Service Worker registered:', registration);
+                  })
+                  .catch(error => {
+                    console.error('Service Worker registration failed:', error);
+                  });
+              }
+              
+              // 앱이 다시 활성화될 때 실행
+              document.addEventListener("visibilitychange", function() {
+                  if (document.visibilityState === 'visible') {
+                      checkForUpdate();
+                  }
+              });
+
+              // 앱 시작 시 자동 1회 업데이트 체크 (세션당 1회)
+              function runInitialAutoRefreshOnce() {
+                  const sessionKey = 'mnInitialAutoRefreshDone';
+                  if (sessionStorage.getItem(sessionKey) === '1') return;
+                  sessionStorage.setItem(sessionKey, '1');
+                  checkForUpdate();
+              }
+
+              document.addEventListener('DOMContentLoaded', function() {
+                  runInitialAutoRefreshOnce();
+              });
+
+              function checkForUpdate() {
+                  // 현재 페이지의 'Last-Modified' 헤더를 서버에 요청해서 확인
+                  fetch(window.location.href, { method: 'HEAD' })
+                      .then(response => {
+                          const serverLastModified = response.headers.get('Last-Modified');
+                          const localLastModified = localStorage.getItem('pageLastModified');
+
+                          if (!serverLastModified) return;
+
+                          // 첫 방문/초기 상태에서는 기준값만 저장하고 종료
+                          if (!localLastModified) {
+                              localStorage.setItem('pageLastModified', serverLastModified);
+                              return;
+                          }
+
+                          // 서버의 파일 수정 시간이 저장된 시간과 다르면 새로고침
+                          if (serverLastModified !== localLastModified) {
+                              localStorage.setItem('pageLastModified', serverLastModified);
+                              location.reload(true);
+                          }
+                      })
+                      .catch(err => console.log('Update check failed:', err));
+              }
+
+              // 처음 로드될 때 현재 페이지의 수정 시간을 저장
+              window.onload = function() {
+                  fetch(window.location.href, { method: 'HEAD' })
+                      .then(response => {
+                          const lastModified = response.headers.get('Last-Modified');
+                          if (lastModified) {
+                              localStorage.setItem('pageLastModified', lastModified);
+                          }
+                      });
+              };
+              
+              const SHARE_BASE_TEXT = "📰 오늘의 모닝뉴스 브리핑\n- 경제/거시: 5대 은행 중 2곳이 가계대출 연간 목표를 초과하며 대출 조이기가 계속되고 있다.\n- 부동산: 서울 집값은 꺾였으나 군포와 수원 권선구에서는 일주일 새 집값이 급등했다.\n- 국제: 러시아가 우크라이나에 야간 대규모 공습을 감행해 최소 4명이 숨지고 17명이 다쳤다.";
+
+              function buildShareInstallUrl() {
+                  const url = new URL(window.location.href);
+                  url.searchParams.set('from', 'share-install');
+                  return url.toString();
+              }
+
+              function showShareToast(message) {
+                  const toast = document.getElementById('shareToast');
+                  if (!toast) return;
+                  toast.textContent = message;
+                  toast.classList.add('show');
+                  setTimeout(() => toast.classList.remove('show'), 1300);
+              }
+
+              async function copyTextFallback(text) {
+                  if (navigator.clipboard && window.isSecureContext) {
+                      await navigator.clipboard.writeText(text);
+                      return;
+                  }
+
+                  const textarea = document.createElement('textarea');
+                  textarea.value = text;
+                  textarea.style.position = 'fixed';
+                  textarea.style.opacity = '0';
+                  document.body.appendChild(textarea);
+                  textarea.focus();
+                  textarea.select();
+                  document.execCommand('copy');
+                  textarea.remove();
+              }
+
+              function isLikelyMobileDevice() {
+                  if (navigator.userAgentData && typeof navigator.userAgentData.mobile === 'boolean') {
+                      return navigator.userAgentData.mobile;
+                  }
+                  return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+              }
+
+              async function shareMorningBriefing() {
+                  const shareInstallUrl = buildShareInstallUrl();
+                  const shareTitle = `Morning News $2026.12.06`;
+                  const shareText = `${SHARE_BASE_TEXT}
+
+모닝뉴스 앱에서 오늘의 흐름을 확인해보세요 👉 ${shareInstallUrl}`;
+
+                  // 데스크톱 PWA/브라우저에서는 Web Share API가 새 창만 떴다가 종료되는 케이스가 있어
+                  // 안정적으로 클립보드 복사 fallback을 우선 사용한다.
+                  if (!isLikelyMobileDevice()) {
+                      try {
+                          await copyTextFallback(`${shareTitle}
+${shareText}`);
+                          showShareToast('PC에서는 공유 문구를 클립보드에 복사했어요.');
+                          return;
+                      } catch (error) {
+                          console.error('Desktop share fallback failed:', error);
+                      }
+                  }
+
+                  if (navigator.share) {
+                      try {
+                          await navigator.share({
+                              title: shareTitle,
+                              text: shareText
+                          });
+                          return;
+                      } catch (error) {
+                          if (error && error.name === 'AbortError') return;
+                      }
+                  }
+
+                  try {
+                      await copyTextFallback(`${shareTitle}
+${shareText}`);
+                      showShareToast('브리핑 문구가 복사되었습니다.');
+                  } catch (error) {
+                      console.error('Share fallback failed:', error);
+                      alert('공유에 실패했습니다. 잠시 후 다시 시도해주세요.');
+                  }
+              }
+
+              // --- Gemini Navigator Overlay (in-app) ---
+              const GEMINI_NAV_URL = 'https://gemini-783885185452.us-west1.run.app/?embed=1';
+              let geminiLoaded = false;
+              let geminiLoadTimer = null;
+
+              function setGeminiLoading(isLoading) {
+                  const loading = document.getElementById('geminiLoading');
+                  if (!loading) return;
+                  loading.style.display = isLoading ? 'flex' : 'none';
+              }
+
+              function startGeminiLoadTimer() {
+                  if (geminiLoadTimer) clearTimeout(geminiLoadTimer);
+                  geminiLoadTimer = setTimeout(() => {
+                      if (!geminiLoaded) {
+                          setGeminiLoading(false);
+                      }
+                  }, 15000);
+              }
+
+              function openGeminiNavigator() {
+                  const overlay = document.getElementById('geminiOverlay');
+                  const frame = document.getElementById('geminiFrame');
+                  if (!overlay || !frame) return;
+
+                  // show
+                  overlay.classList.add('open');
+                  document.body.classList.add('no-scroll');
+
+                  // reset loading state
+                  setGeminiLoading(!geminiLoaded);
+                  startGeminiLoadTimer();
+
+                  // set src lazily (avoid background CPU)
+                  // NOTE: iframe.src property is auto-resolved even when attribute is "".
+                  // Use the attribute value to decide whether we've already loaded Gemini.
+                  const srcAttr = frame.getAttribute('src');
+                  if (!srcAttr || srcAttr === 'about:blank') frame.setAttribute('src', GEMINI_NAV_URL);
+              }
+
+              function closeGeminiNavigator() {
+                  const overlay = document.getElementById('geminiOverlay');
+                  if (!overlay) return;
+                  overlay.classList.remove('open');
+                  document.body.classList.remove('no-scroll');
+              }
+
+              function openGeminiInNewTab() {
+                  window.open('https://gemini-783885185452.us-west1.run.app/', '_blank', 'noopener,noreferrer');
+              }
+
+              function reloadGeminiNavigator() {
+                  const frame = document.getElementById('geminiFrame');
+                  if (!frame) return;
+                  geminiLoaded = false;
+                  setGeminiLoading(true);
+                  startGeminiLoadTimer();
+                  frame.setAttribute('src', `${GEMINI_NAV_URL}&t=${Date.now()}`);
+              }
+
+              document.addEventListener('keydown', (e) => {
+                  if (e.key === 'Escape') closeGeminiNavigator();
+              });
+              
+                // --- Animated Weather Logic ---
+                const weatherIcons = {
+                    sunny: `<svg class="weather-svg" viewBox="0 0 64 64"><circle class="sun" cx="32" cy="32" r="12"/><g stroke="#FFD60A" stroke-width="2"><line x1="32" y1="8" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="56"/><line x1="8" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="56" y2="32"/><line x1="15" y1="15" x2="19" y2="19"/><line x1="45" y1="45" x2="49" y2="49"/><line x1="15" y1="49" x2="19" y2="45"/><line x1="45" y1="19" x2="49" y2="15"/></g></svg>`,
+                    cloudy: `<svg class="weather-svg" viewBox="0 0 64 64"><path class="cloud" d="M46,38c0,4.4-3.6,8-8,8H24c-5.5,0-10-4.5-10-10c0-4.8,3.4-8.9,8-9.8c1.1-4.7,5.3-8.2,10-8.2c4,0,7.5,2.3,9.2,5.7C43.5,24.6,46,28,46,32v6z"/></svg>`,
+                    rainy: `<svg class="weather-svg" viewBox="0 0 64 64"><path class="cloud" d="M46,32c0,4.4-3.6,8-8,8H24c-5.5,0-10-4.5-10-10c0-4.8,3.4-8.9,8-9.8c1.1-4.7,5.3-8.2,10-8.2c4,0,7.5,2.3,9.2,5.7C43.5,24.6,46,28,46,32v6z"/><circle class="rain-drop" cx="24" cy="50" r="1.5"/><circle class="rain-drop" cx="32" cy="54" r="1.5"/><circle class="rain-drop" cx="40" cy="50" r="1.5"/></svg>`,
+                    snowy: `<svg class="weather-svg" viewBox="0 0 64 64"><path class="cloud" d="M46,32c0,4.4-3.6,8-8,8H24c-5.5,0-10-4.5-10-10c0-4.8,3.4-8.9,8-9.8c1.1-4.7,5.3-8.2,10-8.2c4,0,7.5,2.3,9.2,5.7C43.5,24.6,46,28,46,32v6z"/><circle class="snow-flake" cx="24" cy="52" r="2"/><circle class="snow-flake" cx="32" cy="56" r="2"/><circle class="snow-flake" cx="40" cy="52" r="2"/></svg>`,
+                    stormy: `<svg class="weather-svg" viewBox="0 0 64 64"><path class="cloud" d="M46,32c0,4.4-3.6,8-8,8H24c-5.5,0-10-4.5-10-10c0-4.8,3.4-8.9,8-9.8c1.1-4.7,5.3-8.2,10-8.2c4,0,7.5,2.3,9.2,5.7C43.5,24.6,46,28,46,32v6z"/><polygon fill="#FFD60A" points="30,44 24,54 34,54 30,64 40,52 30,52" /></svg>`
+                };
+
+                async function updateWeather() {
+                    try {
+                        const DEFAULT_WEATHER_COORDS = { lat: 37.68, lon: 126.82, label: '기본 지역(고양)' };
+                        if (!window.__weatherState) {
+                            window.__weatherState = {
+                                coords: DEFAULT_WEATHER_COORDS,
+                                locationLabel: DEFAULT_WEATHER_COORDS.label,
+                                geolocationResolved: false
+                            };
+                        }
+
+                        async function resolveWeatherCoords() {
+                            const state = window.__weatherState;
+                            if (state.geolocationResolved) return state.coords;
+                            state.geolocationResolved = true;
+
+                            if (!navigator.geolocation) return state.coords;
+
+                            try {
+                                const position = await new Promise((resolve, reject) => {
+                                    navigator.geolocation.getCurrentPosition(resolve, reject, {
+                                        enableHighAccuracy: false,
+                                        timeout: 8000,
+                                        maximumAge: 30 * 60 * 1000
+                                    });
+                                });
+
+                                state.coords = {
+                                    lat: position.coords.latitude,
+                                    lon: position.coords.longitude,
+                                    label: '내 위치'
+                                };
+                                state.locationLabel = '내 위치';
+                            } catch (geoErr) {
+                                console.warn('Geolocation unavailable, fallback to default:', geoErr);
+                            }
+
+                            return state.coords;
+                        }
+
+                        const coords = await resolveWeatherCoords();
+                        const lat = coords.lat;
+                        const lon = coords.lon;
+                        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=temperature_2m,precipitation_probability&daily=temperature_2m_max,temperature_2m_min&timezone=Asia%2FSeoul&past_days=1`;
+
+                        const res = await fetch(url);
+                        const data = await res.json();
+
+                        const temp = Math.round(data.current.temperature_2m);
+                        const max = Math.round(data.daily.temperature_2m_max[1]);
+                        const min = Math.round(data.daily.temperature_2m_min[1]);
+                        const code = data.current.weather_code;
+                        
+                        const curHour = new Date().getHours();
+                        const currIdx = 24 + curHour;
+                        const rainProb = data.hourly.precipitation_probability[currIdx] || 0;
+
+                        document.getElementById('temp-val').textContent = `${temp}°`;
+                        document.getElementById('weather-range').textContent = `${min}° / ${max}°`;
+                        document.getElementById('weather-desc').textContent = `강수 확률: ${rainProb}%`;
+                        const locationEl = document.getElementById('weather-location');
+                        if (locationEl) locationEl.textContent = `${window.__weatherState.locationLabel} 기준`;
+
+                        // 어제 동일 시간 기온과 실시간 비교
+                        try {
+                            const yesterdayTemp = data.hourly.temperature_2m[currIdx - 24];
+                            const diff = (data.current.temperature_2m - yesterdayTemp).toFixed(1);
+                            let diffMsg = "";
+                            const absDiff = Math.abs(diff);
+                            if (diff > 0) diffMsg = `어제보다 ${absDiff}° 높습니다`;
+                            else if (diff < 0) diffMsg = `어제보다 ${absDiff}° 낮습니다`;
+                            else diffMsg = "어제와 기온이 같습니다";
+                            
+                            const diffElement = document.getElementById('weather-diff-box');
+                            if (diffElement) diffElement.textContent = diffMsg;
+                        } catch (err) {
+                            console.error('Diff calculation error:', err);
+                        }
+
+                        let icon = weatherIcons.sunny;
+                        if ([1, 2, 3, 45, 48].includes(code)) icon = weatherIcons.cloudy;
+                        else if ([51, 53, 55, 61, 63, 65, 80, 81, 82].includes(code)) icon = weatherIcons.rainy;
+                        else if ([71, 73, 75, 77, 85, 86].includes(code)) icon = weatherIcons.snowy;
+                        else if ([95, 96, 99].includes(code)) icon = weatherIcons.stormy;
+
+                        document.getElementById('weather-icon-wrapper').innerHTML = icon;
+                    } catch (e) {
+                        console.error('Weather update failed:', e);
+                    }
+                }
+
+                updateWeather();
+                setInterval(updateWeather, 1800000);
+            </script>
+            
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@100;300;400;600;900&family=Russo+One&display=swap');
+            
+            :root {
+                --bg-color: #050505;
+                --surface: rgba(255, 255, 255, 0.03);
+                --surface-hover: rgba(255, 255, 255, 0.08);
+                --primary: #4facfe;
+                --text: #ffffff;
+                --text-secondary: #a0a0a0;
+                --border: rgba(255, 255, 255, 0.1);
+                --nav-bg: rgba(5, 5, 5, 0.8);
+                --card-priority-bg: rgba(79, 172, 254, 0.05);
+                --card-priority-border: #4facfe;
+                --related-bg: rgba(255, 255, 255, 0.02);
+                --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+
+            * {
+                box-sizing: border-box;
+                -webkit-tap-highlight-color: transparent;
+            }
+
+            body {
+                font-family: 'Outfit', 'Noto Sans KR', sans-serif;
+                background-color: var(--bg-color);
+                background: radial-gradient(circle at 50% 0%, #1a1a1a 0%, #050505 100%);
+                color: var(--text);
+                margin: 0;
+                padding: 0;
+                line-height: 1.6;
+                word-break: keep-all;
+            }
+
+            .container {
+                max-width: 600px;
+                margin: 0 auto;
+                padding: 20px;
+                padding-bottom: 100px;
+            }
+
+            header {
+                text-align: center;
+                margin-bottom: 50px;
+                padding: 60px 20px;
+                background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+                backdrop-filter: blur(30px);
+                border-radius: 40px;
+                border: 1px solid var(--border);
+                position: relative;
+                overflow: hidden;
+                box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            }
+
+            header::before {
+                content: '';
+                position: absolute;
+                top: -50%;
+                left: -50%;
+                width: 200%;
+                height: 200%;
+                background: radial-gradient(circle, rgba(79,172,254,0.15) 0%, transparent 60%);
+                z-index: 0;
+                animation: pulse 8s ease-in-out infinite alternate;
+            }
+
+            @keyframes pulse {
+                from { transform: scale(1); opacity: 0.5; }
+                to { transform: scale(1.1); opacity: 0.8; }
+            }
+
+            .header-meta {
+                position: relative;
+                z-index: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                margin-bottom: 15px;
+            }
+
+            .header-date {
+                font-size: 0.85rem;
+                font-weight: 300;
+                letter-spacing: 2px;
+                color: var(--primary);
+                text-transform: uppercase;
+            }
+
+            .header-time {
+                font-size: 0.7rem;
+                color: var(--text-secondary);
+                letter-spacing: 1px;
+            }
+
+            header h1 {
+                position: relative;
+                z-index: 1;
+                margin: 20px 0;
+                font-size: 3.5rem;
+                font-family: 'Russo One', sans-serif;
+                font-weight: 400;
+                text-transform: none;
+                letter-spacing: 1px;
+                line-height: 1;
+                color: #eeeeee;
+                /* 은은하고 차분한 글로우로 변경 */
+                text-shadow: 0 0 10px rgba(255, 255, 255, 0.2), 
+                             0 0 20px rgba(79, 172, 254, 0.1);
+                display: block;
+            }
+
+            .header-date {
+                font-size: 0.9rem;
+                font-weight: 600;
+                letter-spacing: 1px;
+                color: #4facfe;
+                margin-bottom: 4px;
+            }
+
+            .header-time {
+                font-size: 0.8rem;
+                color: var(--text-secondary);
+                font-weight: 300;
+            }
+
+            .section-title {
+                scroll-margin-top: 150px;
+                font-size: 1.1rem;
+                font-weight: 600;
+                margin: 40px 0 20px;
+                color: var(--text);
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                letter-spacing: 0.5px;
+            }
+            
+            .section-title::after {
+                content: '';
+                flex: 1;
+                height: 1px;
+                background: linear-gradient(90deg, var(--border), transparent);
+            }
+
+            .card {
+                background: var(--surface);
+                border-radius: 20px;
+                padding: 20px;
+                margin-bottom: 16px;
+                border: 1px solid var(--border);
+                transition: var(--transition);
+                text-decoration: none;
+                display: block;
+                color: inherit;
+                backdrop-filter: blur(10px);
+            }
+            
+            .card:hover {
+                transform: translateY(-4px);
+                background: var(--surface-hover);
+                border-color: rgba(255, 255, 255, 0.2);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            }
+
+            .card-title {
+                font-weight: 400;
+                font-size: 1.1rem;
+                line-height: 1.4;
+                margin-bottom: 12px;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                color: #efefef;
+            }
+
+            .card-meta {
+                font-size: 0.8rem;
+                color: var(--text-secondary);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                font-weight: 300;
+            }
+
+            .tag {
+                color: var(--primary);
+                font-size: 0.75rem;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+
+            /* Briefing Card */
+            .briefing-card {
+                background: var(--surface);
+                padding: 20px;
+                border-radius: 24px;
+                margin-bottom: 40px;
+                border: 1px solid var(--border);
+                backdrop-filter: blur(10px);
+            }
+            .briefing-title {
+                font-weight: 600;
+                font-size: 1rem;
+                margin-bottom: 12px;
+                color: var(--primary);
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                text-transform: uppercase;
+                letter-spacing: 1.5px;
+            }
+            .briefing-item {
+                padding: 15px 0;
+                border-top: 1px solid var(--border);
+            }
+            .briefing-label {
+                display: block;
+                font-weight: 600;
+                color: var(--primary);
+                font-size: 0.82rem;
+                margin-bottom: 6px;
+            }
+            .briefing-content {
+                display: block;
+                color: var(--text);
+                font-size: .96rem;
+                font-weight: 500;
+                line-height: 1.65;
+            }
+            .briefing-more { margin-top: 7px; color: var(--text-secondary); font-size: .87rem; line-height: 1.7; }
+            .briefing-more > summary { width: fit-content; color: var(--primary); cursor: pointer; font-weight: 600; }
+            .briefing-more > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+            .briefing-more p { margin: 9px 0 0; }
+
+            .weekly-bridge { margin: 18px 0; color: var(--text-secondary); font-size: .88rem; }
+            .weekly-bridge a { color: var(--primary); }
+            .all-articles { margin-top: 28px; border-top: 1px solid var(--border); padding-top: 16px; }
+            .all-articles > summary { cursor: pointer; font-weight: 600; color: var(--primary); padding: 12px 0; }
+            .all-articles > summary:focus-visible { outline: 2px solid var(--primary); }
+
+            .front-page { margin: 28px 0 36px; }
+            .front-page-heading { font-size: 1.1rem; margin-bottom: 6px; }
+            .front-page-intro { color: var(--text-secondary); font-size: .85rem; margin: 0 0 22px; }
+            .front-page-section { margin: 22px 0 32px; }
+            .front-page-section h3 { font-size: 1rem; margin: 0 0 12px; }
+            .front-page .card { margin-bottom: 10px; padding: 16px; }
+            .front-page .card-illustrated { display: flex; align-items: flex-start; gap: 14px; }
+            .front-page .card-illustrated .card-copy { min-width: 0; flex: 1; }
+            .front-page .card-illustrated .card-art { width: 68px; height: 68px; flex: none; border-radius: 10px; }
+            .front-page .card-illustrated .card-art[hidden] { display: none; }
+            .front-page .card-illustrated .card-title { display: -webkit-box; line-height: 1.45; margin-bottom: 0; }
+            .card-preview { margin: 7px 0 10px; color: var(--text-secondary); font-size: .86rem; line-height: 1.55; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+            .front-page .card-preview { margin: 7px 0 8px; -webkit-line-clamp: 3; }
+            /* Keep the full list scannable even when many RSS items contain photos. */
+            .all-articles .article-photo { display: block; float: right; width: 88px; height: 88px; object-fit: cover; border-radius: 10px; margin: 0 0 8px 14px; }
+            .front-page .article-photo { display: block; width: 68px; height: 68px; object-fit: cover; border-radius: 10px; flex: none; }
+            .article-photo-credit { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+            .all-articles .article-photo[hidden], .front-page .article-photo[hidden] { display: none; }
+            .all-articles .card::after { content: ''; display: block; clear: both; }
+            .all-articles .card-meta { gap: 12px; flex-wrap: wrap; }
+            .all-articles .card-meta span:last-child { white-space: nowrap; }
+            @media (max-width: 400px) {
+                .front-page .article-photo, .front-page .card-illustrated .card-art { width: 60px; height: 60px; }
+                .all-articles .article-photo { width: 72px; height: 72px; }
+            }
+            .front-page-more { display: inline-block; color: var(--primary); font-size: .85rem; padding: 6px 0; }
+            .related-sources > summary { cursor: pointer; color: var(--primary); font-size: .82rem; margin-top: 10px; }
+            .related-link { display: block; color: var(--text-secondary); font-size: .84rem; padding: 6px 0; }
+
+            .sentiment-box {
+                margin-top: 24px;
+                padding-top: 20px;
+                border-top: 1px solid var(--border);
+            }
+            .sentiment-row {
+                display: flex;
+                margin-bottom: 12px;
+                font-size: 0.85rem;
+            }
+            .sentiment-type {
+                font-weight: 600;
+                margin-right: 15px;
+                min-width: 50px;
+            }
+            .sentiment-items {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+            .sentiment-item {
+                background: var(--related-bg);
+                padding: 4px 10px;
+                border-radius: 8px;
+                border: 1px solid var(--border);
+                font-weight: 300;
+            }
+            .hojae { color: #ff4b4b; } 
+            .akjae { color: #4facfe; } 
+
+            .keyword-card {
+                background: linear-gradient(135deg, rgba(79, 172, 254, 0.08), rgba(255, 255, 255, 0.025));
+                border: 1px solid var(--border);
+                border-radius: 24px;
+                padding: 22px;
+                margin-bottom: 40px;
+                backdrop-filter: blur(10px);
+            }
+            .keyword-list {
+                display: flex;
+                flex-direction: column;
+                gap: 0;
+            }
+            .keyword-row {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            }
+            .keyword-row:last-child {
+                border-bottom: 0;
+            }
+            .keyword-row[open] {
+                padding-bottom: 12px;
+            }
+            .keyword-summary {
+                display: grid;
+                grid-template-columns: 42px 1fr auto 18px;
+                gap: 12px;
+                align-items: center;
+                padding: 12px 0;
+                cursor: pointer;
+                list-style: none;
+            }
+            .keyword-summary::-webkit-details-marker {
+                display: none;
+            }
+            .keyword-summary:hover .keyword-word {
+                color: #d7ecff;
+            }
+            .keyword-rank {
+                color: var(--primary);
+                font-size: 0.85rem;
+                font-weight: 700;
+                letter-spacing: 0.5px;
+            }
+            .keyword-main {
+                min-width: 0;
+            }
+            .keyword-word {
+                color: var(--text);
+                font-size: 1.02rem;
+                font-weight: 600;
+                line-height: 1.25;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .keyword-reason {
+                color: #c9d7e6;
+                font-size: 0.82rem;
+                line-height: 1.45;
+                margin: 2px 0 10px 54px;
+                font-weight: 300;
+            }
+            .keyword-expand-icon {
+                color: var(--text-secondary);
+                font-size: 0.75rem;
+                transition: transform 0.2s ease;
+            }
+            .keyword-row[open] .keyword-expand-icon {
+                transform: rotate(180deg);
+                color: var(--primary);
+            }
+            .keyword-details {
+                margin-left: 54px;
+                padding: 0 0 2px;
+            }
+            .keyword-articles {
+                display: flex;
+                flex-direction: column;
+                gap: 7px;
+            }
+            .keyword-article {
+                display: block;
+                color: #d7ecff;
+                text-decoration: none;
+                font-size: 0.86rem;
+                line-height: 1.4;
+                padding: 9px 11px;
+                border-radius: 12px;
+                background: rgba(79, 172, 254, 0.07);
+                border: 1px solid rgba(79, 172, 254, 0.18);
+                transition: var(--transition);
+            }
+            .keyword-article:hover {
+                background: rgba(79, 172, 254, 0.13);
+                border-color: rgba(79, 172, 254, 0.32);
+            }
+            .keyword-article-source {
+                display: block;
+                color: var(--text-secondary);
+                font-size: 0.72rem;
+                margin-top: 3px;
+            }
+            .keyword-meta {
+                color: var(--text-secondary);
+                font-size: 0.74rem;
+                margin-top: 4px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .keyword-count {
+                color: #d7ecff;
+                border: 1px solid rgba(79, 172, 254, 0.25);
+                border-radius: 999px;
+                padding: 4px 9px;
+                font-size: 0.75rem;
+                background: rgba(79, 172, 254, 0.08);
+                white-space: nowrap;
+            }
+
+            @media (max-width: 430px) {
+                .keyword-summary {
+                    grid-template-columns: 34px 1fr auto 14px;
+                    gap: 8px;
+                }
+                .keyword-details, .keyword-reason {
+                    margin-left: 42px;
+                }
+            }
+
+            /* Sticky Nav */
+            .sticky-nav {
+                position: sticky;
+                top: 0;
+                background: var(--nav-bg);
+                backdrop-filter: blur(20px);
+                z-index: 1000;
+                padding: 12px 20px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                gap: 8px;
+                border-bottom: 1px solid var(--border);
+            }
+            
+            .nav-pill {
+                padding: 8px 16px;
+                border-radius: 100px;
+                font-size: 0.8rem;
+                color: var(--text-secondary);
+                text-decoration: none;
+                white-space: nowrap;
+                transition: var(--transition);
+                font-weight: 400;
+                border: 1px solid transparent;
+            }
+            .nav-pill:active, .nav-pill.active {
+                background: var(--surface-hover);
+                color: var(--text);
+                border-color: var(--border);
+            }
+
+            /* --- Gemini Navigator Overlay (PWA in-app) --- */
+            body.no-scroll {
+                overflow: hidden;
+            }
+
+            .gemini-overlay {
+                position: fixed;
+                inset: 0;
+                z-index: 3000;
+                background: rgba(0, 0, 0, 0.85);
+                backdrop-filter: blur(18px);
+                display: none;
+            }
+            .gemini-overlay.open {
+                display: flex;
+                flex-direction: column;
+            }
+            .gemini-overlay-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+                padding: 12px 14px;
+                border-bottom: 1px solid var(--border);
+                background: rgba(5, 5, 5, 0.85);
+            }
+            .gemini-overlay-title {
+                font-size: 0.9rem;
+                font-weight: 600;
+                color: var(--text);
+                letter-spacing: 0.2px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                min-width: 0;
+            }
+            .gemini-overlay-actions {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+            .gemini-icon-btn {
+                width: 40px;
+                height: 40px;
+                border-radius: 12px;
+                border: 1px solid var(--border);
+                background: var(--surface);
+                color: var(--text);
+                cursor: pointer;
+                font-size: 1rem;
+                line-height: 1;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                transition: var(--transition);
+                text-decoration: none;
+                user-select: none;
+            }
+            .gemini-icon-btn:hover {
+                background: var(--surface-hover);
+                border-color: rgba(255, 255, 255, 0.2);
+            }
+            .gemini-overlay-body {
+                flex: 1;
+                position: relative;
+            }
+            .gemini-overlay-loading {
+                position: absolute;
+                inset: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                color: var(--text-secondary);
+                font-size: 0.9rem;
+                padding: 20px;
+                text-align: center;
+            }
+            .gemini-overlay-iframe {
+                width: 100%;
+                height: 100%;
+                border: 0;
+                background: #000;
+            }
+
+            .card.priority {
+                border-left: 3px solid var(--card-priority-border);
+                background: var(--card-priority-bg);
+            }
+            
+            .card.representative {
+                border-left: 3px solid rgba(79, 172, 254, 0.6);
+                background: rgba(79, 172, 254, 0.03);
+            }
+            
+            .sector-subheading {
+                font-weight: 600;
+                font-size: 0.95rem;
+                color: var(--primary);
+                margin-top: 24px;
+                margin-bottom: 12px;
+                padding-left: 8px;
+                border-left: 3px solid var(--primary);
+            }
+
+            details.related-sources {
+                font-size: 0.8rem;
+                margin-top: 15px;
+                border-top: 1px solid var(--border);
+                padding-top: 12px;
+            }
+            details.related-sources summary {
+                color: var(--text-secondary);
+                cursor: pointer;
+                outline: none;
+                list-style: none;
+                font-weight: 300;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+            .related-link {
+                display: block;
+                color: var(--primary);
+                text-decoration: none;
+                padding: 10px 14px;
+                margin-top: 8px;
+                background: var(--related-bg);
+                border-radius: 12px;
+                border: 1px solid var(--border);
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                font-weight: 300;
+            }
+
+            .weather-container {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                padding: 15px 35px;
+                background: rgba(255, 255, 255, 0.05);
+                backdrop-filter: blur(15px);
+                border-radius: 40px;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                width: fit-content;
+                margin: 25px auto 0;
+                position: relative;
+                z-index: 1;
+            }
+
+            #weather-icon-wrapper {
+                width: 50px;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            #weather-temp-main {
+                font-size: 1.4rem;
+                font-weight: 700;
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                color: #ffffff;
+            }
+
+            #weather-range {
+                font-size: 0.95rem;
+                color: #888;
+                font-weight: 400;
+            }
+
+            .weather-extra {
+                font-size: 0.85rem;
+                color: #4facfe;
+                margin-top: 4px;
+                font-weight: 500;
+            }
+
+            #weather-diff-box {
+                font-size: 0.85rem;
+                color: #ffb74d;
+                margin-top: 4px;
+                font-weight: 500;
+            }
+
+            /* Weather Icons SVGs */
+            .weather-svg {
+                width: 36px;
+                height: 36px;
+            }
+
+            .sun {
+                fill: #FFD60A;
+                animation: rotate 20s linear infinite;
+            }
+
+            .cloud {
+                fill: #8E8E93;
+            }
+
+            .rain-drop {
+                fill: #007AFF;
+                animation: rain 1s linear infinite;
+            }
+
+            .snow-flake {
+                fill: #FFFFFF;
+                animation: snow 2s linear infinite;
+            }
+
+            @keyframes rotate {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+
+            @keyframes rain {
+                0% { transform: translateY(-5px); opacity: 0; }
+                50% { opacity: 1; }
+                100% { transform: translateY(10px); opacity: 0; }
+            }
+
+            @keyframes snow {
+                0% { transform: translateY(-5px) rotate(0deg); opacity: 0; }
+                50% { opacity: 1; }
+                100% { transform: translateY(10px) rotate(360deg); opacity: 0; }
+            }
+
+            footer {
+                text-align: center;
+                margin-top: 60px;
+                color: #333;
+                font-size: 0.7rem;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+            }
+
+            .header-actions {
+                position: relative;
+                z-index: 1;
+                margin: 20px auto 0;
+                display: flex;
+                justify-content: center;
+            }
+
+            .action-btn {
+                background: transparent;
+                color: var(--text-secondary);
+                border: 1px solid var(--border);
+                padding: 10px 20px;
+                border-radius: 100px;
+                font-size: 0.75rem;
+                font-weight: 500;
+                cursor: pointer;
+                transition: var(--transition);
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+            .action-btn:hover {
+                border-color: var(--primary);
+                color: var(--text);
+                background: var(--surface);
+            }
+
+            .briefing-cta {
+                margin-top: 16px;
+                padding-top: 14px;
+                border-top: 1px solid var(--border);
+                font-size: 0.85rem;
+            }
+
+            .briefing-cta a {
+                color: var(--primary);
+                text-decoration: none;
+                font-weight: 400;
+            }
+
+            .share-toast {
+                position: fixed;
+                left: 50%;
+                bottom: 24px;
+                transform: translateX(-50%) translateY(20px);
+                background: rgba(10, 10, 10, 0.9);
+                color: #fff;
+                border: 1px solid var(--border);
+                border-radius: 12px;
+                padding: 10px 14px;
+                font-size: 0.82rem;
+                z-index: 4000;
+                opacity: 0;
+                pointer-events: none;
+                transition: all 0.25s ease;
+            }
+
+            .share-toast.show {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+
+        </style>
+        
+        </head>
+        <body>
+            <div class="container">
+                <header>
+                    <div class="header-meta">
+                        <span class="header-date">2026.12.06</span>
+                        <span class="header-time">Generated at 06:02:44</span>
+                    </div>
+                    <h1>Morning News</h1>
+                    
+        <div class="weather-container">
+            <div id="weather-icon-wrapper">
+                <!-- Dynamic SVG Icon -->
+            </div>
+            <div class="weather-details">
+                <div id="weather-temp-main">
+                    <span id="temp-val">--°</span>
+                    <span id="weather-range">--° / --°</span>
+                </div>
+                <div class="weather-extra" id="weather-desc">LOADING...</div>
+                <div class="weather-extra" id="weather-location">위치 확인 중...</div>
+                <div class="weather-diff-box" id="weather-diff-box">어제보다 4.9° 높습니다</div>
+            </div>
+        </div>
+        
+                    <div class="header-actions">
+                        <button class="action-btn" onclick="shareMorningBriefing()">📤 오늘 브리핑 공유</button>
+                    </div>
+                </header>
+        <div class="sticky-nav"><a href="../archive.html" class="nav-pill">🗓️ 아카이브</a><a href="#경제/거시" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">경제/거시 (19)</a><a href="#부동산" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">부동산 (27)</a><a href="#국제" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">국제 (10)</a><a href="#기업/산업" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">기업/산업 (33)</a><a href="#정치" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">정치 (9)</a><a href="#science" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">테크 (10)</a><a href="#인물별" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">👤 인물별 (8)</a></div><p class="weekly-bridge">한 주의 뉴스가 생활과 시장에 미치는 영향은 <a href="https://glamboy77-tech.github.io/sunday-radar/" rel="noopener noreferrer">Sunday Radar 주간 브리핑</a>에서 이어 읽으세요.</p><div class="briefing-card"><div class="briefing-title">⚡ Morning Briefing</div><div class="briefing-item"><span class="briefing-label">경제/거시</span><span class="briefing-content">5대 은행 중 2곳이 가계대출 연간 목표를 초과하며 대출 조이기가 계속되고 있다.</span></div><div class="briefing-item"><span class="briefing-label">부동산</span><span class="briefing-content">서울 집값은 꺾였으나 군포와 수원 권선구에서는 일주일 새 집값이 급등했다.</span></div><div class="briefing-item"><span class="briefing-label">국제</span><span class="briefing-content">러시아가 우크라이나에 야간 대규모 공습을 감행해 최소 4명이 숨지고 17명이 다쳤다.</span></div><div class="briefing-item"><span class="briefing-label">기업/산업</span><span class="briefing-content">삼성전자는 미국 냉각업체 모덱서스 인수를 막바지 협상 중이며 역대 최대 M&amp;A가 될 전망이다.</span></div><div class="briefing-item"><span class="briefing-label">정치</span><span class="briefing-content">국힘은 曺탄핵소추 대응에 고심하며 계파갈등 속 단일대오 동력에 우려를 표했다.</span></div></div><section class="front-page" aria-label="오늘의 읽을거리"><h2 class="front-page-heading">오늘 먼저 읽을 뉴스</h2><p class="front-page-intro">관심 분야에서 최대 세 꼭지씩 골랐습니다. 전체 기사는 아래에서 볼 수 있어요.</p><div class="front-page-section"><h3>경제/거시</h3><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/04/09/PYH2026040914520001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261204174400002" class="card-title" target="_blank" rel="noopener noreferrer">칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑</a><p class="card-preview">김수현 기자 = 컴퓨터와 태블릿PC 등 정보기술(IT) 기기 가격이 급등하면서 지난달 내구재 물가가 17년 2개월 만에 가장 ...</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/10/30/PYH2026103008430001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261205043400002" class="card-title" target="_blank" rel="noopener noreferrer">5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속</a><p class="card-preview">한지훈 채새롬 이도흔 기자 = 연말을 앞두고 5대 시중은행 중 2곳의 가계대출 증가액이 연간 관리 목표치를 이미 큰 폭으로 초...</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0UnhubE5aYW5qczI2M2E2RzNNYVMxME5pRjhPMl9mYzg4T3dLa2NvaTV5YURmRGhIa19GLXl3VmkxakVWeDZBU0FMb21lLWlZSXNUeEdDZEtHaDFjUEZR?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">[주간 월가 레이더] 美 금리 4.25% 시대 눈앞⋯2027년 긴축 강도가 증시 가른다 - 포커스온경제</a><p class="card-preview">[주간 월가 레이더] 美 금리 4.25% 시대 눈앞⋯2027년 긴축 강도가 증시 가른다 포커스온경제</p><div class="card-meta">키워드-금리환율코스피</div></div></div><a class="front-page-more" href="#경제/거시" onclick="document.querySelector('.all-articles').open = true">경제/거시 기사 전체 보기 →</a></div><div class="front-page-section"><h3>부동산</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQWFxVV9XNUVNT3l6UjhGQ0VVZTh3ejNVbkYxVnVzU1JqbHVfTE1YRXZJY3lYVUwzQXVvSDZtLVhoMFRSZ0V5ZHp5ZXRqZmNIRFBxQnpqdHRPcjVxdmdxclVR?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 - 미담플러스</a><p class="card-preview">권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 미담플러스</p><div class="card-meta">키워드-부동산정책</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPaVhGaGJDNlZMcHpQdURxeE9sSXhScXlraktWWmowU1hOMHhndVVPMkxEZzhDN0ppMTdwTXZoWVlYVU9oS29jNk1WX3M4TEEtbkxFX2dOUVpRSnpiSm9WY2dQNXM?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">GTX-B 춘천 연장 &#x27;원인자 부담&#x27; 추진 - G1방송</a><div class="card-meta">키워드-부동산정책</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE43dTlsNXZpcGkyekFNbk1SVW1UV0hqVmd0VEFMNWRBM3MwTC1tSHpfTldUNHRVN3l0cFZhYjE3OURrWHdJSm9UcjZBbEt4aDJhMjBmT2tZV1pGbWs?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% &#x27;지각&#x27; - 뉴스1</a><p class="card-preview">GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% &#x27;지각&#x27; 뉴스1</p><div class="card-meta">키워드-부동산정책</div></div></div><a class="front-page-more" href="#부동산" onclick="document.querySelector('.all-articles').open = true">부동산 기사 전체 보기 →</a></div><div class="front-page-section"><h3>국제</h3><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148338.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261205/135148337/1" class="card-title" target="_blank" rel="noopener noreferrer">러시아, 우크라이나에 야간 대규모 공습…최소 4명 사망 17명 부상</a><p class="card-preview">러시아가 4일 밤부터 5일 새벽에 걸쳐 우크라이나 수도 키이우를 비롯한 여러 지역에 탄도 미사일과 드론을 동원해 대규모 공습을 감행해 최소한 4명이 사망하고 17명이 부상했다. 볼로디미르 젤렌스키 우크라이나 대통령은 5일 텔레그램을 통해 러시아 야간 공격으로…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148073.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261205/135148076/2" class="card-title" target="_blank" rel="noopener noreferrer">뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망</a><p class="card-preview">미국 뉴욕 지하철에서 집단 폭행을 당해 중태에 빠졌던 40대 중국인 셰프가 결국 숨졌다. 경찰은 폭행 혐의로 10대 3명을 체포했으며, 검찰은 이 가운데 17세 소년에게 2급살인 혐의를 적용하는 방안을 검토하고 있다.4일(현지시간) CNN에 따르면 뉴욕에서…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261205000118" class="card-title" target="_blank" rel="noopener noreferrer">뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해</a><p class="card-preview">미국 뉴욕 지하철에서 10대들에게 집단폭행을 당한 중국계 40대 남성이 끝내 숨졌다. 검찰은 사건에 연루된 17세 용의자에게 2급 살인 혐의를 적용할 방침이다. 미성년자들이 연루된 대중교통 내 폭력 사건이 사망으로 이어지면서 뉴욕시의 지하철 치안 문제가 다시…</p><div class="card-meta">전자신문</div></div></div><a class="front-page-more" href="#국제" onclick="document.querySelector('.all-articles').open = true">국제 기사 전체 보기 →</a></div><div class="front-page-section"><h3>기업/산업</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261205000088" class="card-title" target="_blank" rel="noopener noreferrer">안성시·SK하이닉스, 반도체 방류수 &#x27;물길 변경&#x27; 추진…농업용수 취수도 개편</a><p class="card-preview">SK하이닉스가 용인 반도체클러스터 방류수의 고삼저수지 우회 배출을 추진한다. 5일 안성시에 따르면 시는 지난 4일 기후에너지환경부, SK하이닉스, 한국농어촌공사 등과 주민설명회를 열고 방류 경로 변경과 수질관리 대책을 설명했다. 다만 우회관로 공사에 걸리는…</p><div class="card-meta">전자신문</div><details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OW5LU2dpR1NKNlFET0FlQ1hRclhmRUpQV0NZNjFsRFJiellMRmxnOUdfSHVzc3FTZjBKVE54UkNXR2lacHJhYXZ6MGtNQQ?oc=5" class="related-link" target="_blank" rel="noopener noreferrer">안성시·SK하이닉스, 반도체 방류수 &#x27;물길 변경&#x27; 추진…농업용수 취수도 개편 - 전자신문 · 키워드-반도체AI</a></details></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://zdnet.co.kr/view/?no=20261205232938" class="card-title" target="_blank" rel="noopener noreferrer">&#x27;OLED 소재업체&#x27; 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생</a><p class="card-preview">[지디넷코리아]유기발광다이오드(OLED) 소재 합성·정제가 주력인 에스켐이 3분기 처음으로 반도체 공정 소재 매출을 올렸다. 5일 업계에 따르면 에스켐은 3분기 보고서에서 반도체 공정 첨가제 &#x27;스핀온 하드마스크&#x27;(Spin-on Hardmask, SOH)용…</p><div class="card-meta">ZDNetKorea</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204113700017_02_i_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261204113700017" class="card-title" target="_blank" rel="noopener noreferrer">[테크톡노트] AI가 세상을 이해하고 미래를 예측한다…&#x27;월드 모델&#x27;</a><p class="card-preview">유현민 기자 = 인공지능(AI)이 문장과 이미지, 영상을 만드는 수준을 넘어 현실 세계의 변화를 예측하는 기술로 발전하고 있다...</p><span class="article-photo-credit">사진: 연합뉴스-산업 RSS</span><div class="card-meta">연합뉴스-산업</div></div></div><a class="front-page-more" href="#기업/산업" onclick="document.querySelector('.all-articles').open = true">기업/산업 기사 전체 보기 →</a></div><div class="front-page-section"><h3>정치</h3><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112009370001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261205050900001" class="card-title" target="_blank" rel="noopener noreferrer">정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견</a><p class="card-preview">김정진 기자 = 더불어민주당 정청래 전 대표가 6일 오전 국회에서 기자회견을 연다.</p><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span><div class="card-meta">연합뉴스-정치</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120502860001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261205041300001" class="card-title" target="_blank" rel="noopener noreferrer">국힘, 曺탄핵소추 대응 부심…계파갈등 속 단일대오 동력 우려</a><p class="card-preview">박수윤 조다운 노선웅 기자 = 국민의힘이 더불어민주당의 조희대 대법원장 탄핵 추진에 맞서 대응 방안을 놓고 부심하고 있다.</p><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span><div class="card-meta">연합뉴스-정치</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120106810001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261205027651001" class="card-title" target="_blank" rel="noopener noreferrer">李대통령 &quot;사욕을 가치로 포장…극좌·극우선동 사익 연합 심각&quot;(종합)</a><p class="card-preview">설승은 기자 = 이재명 대통령은 5일 &quot;사욕을 좌파 또는 우파의 가치로 포장하고 극좌적 선동이 극우 선동과 만나 사익 연합을 ...</p><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span><div class="card-meta">연합뉴스-정치</div><details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://www.yna.co.kr/view/AKR20261205027600001" class="related-link" target="_blank" rel="noopener noreferrer">李대통령 &quot;사욕을 가치로 포장…극좌·극우선동 사익 연합 심각&quot; · 연합뉴스-정치</a></details></div></div><a class="front-page-more" href="#정치" onclick="document.querySelector('.all-articles').open = true">정치 기사 전체 보기 →</a></div></section><details class="all-articles"><summary>기사 원문 더 보기</summary><div id="경제/거시" class="section-title">경제/거시</div>
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120502520001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261205021000030" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">송미령 장관 "화천, 지역자산 활용 기본소득 모범 사례"</a>
+                    <p class="card-preview">한주홍 기자 = 송미령 농림축산식품부 장관은 5일 강원 화천군을 방문해 지역자산을 재원으로 하는 농어촌 기본소득 사업 추진 현...</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-경제 · 통신</span>
+                        <span>12.05 14:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205028900530_01_i_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261205028900530" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">노동장관, '첫 단체협약' 리노공업 방문 "일터 민주주의 출발점"</a>
+                    <p class="card-preview">한혜원 기자 = 김영훈 고용노동부 장관은 5일 부산 소재 리노공업의 노사 상생협약 체결식에 참석했다.</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-경제 · 통신</span>
+                        <span>12.05 11:11</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/04/09/PYH2026040914520001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261204174400002" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑</a>
+                    <p class="card-preview">김수현 기자 = 컴퓨터와 태블릿PC 등 정보기술(IT) 기기 가격이 급등하면서 지난달 내구재 물가가 17년 2개월 만에 가장 ...</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-경제 · 통신</span>
+                        <span>12.06 05:53</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/10/30/PYH2026103008430001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261205043400002" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속</a>
+                    <p class="card-preview">한지훈 채새롬 이도흔 기자 = 연말을 앞두고 5대 시중은행 중 2곳의 가계대출 증가액이 연간 관리 목표치를 이미 큰 폭으로 초...</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-경제 · 통신</span>
+                        <span>12.06 05:50</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20260206.e400a9bc9b52406ba6efed1a1b73cff0_R.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-경제 RSS</span>
+                    <a href="https://www.mk.co.kr/news/economy/12226884" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">유제품 빼고 가격 다 떨어졌다…그래도 1년 전보다는 비싸다는데</a>
+                    <p class="card-preview">세계식량가격지수 두달 연속 하락 설탕·곡물 전달比 각 9.7% 2.8%↓ 전년 동월로 따졌을땐 설탕 23.6%↑세계식량가격지수가 두 달 연속 하락했다. 설탕 가격지수가 전달보다 9..</p>
+                    <div class="card-meta">
+                        <span>매일경제-경제 · 경제</span>
+                        <span>12.05 16:20</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204044800061_01_i_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261204044800061" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑</a>
+                    <p class="card-preview">(용인=연합뉴스) 김광호 기자 = 경기 용인시는 민선 9기 일자리 창출 목표를 10만 2천개로 설정했다고 5일 밝혔다.</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-경제 · 통신</span>
+                        <span>12.05 10:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.abbabbbbe4874af58a70737c5a372d02_R.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-경제 RSS</span>
+                    <a href="https://www.mk.co.kr/news/economy/12226929" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">“죽겠다” 말한 뒤 추락사한 아들…보험금 지급 거절한 보험사, 법원 판단은 [어쩌다 세상이]</a>
+                    <p class="card-preview">여자친구와 다툰 뒤 만취 상태서 추락사 보험사, 119 신고 내용 근거로 보험금 거절 법원 “고의 사고 단정할 수 없어” 고의 사고에 대한 입증책임 보험사에상해보험은 우연한 사고로..</p>
+                    <div class="card-meta">
+                        <span>매일경제-경제 · 경제</span>
+                        <span>12.05 19:41</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/05/rcv.YNA.20261201.PYH2026120114390001300_R.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-경제 RSS</span>
+                    <a href="https://www.mk.co.kr/news/economy/12226916" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">원유 도입 시점에 갈린 정유사 손실보전액…결국 ‘조삼모사’ 되나?</a>
+                    <p class="card-preview">회사별 평균 재고 보유기간 적용 유가 상승·하락기에 유불리 역전 정부 “전체 정산 과정서 차이 상쇄”석유제품 최고가격제에 따른 첫 손실보전액 산정에서 원유 도입 시점에 따라 갈린 ..</p>
+                    <div class="card-meta">
+                        <span>매일경제-경제 · 경제</span>
+                        <span>12.05 18:11</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120304500001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261205030151001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">野 "韓 학력세탁 고발"…'연대 출신' 與의원 "동문 자랑스럽다"(종합)</a>
+                    <p class="card-preview">박수윤 김정진 기자 = 여야는 5일에도 한준호 행정안전부 장관 후보자를 중심으로 11·23 개각 인사에 대한 공방을 이어갔다.</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-정치 · 통신</span>
+                        <span>12.05 17:32</span>
+                    </div>
+                    <details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://www.yna.co.kr/view/AKR20261205030152001" class="related-link" target="_blank" rel="noopener noreferrer">野 &quot;韓 학력세탁 고발&quot;…&#x27;연대 출신&#x27; 與의원 &quot;동문 자랑스럽다&quot;(종합2보) · 연합뉴스-정치</a></details>
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/10/21/PYH2026102119420005700_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261205050400001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">與김영진 "유시민 말은 수명끝난 이월상품…이제 그만할 때"</a>
+                    <p class="card-preview">김정진 기자 = &#x27;원조 친명(친이재명)&#x27;인 더불어민주당 김영진 의원은 5일 이재명 대통령을 강도 높게 비판하고 있는 범여권 논...</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-정치 · 통신</span>
+                        <span>12.05 19:57</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.etnews.com/20261205000104" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">토스트 얼마나 잘구우면…조회수 1000만 찍은 알바생에 500만원 쐈다</a>
+                    <p class="card-preview">한 토스트 프랜차이즈 매장에서 촬영된 아르바이트생의 작업 영상이 유튜브에서 1000만 회 이상의 조회수를 기록하며 화제를 모았다. 영상의 인기가 브랜드 인지도를 높이는 효과로 이어지자 본사는 해당 직원에게 현금 500만원을 지급했다. 5일 이삭토스트에 따르면…</p>
+                    <div class="card-meta">
+                        <span>전자신문 · 테크</span>
+                        <span>12.05 17:46</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://www.chosun.com/resizer/v2/MOZ7RBUKCZCX3KNVKLZHS7JP6Q.png?auth=f68695299a4755031955701e3d10f5c0216f99e0b16edeac8c42ea564d3d68cf&amp;smart=true&amp;width=2904&amp;height=1543" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                    <a href="https://www.chosun.com/economy/weeklybiz/2026/12/06/OICXHT4O6BCBJNFCVTEEJSFZZY/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">매일 1개씩, 기다림마저 상품… 19세기 유행이 Z세대에 통했다</a>
+                    
+                    <div class="card-meta">
+                        <span>조선일보-경제 · 언론</span>
+                        <span>12.06 03:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0UnhubE5aYW5qczI2M2E2RzNNYVMxME5pRjhPMl9mYzg4T3dLa2NvaTV5YURmRGhIa19GLXl3VmkxakVWeDZBU0FMb21lLWlZSXNUeEdDZEtHaDFjUEZR?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[주간 월가 레이더] 美 금리 4.25% 시대 눈앞⋯2027년 긴축 강도가 증시 가른다 - 포커스온경제</a>
+                    <p class="card-preview">[주간 월가 레이더] 美 금리 4.25% 시대 눈앞⋯2027년 긴축 강도가 증시 가른다 포커스온경제</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.06 05:03</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락 - 기호일보</a>
+                    <p class="card-preview">[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락 기호일보</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.05 12:08</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwUVZPd3dROEtnMmttaTNxQVc4MnVuckctQ2dIcEdENXNLUF9ZNHdhWGZ5a2RKak9fZEdISHl0dWtXbE5kWENLUHlRMGNyTl85RG5JRFNvX2FUd0pKWVhSeg?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 '한시적 자금' - 뉴시스</a>
+                    <p class="card-preview">외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 &#x27;한시적 자금&#x27; 뉴시스</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.06 00:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlS0kxaGpGNlB0RVpWWGhUZXJQaHVxdC1rZU9OaWNjUnBpUjBqaXlxS2lYVk1RWlhnTTg3UTY5SHF5VEpkNE40TGwtZk1uUzBna2dzQ3BsWVk?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">오픈AI발 충격에 국내 증시 급락⋯코스피·코스닥 매도 사이드카 발동 - 경북신문</a>
+                    <p class="card-preview">오픈AI발 충격에 국내 증시 급락⋯코스피·코스닥 매도 사이드카 발동 경북신문</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.06 01:12</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVQTBWNmo4Vy1fRVBwdXlUTGRORjU1TXd5LUpQYzJFYnp3eDVYcnctVGJuVTNnS0tSZzR1VnlWV2ZOODQwc2dBSXVGVnJqRFo3RjhtaUtsNUd3WUhFdHAyLdIBeEFVX3lxTE55THNlSktSdEcwTmVZblA4YWR3Skt5MnJUSktFal9ZUkpUdDdjc0tOamk2YkVfMTBFb2k4YVlfWmhCbWpselc4LUxPaFQ4RVBjUkhEbjhFMFh2S2pLZmFuNzZ4WHBaanI0NDhOWW8wUnp5YURUNzI4NA?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">"코스피 상승은 일시적 반등…내년 상반기 증시 다시 조정받을 수도" - 뉴시스</a>
+                    <p class="card-preview">&quot;코스피 상승은 일시적 반등…내년 상반기 증시 다시 조정받을 수도&quot; 뉴시스</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.05 21:31</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE00a0l2SjlqZ0hlNjFiUFRSVGZVWnR1UWtmMVNST2xlOWx3WGs2UzFUYTc0OWZJSEpaSTMxVVJZV3UwOHNxdmJCeXczV3lkWDZBQ3UzaHQzTnBVcUlBeGI0R9IBeEFVX3lxTE5QR1drMW1vUUVIWG5mempaZVpSNXFRbGZNTGZrM0dVTDRCVE5ReW5Cbnl0S1N2ZkdGeTljVDB3OUk0cEY4RV8xYWgtOXhtcGVLbGRjWTJZYV9KMThCbWlSN0ZZN2M4ZExQV3lGb2FVT1lBYzMxX0pyMA?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">"1300원대 환율은 인위적…지금은 돈 벌 때 아닌 '지킬 때'" - 뉴시스</a>
+                    <p class="card-preview">&quot;1300원대 환율은 인위적…지금은 돈 벌 때 아닌 &#x27;지킬 때&#x27;&quot; 뉴시스</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.05 22:12</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://www.chosun.com/resizer/v2/GFQTKNJUGY4TCODEGBRTQMBTGM.jpg?auth=ad31862284a81110c3eb43745015415b21e365b17e8e7a9b6f8136e20352d639&amp;smart=true&amp;width=3204&amp;height=3402" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                    <a href="https://www.chosun.com/economy/stock-finance/2026/12/05/GNRTGZJZMI3DIYJZGVTGCYTGGQ/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">AI에 흔들린 비트코인 ‘안전자산’ 공식… 가격 반토막에 58% 손실권</a>
+                    <p class="card-preview">비트코인 가격이 급락하면서 전체 유통량의 약 58%가 손실권이라는 분석이 제기됐다. 미 중앙은행의 금리 인상 기조와 기관의 자금 이탈로 약세에 양자컴퓨터의 암호 해독 가능성까지 악재가 겹치면서 시장에 공포가 확산했다. 5일 디지털 자산(가상 자산) 리서치…</p>
+                    <div class="card-meta">
+                        <span>조선일보-경제 · 언론</span>
+                        <span>12.05 09:31</span>
+                    </div>
+                    
+                </div>
+                <div id="부동산" class="section-title">부동산</div>
+                <div class="card priority">
+                    <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.051a437c0e7949d086f9bc4ec4ed0b7d_R.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-부동산 RSS</span>
+                    <a href="https://www.mk.co.kr/news/realestate/12226939" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">“자양동 양꼬치거리에 무슨 일?”…노포 주변 빌라값 두배 ‘껑충’</a>
+                    <p class="card-preview">신통기획·모아타운 등 개발호재 자양4동A구역, 2999가구 대단지 자양4동B구역선 다세대주택 2배↑ ‘양꼬치거리’ 상가 갈등우려 목소리 “입지 좋더라도 가능성 예단은 안돼”서울 광..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 20:59</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226901" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">용산구 나인원한남 150억원·강남구 현대6차 67억원·서초구 래미안원베일리 66억 9천만원… 서울 아파트 고가 거래 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 아파트 거래 중 최고 금액은 150억 원이며, 66억 9천만 원 이상 고가 거래 3건이 확인됐다. ..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20260928.99a1883aded54517bfc203676a570b0f_R.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-부동산 RSS</span>
+                    <a href="https://www.mk.co.kr/news/realestate/12226855" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">“내년 내 집 마련 기회 온다”…10억대 아파트 쏟아진다는데</a>
+                    <p class="card-preview">보유세·양도세 부담 다주택자 매도 전망 임대사업자 매물 내년 연중 나올 가능성 금리 인상기에 무리한 ‘영끌’은 경계해야기준금리 인상과 대출 규제 여파로 주택 매수심리가 위축된 가운..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 13:38</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPaVhGaGJDNlZMcHpQdURxeE9sSXhScXlraktWWmowU1hOMHhndVVPMkxEZzhDN0ppMTdwTXZoWVlYVU9oS29jNk1WX3M4TEEtbkxFX2dOUVpRSnpiSm9WY2dQNXM?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">GTX-B 춘천 연장 '원인자 부담' 추진 - G1방송</a>
+                    
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 21:51</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE43dTlsNXZpcGkyekFNbk1SVW1UV0hqVmd0VEFMNWRBM3MwTC1tSHpfTldUNHRVN3l0cFZhYjE3OURrWHdJSm9UcjZBbEt4aDJhMjBmT2tZV1pGbWs?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% '지각' - 뉴스1</a>
+                    <p class="card-preview">GTX-D·E·F 띄웠지만…3기 신도시 교통대책 87% &#x27;지각&#x27; 뉴스1</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.06 05:40</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9HM3pNa2twZ2diX2lZS3UyYk9fMGc5ZUN3X216WFVISmZfMGwyRWZOV0lyWVNodW5FYlJfNFM1eVNyNnFoRFp5T0w0TFJkZTdXSDBaZWxKS2g1ZUh2NHBnY1N6alNNazBMZXVzcA?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[영종 교통망 심층진단] GTX-D·E에 KTX까지…영종 철도시대, 정작 주민들은 어디서 타나 - 영종뉴스</a>
+                    <p class="card-preview">[영종 교통망 심층진단] GTX-D·E에 KTX까지…영종 철도시대, 정작 주민들은 어디서 타나 영종뉴스</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.06 01:18</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PSm9LRVAwOU1oY3ppa2IxTzlITFNMNi16SnlrR0RrVTlIWl80d3BJaENvSEJ1SUxRNTkyYXp5c1JaSXRsNEhBMXQ0eXRkOGVwa09ENWV6WW5VdnlidVhTVjhaZ1V2U2c?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[제5차 국가철도망 집중분석③] GTX 2기 시대 개막 - 국토교통신문</a>
+                    <p class="card-preview">[제5차 국가철도망 집중분석③] GTX 2기 시대 개막 국토교통신문</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 23:10</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQWFxVV9XNUVNT3l6UjhGQ0VVZTh3ejNVbkYxVnVzU1JqbHVfTE1YRXZJY3lYVUwzQXVvSDZtLVhoMFRSZ0V5ZHp5ZXRqZmNIRFBxQnpqdHRPcjVxdmdxclVR?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 - 미담플러스</a>
+                    <p class="card-preview">권칠승이 당정협의서 촉구한 GTX-C 병점 연장… 국토부, 본선 동시 개통 목표로 추진 미담플러스</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 22:12</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE91b2ZCZllzWGx2MEpuN0RRckFrcmJZYi1rbjdxaTZCS0taNzRLTDB1ODVNVTNhMHl6QTllUkJuYjF3aW9ZUmIzNF9jSVBYdlNpZHVoQk9FeEJYNnd4V1BkUnZGdUR1UHgycGc?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">의정부시, 8호선 연장·GTX-F 국가계획안 동시 반영 - 천지일보</a>
+                    <p class="card-preview">의정부시, 8호선 연장·GTX-F 국가계획안 동시 반영 천지일보</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 19:42</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFB3Q2hPV29QcWFmdUtkWVBlZ0JrWVZ6eEhYWXUwZi1uQXg4VVlFQTQ2QzZWVmg0Um1ZNllDNG1Gd0VKVzV3RTNoNWtjajZtSk5MVTB0LW1aUnlPSzhIT2cydlNtLU5DWThuTnJ3X0hFTFQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[속보]여의도 미성아파트, ‘아일렉스 상가 빼고 재건축’ 의결…장기 표류 막기 위한 승부수 - 하우징타임즈</a>
+                    <p class="card-preview">[속보]여의도 미성아파트, ‘아일렉스 상가 빼고 재건축’ 의결…장기 표류 막기 위한 승부수 하우징타임즈</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 13:40</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE82T2J6MmJMTUhja0N2a2ozUzdmeVlmN1pPbXBnaG1BNjlQUE11d0dJZmt6cW9qY1pQbk1hTVN6Y2VaQmpfcGNiZ1hJTk8yNDJfX1BsTWRPakVfQQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">"내 생애 재건축 될까 했는데"…요즘 분위기 확 달라진 동네 [이슬기의 새집다오] - 한국경제</a>
+                    <p class="card-preview">&quot;내 생애 재건축 될까 했는데&quot;…요즘 분위기 확 달라진 동네 [이슬기의 새집다오] 한국경제</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 10:30</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226904" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 은평구 응암동 응암푸르지오 전용 59.58㎡가 8억 2천만원에 거래되며 해당 면적 최근 3년 내 신..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226909" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 서울 강동구 암사동한솔아파트 전용 84.73㎡가 14억 3500만원에 거래되며 최근 3년 내 신고가를 경신했다. 항목 내용 항목 내용 준공 2002년 1월 세대수 2..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226908" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 영등포구 당산반도유보라팰리스 전용 84.99㎡ 거래가 17억 8천만원에 체결되며 해당 면적 기준 최..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226906" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 마포구 아현동 마포래미안푸르지오3단지 전용 84.8919㎡가 25억원에 거래되며 해당 단지·면적 기..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226905" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">마포구 상암월드컵파크12단지 59.73㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토교통부 실거래가 시스템에 신규 등록된 서울 마포구 상암동 상암월드컵파크12단지 전용 59.73㎡가 10억 8,000만 원에 거래되며 동일 ..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226907" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">강서구 등촌동 주공10단지 37.67㎡ 8억 5천만원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 강서구 등촌동 주공10단지 전용 37.67㎡ 거래가 8억 5천만원에 체결돼 최근 3년 내 신고가를 ..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226902" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">강북구 송천센트레빌 59.818㎡ 12억원… 최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 강북구 미아동 송천센트레빌 전용 59.818㎡ 거래가 12억원을 기록하며 동일 면적 기준 최근 3년..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.mk.co.kr/news/realestate/12226903" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">노원구 상계주공5단지 31.98㎡, 7억 300만원에 거래…최근 3년 신고가 [MAI부동산]</a>
+                    <p class="card-preview">MAI 부동산 2026년 12월 4일 국토부 실거래가 시스템에 신규 등록된 서울 노원구 상계동 상계주공5단지 전용 31.98㎡ 거래가 7억 300만원을 기록하며 최근 3년 내 신고..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 17:39</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.44de57ea8eac4e9e82c700e163682635_R.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-부동산 RSS</span>
+                    <a href="https://www.mk.co.kr/news/realestate/12226792" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일?</a>
+                    <p class="card-preview">서울 아파트값이 하락세로 돌아섰지만 경기 남부 일부 지역에서는 여전히 가파른 상승세가 이어지고 있다. 경기 남부의 대표적인 인기 주거지역 상승세가 둔화하는 가운데 용인 기흥·군포·..</p>
+                    <div class="card-meta">
+                        <span>매일경제-부동산 · 부동산</span>
+                        <span>12.05 09:44</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    <img class="article-photo" src="https://image.chosun.com/sitedata/thumbnail/202612/05/2026120500520_0_thumb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 땅집고-부동산 RSS</span>
+                    <a href="https://realty.chosun.com/site/data/html_dir/2026/12/05/2026120500526.html" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">"빨래 걱정 끝" 건조기 있는 서울·부산 역세권 단기임대 10선</a>
+                    <p class="card-preview">[땅집고] 출장이나 이사 공백기에 외부에서 몇 주씩 머무는 경우 빨래를 말리는 일은 숙소 선택의 중요한 조건이다. 세탁기를 갖춘 숙소라도 건조기가 없으면 빨래 널 공간이 따로 있어야 하고 장마철이나 겨울에는 불편이 커질 수 있다. 건조기 유무가 단기 임대…</p>
+                    <div class="card-meta">
+                        <span>땅집고-부동산 · 부동산</span>
+                        <span>12.05 14:45</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card priority">
+                    
+                    <a href="https://www.etnews.com/20261205000053" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">술 잘못 마셨다가 마을 주민 25명 숨져…'가짜 술' 뭐길래</a>
+                    <p class="card-preview">인도 동부에서 불법 주류로 추정되는 술을 마신 주민 최소 25명이 숨지고 36명이 병원에서 치료를 받고 있다. 일부 환자가 위중한 상태인 것으로 알려지면서 사망자가 추가로 발생할 가능성도 제기된다. 현지 당국은 술에 유해 물질이 포함됐는지를 조사하고 있다…</p>
+                    <div class="card-meta">
+                        <span>전자신문 · 테크</span>
+                        <span>12.05 16:50</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4zZFZuTU9qSXRqQ19kbDladC1nTGMzZkQzZXRyVDBwVk5KZG5kckJkOExFaWhDbUh5SS1yWmg5VGN4WlBBYUxhcmhkWXQwbTMyb05GWm9TVWxka3JuODNvZm9TVnF2ZkwtNEHSAW9BVV95cUxPU3E0b0o3WVJvVzJ3eURDSTVZVlRrbmpfaFdnUG5fSmhQX3hGcUNYSVFaMEIyOE95cEdzZHVZNjZmX3d3LThLVUtKUEgxWWE2NDF3REFtVWFtaWwtbGszeEpMSkdsV0x6NWk4V0ZhcHc?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">평당 '1억' 넘길까...'디에이치 반포124' 분양가 재심의한다 - 머니투데이</a>
+                    <p class="card-preview">평당 &#x27;1억&#x27; 넘길까...&#x27;디에이치 반포124&#x27; 분양가 재심의한다 머니투데이</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 21:34</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ldmc3bVRJMXRLVWtVejNLcFNjOEZCblBYeEY0QUFCaUN3U1htWl9iZEswb3d2UTh1aUh4ZUpZWmNJU3dGUGpmZUJDbUV6dEVraGM5MXN3c3Iwejg?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">서해안권 전세수급지수 ‘경기도 최고’...“전세 부족한데 부천시 규제 완화는 언제쯤?” - 경기일보</a>
+                    <p class="card-preview">서해안권 전세수급지수 ‘경기도 최고’...“전세 부족한데 부천시 규제 완화는 언제쯤?” 경기일보</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 17:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwUVZPd3dROEtnMmttaTNxQVc4MnVuckctQ2dIcEdENXNLUF9ZNHdhWGZ5a2RKak9fZEdISHl0dWtXbE5kWENLUHlRMGNyTl85RG5JRFNvX2FUd0pKWVhSeg?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 '한시적 자금' - 뉴시스</a>
+                    <p class="card-preview">외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 &#x27;한시적 자금&#x27; 뉴시스</p>
+                    <div class="card-meta">
+                        <span>키워드-금리환율코스피 · 키워드</span>
+                        <span>12.06 00:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9INV9xQmhxX0IwQ0ZXQ216dGFRc2p4blY5WjhNdTBRaFJiTThKa1ZvcGRSRmc4U0VUTkllT1E0aTFsRld1bkVKVU0xMjVNMWYxQXllWXdqaUtSbWM2X19XZ294MnV1WTdBT3VJ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[보푸라기]전세계약 일찍 끝났다면 이 보험료 꼭 환급받으세요 - 비즈워치</a>
+                    <p class="card-preview">[보푸라기]전세계약 일찍 끝났다면 이 보험료 꼭 환급받으세요 비즈워치</p>
+                    <div class="card-meta">
+                        <span>키워드-부동산정책 · 키워드</span>
+                        <span>12.05 12:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://www.chosun.com/resizer/v2/MNRDONJWGY3GEMRYGM2WEYRUMQ.jpg?auth=4f57715abecc34f8dc6c31feb4cdb91dd0e644ed6c6e244adc533077b00fd50f&amp;smart=true&amp;width=600&amp;height=392" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                    <a href="https://www.chosun.com/economy/realty/apartment_sales/2026/12/05/GE4DKMJXHFSTEOBRHBRTMMZRGI/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">'송도 대광로제비앙 모아엘가' 오는 7일부터 청약 접수 나선다</a>
+                    <p class="card-preview">[땅집고] 대광건영과 모아건설산업은 인천 연수구 송도국제도시 11공구 RC2블록에 들어서는 ‘송도 대광로제비앙 모아엘가’의 청약 일정을 오는 7일 특별공급을 시작으로 본격화한다. 5일 분양업계에 따르면 송도 대광로제비앙 모아엘가는 오는 8일 1순위, 9일…</p>
+                    <div class="card-meta">
+                        <span>조선일보-경제 · 언론</span>
+                        <span>12.05 09:00</span>
+                    </div>
+                    <details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402268.html" class="related-link" target="_blank" rel="noopener noreferrer">&#x27;송도 대광로제비앙 모아엘가&#x27; 오는 7일부터 청약 접수 나선다 · 땅집고-부동산</a></details>
+                </div>
+                <div id="국제" class="section-title">국제</div>
+                <div class="card priority">
+                    
+                    <a href="https://www.etnews.com/20261205000118" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해</a>
+                    <p class="card-preview">미국 뉴욕 지하철에서 10대들에게 집단폭행을 당한 중국계 40대 남성이 끝내 숨졌다. 검찰은 사건에 연루된 17세 용의자에게 2급 살인 혐의를 적용할 방침이다. 미성년자들이 연루된 대중교통 내 폭력 사건이 사망으로 이어지면서 뉴욕시의 지하철 치안 문제가 다시…</p>
+                    <div class="card-meta">
+                        <span>전자신문 · 테크</span>
+                        <span>12.05 19:40</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148338.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148337/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">러시아, 우크라이나에 야간 대규모 공습…최소 4명 사망 17명 부상</a>
+                    <p class="card-preview">러시아가 4일 밤부터 5일 새벽에 걸쳐 우크라이나 수도 키이우를 비롯한 여러 지역에 탄도 미사일과 드론을 동원해 대규모 공습을 감행해 최소한 4명이 사망하고 17명이 부상했다. 볼로디미르 젤렌스키 우크라이나 대통령은 5일 텔레그램을 통해 러시아 야간 공격으로…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 23:53</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148292.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148291/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">美 골든돔 궤도 시험도 아직인데…中, 위성서 미사일 요격 시험 먼저 했다</a>
+                    <p class="card-preview">미국이 차세대 미사일 방어체계 ‘골든돔’의 핵심인 우주 기반 요격 무기를 개발 중인 가운데 중국이 지구 궤도를 돌던 인공위성에서 지상 발사 미사일을 요격하는 시험을 실시했다는 보도가 나왔다.5일(현지시간) 미국 인터넷매체 액시오스 등에 따르면 중국은 지난…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 22:50</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148283.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148282/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">폴란드 총리, 7~9일 중국 방문…거의 10년 만에 방중</a>
+                    <p class="card-preview">폴란드 총리가 거의 10년 만에 중국을 공식 방문한다. 중앙통신과 동망은 5일 중국 외교부 발표를 인용해 도널드 투스크 폴란드 총리가 리창(李强) 초청으로 7~9일 방중한다고 보도했다.외교부는 투스크 총리가 방중 기간 중국 측 지도자들과 양국 관계 및 공동…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 22:48</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148057.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148056/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">이란군 “美 F-16이 또 다른 F-16 격추”…미군 오인 사격 주장</a>
+                    <p class="card-preview">호르무즈 해협 인근에서 추락한 미 공군 F-16 전투기가 이란군이 아닌 미군 전투기의 오인 사격으로 격추됐다고 이란군이 주장했다.5일(현지 시간) 알자지라 등에 따르면 이란군 하탐 알안비야 중앙사령부 대변인은 “호르무즈 해협 인근에서 미군 F-16 전투기 한…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 16:48</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148073.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148076/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망</a>
+                    <p class="card-preview">미국 뉴욕 지하철에서 집단 폭행을 당해 중태에 빠졌던 40대 중국인 셰프가 결국 숨졌다. 경찰은 폭행 혐의로 10대 3명을 체포했으며, 검찰은 이 가운데 17세 소년에게 2급살인 혐의를 적용하는 방안을 검토하고 있다.4일(현지시간) CNN에 따르면 뉴욕에서…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 17:18</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147633.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147648/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">‘투자의 신’ 버핏, 마지막도 소박했다…가족들끼리 가족장 지내</a>
+                    <p class="card-preview">‘오마하의 현인’으로 불린 세계적인 투자자 워런 버핏이 가족들만 참석한 조촐한 장례식을 거쳐 영면에 들었다. 그는 고향인 미국 네브래스카주 오마하의 첫 번째 부인이 잠든 묘지에 안장됐다.4일(현지시간) AP통신에 따르면 버핏의 장남인 하워드 버핏…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 10:50</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148084.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148083/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">6000만원 포켓몬 카드 절도범 잡고보니…배송업체 직원 ‘충격’</a>
+                    <p class="card-preview">미국 여러 지역에서 희귀 포켓몬 카드를 노린 절도 사건이 잇따르고 있다고 CBS뉴스 등 현지 언론이 5일 보도했다. 플로리다주 마틴 카운티 보안관 사무에 따르면 스튜어트에 있는 UPS 사무소에서 4만6000 달러(약 6070만원) 상당의 포켓몬 카드를 훔친…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 17:22</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147558.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147561/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">비트코인 ‘5만 달러’ 붕괴…“양자기술 대항 적색경보 선포”</a>
+                    <p class="card-preview">인공지능(AI)과 양자컴퓨팅 기술의 발전으로 가상화폐의 기반인 암호 체계가 무력화될 수 있다는 우려가 확산하면서 비트코인 가격이 5만 달러 아래로 떨어졌다. 비트코인 가격이 5만 달러선을 밑돈 것은 2024년 8월 이후 처음이다.4일(현지시간) AP통신에…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 10:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card ">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148000.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147999/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">美중부사령부 “오만 연안서 F-16 조종사 구조”…이란 격추 가능성도</a>
+                    <p class="card-preview">호르무즈 해협 인근에서 추락한 미 공군 F-16 전투기가 이란군의 지대공 미사일에 격추됐을 가능성이 제기된 가운데 미군이 비상탈출한 조종사를 구조했다고 공식 확인했다.미 중부사령부는 4일(현지 시간) 소셜미디어 엑스(X·옛 트위터)를 통해 오만 연안에서…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제 · 언론</span>
+                        <span>12.05 15:25</span>
+                    </div>
+                    
+                </div>
+                <div id="기업/산업" class="section-title">기업/산업</div><div class="sector-subheading">📌 AI/로봇 (2)</div>
+                    <div class="card priority">
+                        
+                        <a href="https://www.etnews.com/20261205000099" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">네이버, AI탭에도 광고 넣는다…AI 수익화 박차</a>
+                        <p class="card-preview">네이버가 대화형 인공지능(AI) 검색 서비스 &#x27;AI탭&#x27;에 쇼핑 광고를 노출한다. 이는 요약형 검색 서비스 &#x27;AI 브리핑&#x27;에 이은 2번째 AI 광고 지면으로, AI 수익화에 박차를 가하는 것으로 풀이된다. 5일 업계에 따르면 네이버는 14일부터 다음달…</p>
+                        <div class="card-meta">
+                            <span>전자신문 · 테크</span>
+                            <span>12.05 17:09</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204113700017_02_i_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-산업 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261204113700017" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[테크톡노트] AI가 세상을 이해하고 미래를 예측한다…'월드 모델'</a>
+                        <p class="card-preview">유현민 기자 = 인공지능(AI)이 문장과 이미지, 영상을 만드는 수준을 넘어 현실 세계의 변화를 예측하는 기술로 발전하고 있다...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-산업 · 통신</span>
+                            <span>12.05 09:30</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">📌 반도체 (16)</div>
+                    <div class="card priority">
+                        
+                        <a href="https://www.etnews.com/20261205000088" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">안성시·SK하이닉스, 반도체 방류수 '물길 변경' 추진…농업용수 취수도 개편</a>
+                        <p class="card-preview">SK하이닉스가 용인 반도체클러스터 방류수의 고삼저수지 우회 배출을 추진한다. 5일 안성시에 따르면 시는 지난 4일 기후에너지환경부, SK하이닉스, 한국농어촌공사 등과 주민설명회를 열고 방류 경로 변경과 수질관리 대책을 설명했다. 다만 우회관로 공사에 걸리는…</p>
+                        <div class="card-meta">
+                            <span>전자신문 · 테크</span>
+                            <span>12.05 16:20</span>
+                        </div>
+                        <details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6OW5LU2dpR1NKNlFET0FlQ1hRclhmRUpQV0NZNjFsRFJiellMRmxnOUdfSHVzc3FTZjBKVE54UkNXR2lacHJhYXZ6MGtNQQ?oc=5" class="related-link" target="_blank" rel="noopener noreferrer">안성시·SK하이닉스, 반도체 방류수 &#x27;물길 변경&#x27; 추진…농업용수 취수도 개편 - 전자신문 · 키워드-반도체AI</a></details>
+                    </div>
+                    
+                    <div class="card ">
+                        <img class="article-photo" src="https://www.chosun.com/resizer/v2/G5SDANBSGI3DOYRYGU2GENRRMU.jpg?auth=d91b010c724a979c770534137dcc905ed58979d39bbdef328611a143cefeccf3&amp;smart=true&amp;width=4493&amp;height=3329" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                        <a href="https://www.chosun.com/economy/industry-company/2026/12/05/MJTDGNRQMM2TOMZWGRSDIYZRGI/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’</a>
+                        <p class="card-preview">삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스(Modexus Solutions) 인수를 진행 중인 것으로 확인됐다. 4일(현지 시각) 블룸버그통신은 복수의 소식통을 인용해 삼성전자가 모덱서스 인수를 위한 막바지 협상을 추진 중이라고 보도했다…</p>
+                        <div class="card-meta">
+                            <span>조선일보-경제 · 언론</span>
+                            <span>12.05 11:42</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        <img class="article-photo" src="https://www.chosun.com/resizer/v2/PVLRQR5UFNBDZGCVR3WD7SQTJQ.JPG?auth=fbb28e55be72d07bd4531032241793efafce0664ab6c1662d639e5a80307b556&amp;smart=true&amp;width=275&amp;height=206" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                        <a href="https://www.chosun.com/economy/tech_it/2026/12/05/WXX3R4ZRSZAJPIBINKVF3NROKY/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">“삼성전자, 美 냉각업체 모덱서스 인수 근접”...성사 땐 최대 규모 해외 M&A</a>
+                        
+                        <div class="card-meta">
+                            <span>조선일보-경제 · 언론</span>
+                            <span>12.05 10:32</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncE1EVkZCNzNlTUdCbzJJaklYNE1oS0Nfam9NTDQ1OGpSZndNS3V3Sl9KcERMQXVfTHcxNDVyV01YWWkyc0E4ZUs4bzRldTM2NVdKYUJvZEFtcElhY3gwRWRpU3NWX09xR0HSAW5BVV95cUxNdGFfWEktN05yUVB0ZWVVZl9sbEJyTjVoN0VuQ205UVp2eFVwVHdLdGwwNGEwOXREZnlYZkxnS0NscWs2RWpmUjFIWW95SGZlN0dJaVVSTnl6NGFocTQyRlQzd2gxX3VLZ1IwN1N6UQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성전자, 국내 기업 첫 수출 2000억달러 돌파…AI 메모리의 힘 - 파이낸셜투데이</a>
+                        <p class="card-preview">삼성전자, 국내 기업 첫 수출 2000억달러 돌파…AI 메모리의 힘 파이낸셜투데이</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 16:59</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBwMUFtekhPRS1UbC1lVEMtWGdfNVZZOGxIUkVQNi1jbEJkdjRzT2xTZWpGdXJBXzRGdFUxd3E5UEFwUXE3OWpIMmtIV3BWR1VkanIybzg3VjRjZm9XRkFuSGxNVmFWN0c2RHctWQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성전자·SK하이닉스 반도체 호황이라는데…59.5%에서 24.5%로 낮아진 ‘이 숫자’ - 데일리25</a>
+                        <p class="card-preview">삼성전자·SK하이닉스 반도체 호황이라는데…59.5%에서 24.5%로 낮아진 ‘이 숫자’ 데일리25</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.06 00:50</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPelZQVTRNRDh0Q2xDYU9oSXU1S3d0WWx4UjExUkQ4bHU2ZVVUR0xwbk9YdjV0SjJWZnRwTHRNbXhVNjY2Q2hzSWtDelJYdm53dERZLXVaYnNhckk0ZHBCN1VtLTRSVm9iUWVuYi1PM0R4ZURWUE9LRFNyOHpGa2pBRFd6TU9LNjhPOFFGTUxDYw?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[엔비디아發 투자 파장] 젠슨 황 복귀, 안심 못하는 삼전닉스…AI 투자 지속성 관건 : 네이버 블로그 - Naver Blog</a>
+                        <p class="card-preview">[엔비디아發 투자 파장] 젠슨 황 복귀, 안심 못하는 삼전닉스…AI 투자 지속성 관건 : 네이버 블로그 Naver Blog</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.06 01:57</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4VjNNMDZDRjhIV2lFM2tqM1RDY3h0VFJRblN2dTN5dC1WRU5HWHdIXzBkTG1nRlU2V1J5d2R5SUVLNHVlYkhmUV8tc1N4MWRKN2hETy1zX2JQRkVSOGdEWNIBeEFVX3lxTE9GVlJKcjJYTldlckphTkZiYXRzTFJGLUJUMXR1YnV4YTdhdE9iZWxNMU9oV2JITXdDNkNXbnZMYmM2US1mUHIta2Rmc3JFWUNaQzI5NEhTQmR5YjBrWUVuS1lpN2ZWNk01MndxWXdBUWVZN0lRdDR5aQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">“삼전닉스 지금 들어가도 될까”…AI 거품론 속 전문가가 내놓은 해법 - 뉴시스</a>
+                        <p class="card-preview">“삼전닉스 지금 들어가도 될까”…AI 거품론 속 전문가가 내놓은 해법 뉴시스</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.06 00:00</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fNlRWMFVQcTVhaUJpdk01Q25XODg3ZlR4bDRURTl0YVNnbTFPZzNQSEY3T0dSSEVXbUtHNDBkd3drNWd0YUd4OGw3clNzVnVWUnBSWGtSZW1XdURZaVMxb0JfUFNVQQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">엔비디아·SK하이닉스 저평가 진단…영국 AI 전문 투자자, 2027년 실적 성장 기대 - 제민일보</a>
+                        <p class="card-preview">엔비디아·SK하이닉스 저평가 진단…영국 AI 전문 투자자, 2027년 실적 성장 기대 제민일보</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 23:20</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ld2cxVHpKUUY2YlI3c1RZY0pFSVU5ZFRWNlNlOGJWR0pqZ0VVSGgxZks1cV9OTTExNEhkd1B1ZkVoNU5oOG1kX0ZDa2g?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">엔비디아·오픈AI 겹악재…美 반도체주가 흔들린 이유 - 한국IT산업뉴스</a>
+                        <p class="card-preview">엔비디아·오픈AI 겹악재…美 반도체주가 흔들린 이유 한국IT산업뉴스</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 12:31</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBsaTZOcm9tN3VSWmc2YzNUZExBWjVRRmotck15VjZDdEpJYzZyOXZWMXFBQkZPSHFEeS1RY3FtS2FXRE04SG1XdWhfZU9RQjYyWTVWcDhtUW91UXQ4QllzOUN4YkVzZnF0SDhmaFlmazA4Yi1DVTRz?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">유럽, 첨단 반도체 생산거점 확보 나선다…삼성전자 첨단 팹 유치 가능성 부상 - 이코노미트리뷴</a>
+                        <p class="card-preview">유럽, 첨단 반도체 생산거점 확보 나선다…삼성전자 첨단 팹 유치 가능성 부상 이코노미트리뷴</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 14:31</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE0ySEtXRGNpUGljeTM0NHEyZ284M0I5dnZHYzdJWERJSXRHUExEcmZZODJQWUx0SWdKRmgxNF9sTHFjZDdvcnRkbzN6SXZxX09Ub2M3dHFzbGhRZGFWTkZZaEVYOXM0dXhfUDBFMFlTVdIBb0FVX3lxTE0ySEtXRGNpUGljeTM0NHEyZ284M0I5dnZHYzdJWERJSXRHUExEcmZZODJQWUx0SWdKRmgxNF9sTHFjZDdvcnRkbzN6SXZxX09Ub2M3dHFzbGhRZGFWTkZZaEVYOXM0dXhfUDBFMFlTVQ?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">SK스퀘어, AI·반도체로 무게추 이동…11번가 향방은? - 한스경제</a>
+                        <p class="card-preview">SK스퀘어, AI·반도체로 무게추 이동…11번가 향방은? 한스경제</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 18:28</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XZE0wSG44VnVuWHhEWjhjRkdWdGt5c3BvNHFqajB6b0xBS1F2a2hJbXBpX3FZSEZxQkhPRXRTRWh5TVVKVER1aHd2UldaSks1d2ZKS2w2YWlWbmo0dV9jZlQwNXFZN3lE?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">(최인식 AI경영이야기) SK하이닉스, 뉴욕 59조원 투자 철회…중국 장비는 챙기고 한국 투자는 믿어도 되나 - 한국소통저널</a>
+                        <p class="card-preview">(최인식 AI경영이야기) SK하이닉스, 뉴욕 59조원 투자 철회…중국 장비는 챙기고 한국 투자는 믿어도 되나 한국소통저널</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 11:27</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sakVEZjViTkJnY0dpdGFxcWdXOG16Y0QzNFBTNkkzYS0zR0dTRGRfMDAtcVExeXpMOFFPQWl6Y1M1S0hxNEk5Q2R6b2xFQUNJd3pqMHJOWFdQUnNVVXJENUVB?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성전자, 美 모덱서스 품나…AI 데이터센터 냉각 빅딜 가시권 - 청년일보</a>
+                        <p class="card-preview">삼성전자, 美 모덱서스 품나…AI 데이터센터 냉각 빅딜 가시권 청년일보</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 11:59</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNzFpUTRFSUprMTg2N3pIS2pTNVhlckpaQkxYb2dFV09HbmkySE5nNk9Uem1fdkVOUkNOck1GYUtoWjNYc3BORlpHcW9sVF9oaTQ1eEVVN0wzVTA5YUtfdk9ScUxURUdR?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성전자, 미국 냉각업체 '모덱서스' 인수 막바지 단계 - www.ebn.co.kr</a>
+                        <p class="card-preview">삼성전자, 미국 냉각업체 &#x27;모덱서스&#x27; 인수 막바지 단계 www.ebn.co.kr</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 12:06</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tanBNWnFIY3dUdGlMV0tuU3YzUERvMHJHdktBdWIxZ01hRk5QOXRhTWFTY2JFa3lWaGxPN3RqTDZvVHd6eUVCdGl4TF9vby0zQW1UYy01aEttTWRvSlRR?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성전자, AI 데이터센터 냉각 시장 정조준…美 모덱서스 인수 초읽기 - 조세일보</a>
+                        <p class="card-preview">삼성전자, AI 데이터센터 냉각 시장 정조준…美 모덱서스 인수 초읽기 조세일보</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 11:05</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUG9KTUdtbHJEMmp3UGl0Sm5Ka1ZyVTJYNXRVR1UyTXZjdExEbHIzdDJSWGlRMkgwUlROMm5xRXNMY3NNQVA3VTBoSlU5dzhSeEpBRDBGQlNuZGl2WGtGT1N2WTRHZXdNSGc?oc=5" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회 - AI타임스</a>
+                        <p class="card-preview">SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회 AI타임스</p>
+                        <div class="card-meta">
+                            <span>키워드-반도체AI · 키워드</span>
+                            <span>12.05 09:32</span>
+                        </div>
+                        <details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://www.donga.com/news/Inter/article/all/20261205/135147512/1" class="related-link" target="_blank" rel="noopener noreferrer">“SK하이닉스 솔리다임, 59조원 美낸드 공장 건설 계획 철회” · 동아일보-국제</a></details>
+                    </div>
+                    <div class="sector-subheading">📌 자동차 (2)</div>
+                    <div class="card priority">
+                        <img class="article-photo" src="https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.2144d779bf214fa4972d2adba763ad99_R.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 매일경제-경제 RSS</span>
+                        <a href="https://www.mk.co.kr/news/economy/12226147" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">세금 혜택에 보조금·신규제도까지...국산 전기차를 왜 지원하는 거죠? [뉴스 쉽게보기]</a>
+                        <p class="card-preview">오랫동안 한국 경제를 이끌어 온 자동차 산업. 여전히 우리 경제의 한 축을 담당하고 있지만, 최근 경영환경은 녹록지 않아요. 가격 경쟁력을 내세워 점점 더 공격적으로 세계 시장을 ..</p>
+                        <div class="card-meta">
+                            <span>매일경제-경제 · 경제</span>
+                            <span>12.06 06:00</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        
+                        <a href="https://www.etnews.com/20261205000100" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대</a>
+                        <p class="card-preview">국내 전기차 충전 운영(CPO) 시장이 대기업과 대형 사모펀드(PEF) 중심의 단독 경영·수직계열화 체제로 빠르게 재편되고 있다. 고정비 부담과 안전 규제 강화로 영세 사업자가 이탈하는 가운데, 자본력을 갖춘 빅플레이어 주도로 초고속 인프라 확충과 품질…</p>
+                        <div class="card-meta">
+                            <span>전자신문 · 테크</span>
+                            <span>12.05 17:09</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">📌 금융 (2)</div>
+                    <div class="card priority">
+                        
+                        <a href="https://www.etnews.com/20261204000234" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[ET시선] AI 해킹 시대, 거래소 경쟁력은 이용자 보호</a>
+                        <p class="card-preview">인공지능(AI)이 사이버 공격의 진입 장벽을 낮추고 있다. 공격 과정 자동화로 해킹 속도와 규모도 커지고 있다. 은행과 증권사, 가상자산 거래소 등 금융권 전반이 보안 위협에 노출돼 있다. 특히 24시간 거래가 이뤄지고 국경을 넘어 자산을 이전할 수 있는…</p>
+                        <div class="card-meta">
+                            <span>전자신문 · 테크</span>
+                            <span>12.05 15:00</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/cms/2021/10/28/85/PCM20211028000185990_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261204096100051" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">통합논의 공식화에 부산·경남은행 미묘한 입창 차이</a>
+                        <p class="card-preview">(부산=연합뉴스) 오수희 기자 = BNK금융지주 이사회가 부산은행과 경남은행에 통합 필요성을 검토해달라고 요청하면서 양 은행 통합 논의가 공식화...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-경제 · 통신</span>
+                            <span>12.05 08:30</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">📌 통신/IT (4)</div>
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/cms/2020/04/06/72/PCM20200406000172990_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205049800030" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출</a>
+                        <p class="card-preview">이상서 기자 = 웅진씽크빅[095720]에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-경제 · 통신</span>
+                            <span>12.05 19:29</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/cms/2024/09/25/42/PCM20240925000242030_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-산업 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205045000030" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">11번가서 외부 시스템 침입으로 7천485명 개인정보 유출</a>
+                        <p class="card-preview">조민정 기자 = 11번가에서 외부의 비정상적인 시스템 접근에 의한 판매자와 고객 개인정보 유출이 일어났다.</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-산업 · 통신</span>
+                            <span>12.05 17:43</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        
+                        <a href="https://www.etnews.com/20261205000090" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료</a>
+                        <p class="card-preview">11번가에서 외부의 비정상적인 시스템 접근으로 고객과 판매자 개인정보가 유출되는 사고가 발생했다. 비밀번호와 결제 정보 등 주요 민감 정보는 빠져나가지 않은 것으로 확인됐다. 11번가는 사고 인지 즉시 접근 경로를 차단하고, 관계 당국에 피해 사실을…</p>
+                        <div class="card-meta">
+                            <span>전자신문 · 테크</span>
+                            <span>12.05 17:08</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        <img class="article-photo" src="https://www.chosun.com/resizer/v2/GNTDOYRZGVRDANZYMQ3WMYLDGU.jpg?auth=e30e02ef0d16cf557666746fe2fbdb4a35b93711927266ab7ad0f0c8afd22f6a&amp;smart=true&amp;width=933&amp;height=401" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                        <a href="https://www.chosun.com/economy/industry-company/2026/12/05/GM3DKMJZMM2TSMBXGFTDOYLFGU/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가</a>
+                        <p class="card-preview">11번가에서 외부의 비정상적인 시스템 접근으로 7485명의 개인 정보가 유출됐다. 이들 대부분이 판매자로, 이름, 휴대전화 번호와 이메일 등의 정보가 빠져나간 것으로 알려졌다. 11번가는 지난 3일 외부에서 비정상적인 시스템 접근이 있었던 사실을 확인하고…</p>
+                        <div class="card-meta">
+                            <span>조선일보-경제 · 언론</span>
+                            <span>12.05 19:22</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">📌 화학/소재 (1)</div>
+                    <div class="card priority">
+                        
+                        <a href="https://zdnet.co.kr/view/?no=20261205232938" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생</a>
+                        <p class="card-preview">[지디넷코리아]유기발광다이오드(OLED) 소재 합성·정제가 주력인 에스켐이 3분기 처음으로 반도체 공정 소재 매출을 올렸다. 5일 업계에 따르면 에스켐은 3분기 보고서에서 반도체 공정 첨가제 &#x27;스핀온 하드마스크&#x27;(Spin-on Hardmask, SOH)용…</p>
+                        <div class="card-meta">
+                            <span>ZDNetKorea · 테크</span>
+                            <span>12.05 23:34</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">📌 기타산업 (4)</div>
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204169900051_01_i_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261204169900051" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대</a>
+                        <p class="card-preview">(부산=연합뉴스) 이영재 기자 = 기후 변화로 국내 연안에서 참다랑어가 눈에 띄게 증가했음에도 국가별 연간 어획 쿼터 제한에 막혀 속앓이해온 어...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-경제 · 통신</span>
+                            <span>12.05 19:27</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        
+                        <a href="https://www.etnews.com/20261205000074" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지</a>
+                        <p class="card-preview">삼성전자가 미국 데이터센터 냉각시스템 기업 모덱서스 솔루션스 인수를 위한 막바지 협상을 벌이고 있다. 거래가 성사되면 2017년 하만(80억달러) 인수를 넘어 삼성전자 역대 최대 규모 인수합병(M&amp;A)이 될 전망이다. 메모리 중심 사업 구조에서 벗어나 AI…</p>
+                        <div class="card-meta">
+                            <span>전자신문 · 테크</span>
+                            <span>12.05 14:34</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        <img class="article-photo" src="https://www.chosun.com/resizer/v2/HVZWFVKOBJESVEVUJA7JRJLQAU.png?auth=b18792ccb3a1e0ea7d09662939d8bfa36f2a2be26f082b209863dcf377a64f43&amp;smart=true&amp;width=680&amp;height=450" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 조선일보-경제 RSS</span>
+                        <a href="https://www.chosun.com/economy/startup_story/2026/01/19/SI4XCG2GGBF6NLNOLBOBPUR2L4/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">매일 8시간 써도 전기요금 월 2만원대, 난방비 확 줄이는 카본 히터 5만원대 특가</a>
+                        
+                        <div class="card-meta">
+                            <span>조선일보-경제 · 언론</span>
+                            <span>12.06 05:00</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/cms/2026/06/05/54/PCM20260605000054061_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261204135900061" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">안산시, 내년 8국 체제로 첫 조직 개편…미래산업국 등 신설</a>
+                        <p class="card-preview">(안산=연합뉴스) 최해민 기자 = 경기 안산시는 미래산업국을 신설하고 산업지원본부를 폐지하는 내용의 조직개편안을 마련해 내년 1월 1일부터 시행...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-경제 · 통신</span>
+                            <span>12.05 09:09</span>
+                        </div>
+                        
+                    </div>
+                    <div id="정치" class="section-title">정치</div><div class="sector-subheading">🗂️ 정상/외교 (1)</div>
+                    <div class="card priority representative">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120106810001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205027651001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">李대통령 "사욕을 가치로 포장…극좌·극우선동 사익 연합 심각"(종합)</a>
+                        <p class="card-preview">설승은 기자 = 이재명 대통령은 5일 &quot;사욕을 좌파 또는 우파의 가치로 포장하고 극좌적 선동이 극우 선동과 만나 사익 연합을 ...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-정치 · 통신</span>
+                            <span>12.05 19:33</span>
+                        </div>
+                        <details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://www.yna.co.kr/view/AKR20261205027600001" class="related-link" target="_blank" rel="noopener noreferrer">李대통령 &quot;사욕을 가치로 포장…극좌·극우선동 사익 연합 심각&quot; · 연합뉴스-정치</a></details>
+                    </div>
+                    <div class="sector-subheading">🗂️ 당내 정국 (2)</div>
+                    <div class="card priority representative">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112009370001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205050900001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">정청래, 反김민석 깃발들고 투쟁 나서나…오늘 국회서 기자회견</a>
+                        <p class="card-preview">김정진 기자 = 더불어민주당 정청래 전 대표가 6일 오전 국회에서 기자회견을 연다.</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-정치 · 통신</span>
+                            <span>12.06 05:35</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120313840001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205046500001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">한동훈, 張과 같은날 TK 찾아 "대충하면 與 못이긴다…합쳐야"</a>
+                        <p class="card-preview">박수윤 기자 = 무소속 한동훈 의원은 5일 경북 영주를 방문해 &quot;합쳐야 이긴다&quot;며 국민의힘으로 복당하겠다는 뜻을 재확인했다.</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-정치 · 통신</span>
+                            <span>12.05 18:21</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">🗂️ 사법/의혹 (3)</div>
+                    <div class="card priority representative">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/05/PYH2026120502860001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205041300001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">국힘, 曺탄핵소추 대응 부심…계파갈등 속 단일대오 동력 우려</a>
+                        <p class="card-preview">박수윤 조다운 노선웅 기자 = 국민의힘이 더불어민주당의 조희대 대법원장 탄핵 추진에 맞서 대응 방안을 놓고 부심하고 있다.</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-정치 · 통신</span>
+                            <span>12.06 05:00</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://www.chosun.com/politics/assembly/2026/12/05/LDWLCUAJYJD6RKUB7MCQ6HE6BI/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">與 “사법부, 조희대 개인 보호하나” vs. 野 “탄핵 기각시 민주당이 문 닫아야”</a>
+                        
+                        <div class="card-meta">
+                            <span>조선일보-정치 · 언론</span>
+                            <span>12.05 13:45</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card priority">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120304520001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205025900004" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">'원광보건대 학력 누락' 한준호, 중수청에 고발당해</a>
+                        <p class="card-preview">이밝음 기자 = 국회 인사청문요청안에 원광보건대 졸업 이력을 누락한 한준호 행정안전부 장관 후보자를 수사해달라는 고발장이 중대...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-정치 · 통신</span>
+                            <span>12.05 10:02</span>
+                        </div>
+                        
+                    </div>
+                    <div class="sector-subheading">🗂️ 입법/정책 (3)</div>
+                    <div class="card priority representative">
+                        <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112605710001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                        <a href="https://www.yna.co.kr/view/AKR20261205034100001" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">與, 쟁점입법·曺탄핵 추진에 野반발…'한준호·강금실' 공방도 격화</a>
+                        <p class="card-preview">박수윤 김정진 기자 = 2028년 총선을 앞두고 내년도 정부 예산안 처리에 합심했던 여야가 다시 11·23 개각 인사청문회와 ...</p>
+                        <div class="card-meta">
+                            <span>연합뉴스-정치 · 통신</span>
+                            <span>12.06 05:00</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card  representative">
+                        
+                        <a href="https://www.chosun.com/politics/assembly/2026/12/05/OOPIL46P7VGH5DA34GJCH2VJL4/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">헌정회·각계 원로들 “분권형 개헌 추진… 2028년 총선 때 국민투표”</a>
+                        
+                        <div class="card-meta">
+                            <span>조선일보-정치 · 언론</span>
+                            <span>12.05 09:40</span>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="card ">
+                        
+                        <a href="https://www.chosun.com/politics/assembly/2026/12/05/MBBKK5O6HZFAHOGPBDH2SS4ILI/" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">李대통령 “GMO 표시제 조기 시행에 뿌듯…성남시장 전부터 하고 싶던 일”</a>
+                        
+                        <div class="card-meta">
+                            <span>조선일보-정치 · 언론</span>
+                            <span>12.05 09:58</span>
+                        </div>
+                        
+                    </div>
+                    <div id="science" class="section-title">테크</div>
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkIxS0JCZ0xZM052dTNuT1l6VnBSWl9ROS1sUkY3RzZkMEpvRnJqS1h4Ti1MamNOTDhfQXB2bkpoRllKYzVGRWZZTm5WUDlGdW5PVlRjbEN6LXM3cmQ5c3E5bURjMzJpekpHbXhReTUzRWlVV01MRHo2cEtlSlFsd1V3TEt5WVdSbjJ6dS0wSQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">8년 대장정 마치고 수성 품에 안긴 베피콜롬보, 태양계 가장 뜨거운 미스터리 푼다 - 사이언스타임즈</a>
+                    <p class="card-preview">8년 대장정 마치고 수성 품에 안긴 베피콜롬보, 태양계 가장 뜨거운 미스터리 푼다 사이언스타임즈</p>
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>12.04 09:04</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOc3FXTkNYWURyYXFnTjBCdWFrbW1zYVhySS1Jd2twc1ByX0pPeDktWEVzVTRYVFI5aWtfd0FXTjl4TzJOV2dfWE5oZWQwUmIyODRqdldSMllwZ2lKazE0TkpCdlZhckgxMlUxYVp4WmhpY1EwcERWVDJuZndXWGtNRnB4WG5JRXZhT2tLeFotSQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">167년 묵은 수학계 최대 난제 ‘리만 가설’, 정말 클로드가 풀었나 - 사이언스타임즈</a>
+                    <p class="card-preview">167년 묵은 수학계 최대 난제 ‘리만 가설’, 정말 클로드가 풀었나 사이언스타임즈</p>
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>12.01 09:24</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNREVJVnBDOFFQNFpSY1JFOFlNRWtBcjFtQU5qMk1vWENScUI2blZvNkVHMjNWSDh0VzBaRFgyb1c5anBLSFFtTktHOHc5TFZ0Q25FUEJJX0xvN09KdDYzelY1UzlYcThoLXVhTnV6ZEwxNWhpbGZRSUh2NV90Yk9TY09xTF9CaFdEN0QyZjhCbw?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">끌리는 대화엔 ‘분홍 소음’이 있다 - 사이언스타임즈</a>
+                    
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>11.30 09:09</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUt1UlZDOE5BSWIwX2hvMDZ6MU9mR215OGhGSnpSazZsek9HNGlESFFjYW9pOHB2cHVqdkoxU1I5VnVTbkZZYjlLWlVScDlUWEVrbUhGa3Zkb1ROTmNzQ09wZU4yTm5tdmZkMm9Gcm5jVmlFMVpRVDJGWmVPTVBlN0p5MkNPWFRNeDdUZDEwNA?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">친절한 상사가 ‘일중독’을 키우는 과학적 이유 - 사이언스타임즈</a>
+                    
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>11.30 09:04</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHZCNUZQbl9TaEs2bXBGdHhoRmhIZDdqZm5hdUpJTnRiR3lhTVhXbFpCdTNtSDlvZ1BrdEYzOWI0a1VzMXpXMlFuaFF2UDVGRUVsVEZWcFI0ck1aeFB5UUZLTlQyRk1XUnZ5UVNaYVl6eFJ5U1pjbFFqbFRjbFViZlZPbHU1ajU0Wl9nSnlzYw?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">&quot;지구온난화 속도, 2015년 이후 급격히 빨라졌다&quot; - 사이언스타임즈</a>
+                    <p class="card-preview">&quot;지구온난화 속도, 2015년 이후 급격히 빨라졌다&quot; 사이언스타임즈</p>
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>03.09 16:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0YtZkJPbllmRzJHRmdvemx4b29YY1VOZUpnM0otZk9HcWpXZE53ZnptNnhYSTAtX1I4VkFfaHdPaWRKWnRub0kzX05tM1BFX1JDSVlLYUd2U0FiV1RfSVBFUEVGREZMWi1PcGkxckJfX0FWWncyTzYzQVo3T0RKOWVWUmt0YS1BLWdleXRNVQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">유전자 조작해 뇌 신경세포 젊게 만들면 인지기능 회춘할까 - 사이언스타임즈</a>
+                    <p class="card-preview">유전자 조작해 뇌 신경세포 젊게 만들면 인지기능 회춘할까 사이언스타임즈</p>
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>02.23 17:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHJiVnJpc3FDTTNuMG9kLTFfR080cHYxblBZQUN2MG41V0l5OU1Bb2U4TXQ2dWs0MUVlWlh3LWZCVFhVd1J2blVWdkpsS3NRQzBpaFM2SVpQSmlRTHJXUVdPblF6WnVmRzZONG41QWtrNExPc2JLRjFsTVpsWVVScEhXWlV3RjJ3MlphRHdoNA?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈</a>
+                    
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>01.23 17:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQeDlSVmR1M1ZHdnp5SUI5QVBMM2hrUDBZSmd0QUVUYVQ5MndDRnIwZE8yWVVRMXNGNm9iZ1l4TUpVUkdjRC1UYU9tQ0FYNk9QX2FHM1Y5d3pVaHhzTWNqMEwyZThOYlNKdWdXbDZEOEdHdFdZeThOZWpib1BIamRKaWRpUHBrckZpNFNvMW9IZw?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">도파민 터지는 ‘숏폼’, 우리의 집중력은 ‘47초’ - 사이언스타임즈</a>
+                    <p class="card-preview">도파민 터지는 ‘숏폼’, 우리의 집중력은 ‘47초’ 사이언스타임즈</p>
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>09.11 16:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkWFZfN2pyOUdrTHJ4dWJaY0xWb2E2bE55NTU2ZElMZjJsVmVoV3dXV0VuM28tX2gzV1FnWXhwWnNzbjBqcEw4RGQzVjFXR2RsZDc4M0tDVnE?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">사이언스타임즈/사용자메뉴/과학정책/인재양성 - 사이언스타임즈</a>
+                    
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>08.18 16:00</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    
+                    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE02S2ZGUE1FYi0wZkdwZ1JXTHpSemFNOThubTJ5c3h3dUc2cWUyZlFuUjJsVGtQOWJFdC11RlNIVy1iN3ZoaUpJZEpOMFlWb2J1WlZ1OTdlTDg?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">‘지브리 스타일’에 놀란 챗GPT, 챗GPT에 화난 지브리 - 사이언스타임즈</a>
+                    <p class="card-preview">‘지브리 스타일’에 놀란 챗GPT, 챗GPT에 화난 지브리 사이언스타임즈</p>
+                    <div class="card-meta">
+                        <span>사이언스타임즈</span>
+                        <span>04.09 16:00</span>
+                    </div>
+                    
+                </div>
+                <div id="인물별" class="section-title">🔍 주요 인물별 뉴스</div><div class="sector-subheading">👤 트럼프 (미국 대통령) (5건)</div>
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147988.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147993/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">트럼프, 백악관 대변인에 ‘그린베레 특수부대’ 출신 왈츠 대사 지명</a>
+                    <p class="card-preview">도널드 트럼프 미국 대통령이 신임 백악관 대변인으로 마이크 왈츠 주유엔 미국대사를 지명했다. 왈츠 신임 대변인은 육군 특수부대 그린베레 출신으로 트럼프 2기 행정부 초대 국가안보보좌관을 지낸 인물이다.트럼프 대통령은 4일(현지시간) 자신의 트루스소셜을 통해…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 15:25</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147937.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147936/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">트럼프, 신임 백악관 대변인에 마이크 왈츠 유엔대사 지명</a>
+                    <p class="card-preview">도널드 트럼프 미국 대통령이 신임 백악관 대변인으로 마이크 왈츠 주유엔 미국대사를 지명했다.트럼프 대통령은 4일(현지 시간) 밤 자신의 소셜미디어 트루스소셜을 통해 “우리의 훌륭한 주유엔 대사인 마이클 왈츠가 세계에서 가장 권위 있는 직책 중 하나인 백악관…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 14:50</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147782.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147781/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">트럼프 “이란 언제든 끝장낼 수 있어…지속가능한 합의 없으면 재공격”</a>
+                    <p class="card-preview">도널드 트럼프 미국 대통령이 이란에 경제적·군사적으로 사실상 완승을 거뒀다면서 미국이 원할 때 언제든 이란을 끝장낼 수 있다고 주장했다.4일(현지 시간) 폭스뉴스 등에 따르면 트럼프 대통령은 이날 캘리포니아주 시미밸리에서 열린 레이건 국방포럼에서 “우리는…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 12:49</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147826.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147833/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">트럼프 “美 공장 안 지으면 300% 관세”…한국도 언급</a>
+                    <p class="card-preview">도널드 트럼프 미국 대통령은 4일(현지시간) “전 세계가 관세로 미국을 괴롭혔다”면서 미국에 공장을 짓지 않는 외국 기업에 최대 300%의 관세를 부과하겠다고 경고했다.트럼프 대통령은 이날 캘리포니아주 시미밸리의 레이건도서관에서 열린 ‘레이건국방포럼’…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 13:40</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147468.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147469/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">이란 미사일에 F-16 격추됐나…트럼프 “가능성 있어”</a>
+                    <p class="card-preview">미군 F-16 전투기가 4일(현지시간) 호르무즈 해협 인근에서 임무를 수행하던 중 추락했다. 조종사는 미군의 무인수상정을 통해 구조됐으며, 미국은 정확한 추락 원인을 조사하고 있다.미국 월스트리트저널(WSJ)은 이날 사안에 정통한 복수의 소식통을 인용해…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 08:35</span>
+                    </div>
+                    
+                </div>
+                <div class="sector-subheading">👤 서경덕 (문화평론가) (3건)</div>
+                <div class="card">
+                    <img class="article-photo" src="https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204124900371_01_i_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span>
+                    <a href="https://www.yna.co.kr/view/AKR20261204124900371" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">또 등장한 '욱일기' 서프보드…서경덕 "국제 대회서 퇴출해야"</a>
+                    <p class="card-preview">김지선 기자 = 세계 최고 권위의 서핑 대회에 욱일기 문양의 서프보드가 또다시 등장했다.</p>
+                    <div class="card-meta">
+                        <span>연합뉴스-정치</span>
+                        <span>12.05 08:40</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135148200.3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135148202/2" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">욱일기 서프보드 또 등장…서경덕 “국제대회서 반드시 퇴출시켜야”</a>
+                    <p class="card-preview">세계 최고 권위의 국제 프로 서핑 대회인 월드서프리그(WSL)에서 한 참가 선수가 욱일기 문양이 새겨진 서프보드를 사용해 논란이 일고 있다.서경덕 성신여대 교수는 5일 “많은 서핑 관계자들이 제보를 해줬다”며 “가장 큰 문제는 구독자 175만명을 보유한…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 19:16</span>
+                    </div>
+                    
+                </div>
+                
+                <div class="card">
+                    <img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/05/135147687.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 동아일보-국제 RSS</span>
+                    <a href="https://www.donga.com/news/Inter/article/all/20261205/135147686/1" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">국제 서핑대회서 또 ‘욱일기’ 보드 등장…“스포츠 대회에서 퇴출해야”</a>
+                    <p class="card-preview">세계적인 권위를 자랑하는 국제 프로서핑 대회 ‘월드서프리그’(WSL)에서 한 참가 선수가 욱일기 문양이 있는 서프보드를 사용해 거센 논란이 일고 있다.서경덕 성신여대 교수는 5일 자신의 소셜네트워크서비스(SNS)에 욱일기 문양의 서프보드 사진을 게재하며 관련…</p>
+                    <div class="card-meta">
+                        <span>동아일보-국제</span>
+                        <span>12.05 11:12</span>
+                    </div>
+                    
+                </div>
+                </details>
+                <footer>&copy; 2025 PREMIUM MORNING NEWS BOT</footer>
+            </div>
+            <div id="shareToast" class="share-toast" aria-live="polite"></div>
+
+            <!-- Gemini Navigator Overlay -->
+            <div id="geminiOverlay" class="gemini-overlay" role="dialog" aria-modal="true" aria-label="Gemini Navigator">
+                <div class="gemini-overlay-header">
+                    <div class="gemini-overlay-title">🔎 Gemini 네비게이터</div>
+                    <div class="gemini-overlay-actions"><button class="gemini-icon-btn" type="button" title="새로고침" onclick="reloadGeminiNavigator()">↻</button><button class="gemini-icon-btn" type="button" title="새 창으로 열기" onclick="openGeminiInNewTab()">↗</button><button class="gemini-icon-btn" type="button" title="닫기" onclick="closeGeminiNavigator()">✕</button></div>
+                </div>
+                <div class="gemini-overlay-body">
+                    <div id="geminiLoading" class="gemini-overlay-loading">
+                        Gemini 네비게이터 로딩 중...
+                        <div style="font-size: 0.8rem; opacity: 0.8;">(로딩이 오래 걸리면 ↗ 버튼으로 새 창에서 열어주세요)</div>
+                    </div>
+                    <iframe id="geminiFrame" class="gemini-overlay-iframe" src="" loading="lazy" referrerpolicy="no-referrer" allow="microphone; camera; autoplay" onload="geminiLoaded = true; setGeminiLoading(false);" title="Gemini Navigator"></iframe>
+                </div>
+            </div>
+        </body>
+        </html>
+        
