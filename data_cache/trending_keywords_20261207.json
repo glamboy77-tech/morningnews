@@ -1,0 +1,444 @@
+{
+  "timestamp": "2026-12-07T06:02:02.758353",
+  "date": "20261207",
+  "data": [
+    {
+      "keyword": "정비사업",
+      "reason": "대규모 건설 수주",
+      "score": 30.29,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "여의도 삼익·은하 시공권 등 GS건설, 9조 정비사업 수주"
+      ],
+      "representative_article": {
+        "title": "여의도 삼익·은하 시공권 등 GS건설, 9조 정비사업 수주",
+        "link": "https://www.mk.co.kr/news/realestate/12227243",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-06 18:00:00",
+        "match_score": 30.29
+      },
+      "related_articles": [
+        {
+          "title": "여의도 삼익·은하 시공권 등 GS건설, 9조 정비사업 수주",
+          "link": "https://www.mk.co.kr/news/realestate/12227243",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 18:00:00",
+          "match_score": 30.29
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "압구정·강남 이주 본격화",
+      "score": 38.91,
+      "article_count": 3,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "﻿현대건설, 5.5조원 규모 압구정3구역 재건축 본격화 - 서울경제TV",
+        "내년초 강남 재건축 이주만 6천가구… 전셋값 더 불붙인다 - 파이낸셜뉴스",
+        "강남 재건축 이주에 학군 수요까지… 내년 수도권 전세시장 ‘뇌관’ - 천지일보"
+      ],
+      "representative_article": {
+        "title": "﻿현대건설, 5.5조원 규모 압구정3구역 재건축 본격화 - 서울경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVYWRHOXl4OWZmSkhRVEdzM21wYm9LOXpsYzN4UlBMaWduZ2IzRVlQUnZxRFF3SjdZWHJUQWVidWxubDVPOUJYem9OMkpOMDhXaXZQdGQ0ZzNHY1FuWG92YnRUQ1M?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-06 23:54:30",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "﻿현대건설, 5.5조원 규모 압구정3구역 재건축 본격화 - 서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVYWRHOXl4OWZmSkhRVEdzM21wYm9LOXpsYzN4UlBMaWduZ2IzRVlQUnZxRFF3SjdZWHJUQWVidWxubDVPOUJYem9OMkpOMDhXaXZQdGQ0ZzNHY1FuWG92YnRUQ1M?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-06 23:54:30",
+          "match_score": 38.91
+        },
+        {
+          "title": "내년초 강남 재건축 이주만 6천가구… 전셋값 더 불붙인다 - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jX2Q1WTFWRVhDUkRuUGpiSEttT3BRTjd6azZScEhLeElKTUJBaTZwVkRjMkVaOS1xdFp3SGg0SDlkRTc2b1FYZWtlQkpicUI4Y3VLdTU4aHlydw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-06 18:17:21",
+          "match_score": 38.91
+        },
+        {
+          "title": "강남 재건축 이주에 학군 수요까지… 내년 수도권 전세시장 ‘뇌관’ - 천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQWNRM0ZBVFBoY2ljN1dKbjY0M2xWaC1WaFIzSXRXS1NpY0QxMEZtd0h0VW1sazBmXzByY0gweE5zUzByZ1Zodkx0QWhWYmhheVZOMUpsMU01dUdaMk5IaE1RbkhZWklFeVE?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-06 14:05:00",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "정부구성",
+      "reason": "이스라엘 새 정부",
+      "score": 21.3,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화"
+      ],
+      "representative_article": {
+        "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+        "link": "https://www.donga.com/news/Inter/article/all/20261207/135152809/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-07 05:53:53",
+        "match_score": 21.3
+      },
+      "related_articles": [
+        {
+          "title": "이스라엘 아이젠코트, 정부 구성 선언…네타냐후 실각 가시화",
+          "link": "https://www.donga.com/news/Inter/article/all/20261207/135152809/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-07 05:53:53",
+          "match_score": 21.3
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "무역협상",
+      "reason": "남미 협상 재개",
+      "score": 31.06,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "남미 경제권 메르코수르와 韓, 5년만에 무역협상 재개"
+      ],
+      "representative_article": {
+        "title": "남미 경제권 메르코수르와 韓, 5년만에 무역협상 재개",
+        "link": "https://www.mk.co.kr/news/economy/12227276",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-06 17:33:29",
+        "match_score": 31.06
+      },
+      "related_articles": [
+        {
+          "title": "남미 경제권 메르코수르와 韓, 5년만에 무역협상 재개",
+          "link": "https://www.mk.co.kr/news/economy/12227276",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-06 17:33:29",
+          "match_score": 31.06
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대통령지명",
+      "reason": "한준호 지명 철회 요구",
+      "score": 19.27,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "국힘 \"한준호, 허언증·인종비하…李대통령 지명 철회해야\"(종합)"
+      ],
+      "representative_article": {
+        "title": "국힘 \"한준호, 허언증·인종비하…李대통령 지명 철회해야\"(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261206035351001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-06 21:47:55",
+        "match_score": 19.27
+      },
+      "related_articles": [
+        {
+          "title": "국힘 \"한준호, 허언증·인종비하…李대통령 지명 철회해야\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261206035351001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-06 21:47:55",
+          "match_score": 19.27
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "총살형",
+      "reason": "미군기지 난사범 처벌",
+      "score": 39.6,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "美, 군기지 총기난사범 81년만에 총살형… 사형 찬반논란 재점화"
+      ],
+      "representative_article": {
+        "title": "美, 군기지 총기난사범 81년만에 총살형… 사형 찬반논란 재점화",
+        "link": "https://www.donga.com/news/Inter/article/all/20261206/135152131/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-07 04:30:00",
+        "match_score": 39.6
+      },
+      "related_articles": [
+        {
+          "title": "美, 군기지 총기난사범 81년만에 총살형… 사형 찬반논란 재점화",
+          "link": "https://www.donga.com/news/Inter/article/all/20261206/135152131/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-07 04:30:00",
+          "match_score": 39.6
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 6,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 61.2,
+      "article_count": 11,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "[기자의 시각] SK하이닉스는 왜 해외에 반도체 공장을 짓는가 - 솔루션뉴스",
+        "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다",
+        "“내년 수출 1.4조달러”…반도체 36.7% 늘고 자동차 1.4% 줄 듯"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "[기자의 시각] SK하이닉스는 왜 해외에 반도체 공장을 짓는가 - 솔루션뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tTVhNOXN0bGplZk5hT00zVWt6ekpLenR1TXFHc21NVkZjY0U4d1lNNHZlY0JTMEdJaEdjUGp0dVZKOXVJYzBvNnI2bDlFM2VZWjE0eEo3Y2lPdm91eTFMVTBFc0lQdFRDa1NN?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-06 14:42:00",
+        "match_score": 37.96
+      },
+      "related_articles": [
+        {
+          "title": "[기자의 시각] SK하이닉스는 왜 해외에 반도체 공장을 짓는가 - 솔루션뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tTVhNOXN0bGplZk5hT00zVWt6ekpLenR1TXFHc21NVkZjY0U4d1lNNHZlY0JTMEdJaEdjUGp0dVZKOXVJYzBvNnI2bDlFM2VZWjE0eEo3Y2lPdm91eTFMVTBFc0lQdFRDa1NN?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-06 14:42:00",
+          "match_score": 37.96
+        },
+        {
+          "title": "전남광주시, 빛그린산단에 반도체 대기오염 저감 실증시설 조성",
+          "link": "https://www.yna.co.kr/view/AKR20261206026100054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-06 12:30:45",
+          "match_score": 37.67
+        },
+        {
+          "title": "“내년 수출 1.4조달러”…반도체 36.7% 늘고 자동차 1.4% 줄 듯",
+          "link": "https://www.mk.co.kr/news/economy/12227082",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-06 14:36:02",
+          "match_score": 37.66
+        },
+        {
+          "title": "삼성전자 전삼노, 반도체 특별 성과급 합의 거부… 법적 대응 시사 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUhaenIwUzctaWZhT0tKbUxTMUtNZ1hNVXFmSV82MGs5ZTJJSDEwZlBMLWZucUl3bm1MTkJjMGJWclFRRGhoWXZuOWVMLXVxTXZsTDRLdy1yc29xWXNteGM0c19zVlEwV2hTUHJVdmJWNVVYa3lWV1lhTVVsSG83LTZFSQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-07 00:33:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "SK하이닉스 미국 반도체 공장 계획 철회… 대한민국 반도체 기술주권과 경제안보 - 아시아통신",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1REJkb0JxcTJLcG5KSHc1VEMzZzBsdElkYWVtYnJZLXZEVnJXdVE3RVlPUjltYzVqRENfRnhMekVTQk0tZVBkWE5iZnB1MUdKejI3RXBuakpmRXc?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-06 11:44:46",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 50.5,
+      "article_count": 9,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "한국 부자, 1년새 7만명 늘었다...‘금융자산 10억’ 국민 100명 중 1명",
+        "[부동산 손자병법] 용산·약수·이수 핵심입지도 '도공복'… 권리 승계·사업성 따져야",
+        "동작구 e편한세상상도노빌리티 59.59㎡ 19억 2천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "동작구 e편한세상상도노빌리티 59.59㎡ 19억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12227120",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-06 16:03:23",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "동작구 e편한세상상도노빌리티 59.59㎡ 19억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227120",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 선사현대아파트 83.18㎡ 19억 6500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227121",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "동작구 이수힐스테이트 59.9992㎡ 18억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227119",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "금천구 시흥동 벽산 114.84㎡ 6억 4800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227117",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "영등포구 신길동 한성 84.98㎡ 14억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227118",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:22",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "경쟁력",
+      "score": 29.9,
+      "article_count": 7,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "쿠팡이츠, 배달 1분만 늦어도 보상…'도착보장' 확대",
+        "카카오맵, 내년 서울서도 1초 단위 '초정밀 버스' 도입…구글과 경쟁 승부수",
+        "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축",
+        "link": "https://www.etnews.com/20261204000168",
+        "source": "전자신문",
+        "published_dt": "2026-12-06 16:00:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축",
+          "link": "https://www.etnews.com/20261204000168",
+          "source": "전자신문",
+          "published_dt": "2026-12-06 16:00:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "K-뷰티 화장품 특허도 세계 정상…'만드는 기술' 글로벌 경쟁력 키웠다",
+          "link": "https://www.etnews.com/20261204000085",
+          "source": "전자신문",
+          "published_dt": "2026-12-06 12:00:00",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 36.9,
+      "article_count": 6,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "동작구 e편한세상상도노빌리티 59.59㎡ 19억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "강동구 선사현대아파트 83.18㎡ 19억 6500만원… 최근 3년 신고가 [MAI부동산]",
+        "동작구 이수힐스테이트 59.9992㎡ 18억 5천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "동작구 e편한세상상도노빌리티 59.59㎡ 19억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12227120",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-06 16:03:23",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "동작구 e편한세상상도노빌리티 59.59㎡ 19억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227120",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 선사현대아파트 83.18㎡ 19억 6500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227121",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "동작구 이수힐스테이트 59.9992㎡ 18억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227119",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "금천구 시흥동 벽산 114.84㎡ 6억 4800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227117",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "영등포구 신길동 한성 84.98㎡ 14억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12227118",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-06 16:03:22",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
