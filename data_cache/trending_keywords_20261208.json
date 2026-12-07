@@ -1,0 +1,427 @@
+{
+  "timestamp": "2026-12-08T06:02:48.327303",
+  "date": "20261208",
+  "data": [
+    {
+      "keyword": "우주발사체",
+      "reason": "안보 핵심 인프라 강조",
+      "score": 40.23,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "韓총리 \"우주발사체, 국가 안보 핵심 인프라…발사 횟수 늘려야\""
+      ],
+      "representative_article": {
+        "title": "韓총리 \"우주발사체, 국가 안보 핵심 인프라…발사 횟수 늘려야\"",
+        "link": "https://www.yna.co.kr/view/AKR20261207151600001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-07 18:24:36",
+        "match_score": 40.23
+      },
+      "related_articles": [
+        {
+          "title": "韓총리 \"우주발사체, 국가 안보 핵심 인프라…발사 횟수 늘려야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261207151600001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-07 18:24:36",
+          "match_score": 40.23
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "사이버공격",
+      "reason": "LG엔솔 공장 피해 및 조사 착수",
+      "score": 37.63,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)"
+      ],
+      "representative_article": {
+        "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+        "link": "https://www.yna.co.kr/view/AKR20261207138751003",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-07 22:37:20",
+        "match_score": 37.63
+      },
+      "related_articles": [
+        {
+          "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+          "link": "https://www.yna.co.kr/view/AKR20261207138751003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-07 22:37:20",
+          "match_score": 37.63
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "대규모 수주 및 입찰 동향",
+      "score": 39.3,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "산본 재건축 첫 입찰에 건설사 0곳…1기 신도시 재건축 기대주서 무슨일"
+      ],
+      "representative_article": {
+        "title": "산본 재건축 첫 입찰에 건설사 0곳…1기 신도시 재건축 기대주서 무슨일",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702083.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-07 14:58:34",
+        "match_score": 39.3
+      },
+      "related_articles": [
+        {
+          "title": "산본 재건축 첫 입찰에 건설사 0곳…1기 신도시 재건축 기대주서 무슨일",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702083.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-07 14:58:34",
+          "match_score": 39.3
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "합병협상",
+      "reason": "테슬라-스페이스X 결렬 보도",
+      "score": 26.7,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "테슬라·스페이스X, 합병 협상 종료…“기업가치 평가 합의 안돼”",
+        "테슬라-스페이스X 3조4000억달러 합병 협상 결렬"
+      ],
+      "representative_article": {
+        "title": "테슬라-스페이스X 3조4000억달러 합병 협상 결렬",
+        "link": "https://www.donga.com/news/Economy/article/all/20261208/135159188/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-08 04:30:00",
+        "match_score": 26.7
+      },
+      "related_articles": [
+        {
+          "title": "테슬라-스페이스X 3조4000억달러 합병 협상 결렬",
+          "link": "https://www.donga.com/news/Economy/article/all/20261208/135159188/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-08 04:30:00",
+          "match_score": 26.7
+        },
+        {
+          "title": "테슬라·스페이스X, 합병 협상 종료…“기업가치 평가 합의 안돼”",
+          "link": "https://www.etnews.com/20261207000458",
+          "source": "전자신문",
+          "published_dt": "2026-12-07 21:53:56",
+          "match_score": 25.99
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "정보유출",
+      "reason": "산업은행 해킹 사례",
+      "score": 18.88,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
+        "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함"
+      ],
+      "representative_article": {
+        "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
+        "link": "https://www.yna.co.kr/view/AKR20261207138200002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-07 16:47:45",
+        "match_score": 18.88
+      },
+      "related_articles": [
+        {
+          "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
+          "link": "https://www.yna.co.kr/view/AKR20261207138200002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-07 16:47:45",
+          "match_score": 18.88
+        },
+        {
+          "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
+          "link": "https://www.mk.co.kr/news/economy/12228174",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-07 19:23:22",
+          "match_score": 18.86
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "앞두고",
+      "score": 49.6,
+      "article_count": 11,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "한준호, 공개 사과에도 잇단 새 의혹…청문회 앞두고 논란 확산",
+        "집은커녕 월세·생활비도 막막…저소득층 급전 신용대출 32% 늘었다",
+        "65세 정년연장 앞두고...당정, 청년의무 고용비율 확대 ‘진통’"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "美 국채금리 소폭 하락…연준 금리 결정 앞두고 관망세 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcjJfRm5mNkVidTRmY3Y5Sk9tRVJ5VVIzMFNZZE4xRE9TRVBEQnlkWHFPV3ZHdVpVWHkwOVZFU0ZuUW44QUJETDVEcTI5VHNiM1JQMXNpang?oc=5",
+        "source": "키워드-금리환율코스피",
+        "published_dt": "2026-12-08 05:18:41",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "美 국채금리 소폭 하락…연준 금리 결정 앞두고 관망세 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcjJfRm5mNkVidTRmY3Y5Sk9tRVJ5VVIzMFNZZE4xRE9TRVBEQnlkWHFPV3ZHdVpVWHkwOVZFU0ZuUW44QUJETDVEcTI5VHNiM1JQMXNpang?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-08 05:18:41",
+          "match_score": 36.96
+        },
+        {
+          "title": "한준호, 공개 사과에도 잇단 새 의혹…청문회 앞두고 논란 확산",
+          "link": "https://www.yna.co.kr/view/AKR20261207135400530",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-07 16:49:54",
+          "match_score": 29.82
+        },
+        {
+          "title": "65세 정년연장 앞두고...당정, 청년의무 고용비율 확대 ‘진통’",
+          "link": "https://www.mk.co.kr/news/economy/12228156",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-07 18:25:02",
+          "match_score": 28.66
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 61.1,
+      "article_count": 11,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "국방위, '시설 기부 전 先양여' 광주 군공항법 與주도 통과",
+        "성장률 좋다좋다 하는데 왜 힘들지…반도체 뺐더니 3.9→1.6%됐다",
+        "[마감] 갈팡질팡 코스피 약보합… AI·반도체 불확실성 속 눈치보기 - IT조선"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "성장률 좋다좋다 하는데 왜 힘들지…반도체 뺐더니 3.9→1.6%됐다",
+        "link": "https://www.mk.co.kr/news/economy/12228366",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-08 05:52:36",
+        "match_score": 37.66
+      },
+      "related_articles": [
+        {
+          "title": "성장률 좋다좋다 하는데 왜 힘들지…반도체 뺐더니 3.9→1.6%됐다",
+          "link": "https://www.mk.co.kr/news/economy/12228366",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-08 05:52:36",
+          "match_score": 37.66
+        },
+        {
+          "title": "'2년 연속 3.5% 이상' 16년만의 고성장…반도체 걷어내면 '반토막'",
+          "link": "https://www.etnews.com/20261207000288",
+          "source": "전자신문",
+          "published_dt": "2026-12-07 13:58:41",
+          "match_score": 37.49
+        },
+        {
+          "title": "[마감] 갈팡질팡 코스피 약보합… AI·반도체 불확실성 속 눈치보기 - IT조선",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KZENjM3NuQUl2UVRVSC1WMnhVWGY1V20zcHMxX2J0SmVUZXA5OUpydWxjWmZxUk1pc3pBeW9ZbFljX2FIS1dnc05oZlNyVGh3aUo0cXZaOFNjcVZqbC1jY1R1a3Z2X3JLRWZvajhjanAwdWFz0gF0QVVfeXFMTUpkQ2Mzc25BSXZRVFVILVYyeFVYZjVXbTNwczFfYnRKZVRlcDk5SnJ1bGNaZnFSTWlzekF5b1lsWWNfYUhLV2dzTmhmU3JUaHdpSjRxdlo4U2NxVmpsLWNjVHVrdnZfcktFZm9qOGNqcDB1YXM?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-07 16:11:26",
+          "match_score": 36.96
+        },
+        {
+          "title": "“엔비디아 칩 밀수 인정에 삼성·SK하이닉스 비상”…美 수출통제 칼날, 한국 반도체 향하나 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vX1lfMFIwM0VCMXJLZFFfemk2YWNGclV1VVh0cFBsWF9UVzhuS0NmeFZjcUtEUGlIMlZYOVd0a1gwcnZtb2RPQlkydDhraGlsM2V5dTZkVTJsbXdqRnd4YmpwZEVLY0oxMGFkMA?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-08 04:01:48",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자, 엔비디아, TSMC의 반도체 대응 - 머니터링",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEbWpWdGxHZmRCcmczVXYtWkhuUDhSUWphbzNQc2lScHNfVkxZVDFkLS1qQVZLeDI2WmNHSGlQUWl3VG1Qdk0tbmJQSzZSZw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-07 13:53:42",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "트럼프",
+      "score": 30.5,
+      "article_count": 8,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "“美, 韓 대미투자 1호 연내 추가송금 요구”",
+        "또 사퇴 위기 몰린 러트닉… 공화당서도 “수출통제권 박탈해야”",
+        "트럼프, 지하철 폭행으로 숨진 중국계 셰프 유가족 입국비자 승인"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "트럼프, 지하철 폭행으로 숨진 중국계 셰프 유가족 입국비자 승인",
+        "link": "https://www.donga.com/news/Inter/article/all/20261207/135157946/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-07 18:04:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "트럼프, 지하철 폭행으로 숨진 중국계 셰프 유가족 입국비자 승인",
+          "link": "https://www.donga.com/news/Inter/article/all/20261207/135157946/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-07 18:04:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "트럼프가 규제 풀어준 화학공장 인근서 ‘기준치 38배’ 발암물질 검출",
+          "link": "https://www.donga.com/news/Inter/article/all/20261207/135156968/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-07 17:45:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 25.6,
+      "article_count": 7,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "'억소리' 나는 조합장 연봉 … 공공재개발도 몸살",
+        "산본 재건축 첫 입찰에 건설사 0곳…1기 신도시 재건축 기대주서 무슨일",
+        "서울 아파트 상승거래 5개월째 감소"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "서울 아파트 상승거래 5개월째 감소",
+        "link": "https://www.mk.co.kr/news/realestate/12227963",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-07 16:48:17",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "서울 아파트 상승거래 5개월째 감소",
+          "link": "https://www.mk.co.kr/news/realestate/12227963",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-07 16:48:17",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 31.2,
+      "article_count": 5,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "'삼전닉스 달러' 유입에 은행권 외환 수익 급증",
+        "삼성전자, 아이멕·ASML과 차세대 노광장비 18나노 배선 검증",
+        "중동·아프리카 스마트폰 3대 중 1대는 삼성전자…점유율 상승"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "삼성전자, 아이멕·ASML과 차세대 노광장비 18나노 배선 검증",
+        "link": "https://www.etnews.com/20261207000270",
+        "source": "전자신문",
+        "published_dt": "2026-12-07 17:00:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자, 아이멕·ASML과 차세대 노광장비 18나노 배선 검증",
+          "link": "https://www.etnews.com/20261207000270",
+          "source": "전자신문",
+          "published_dt": "2026-12-07 17:00:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "삼성전자, 엔비디아, TSMC의 반도체 대응 - 머니터링",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEbWpWdGxHZmRCcmczVXYtWkhuUDhSUWphbzNQc2lScHNfVkxZVDFkLS1qQVZLeDI2WmNHSGlQUWl3VG1Qdk0tbmJQSzZSZw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-07 13:53:42",
+          "match_score": 36.96
+        },
+        {
+          "title": "'반도체 호황' 삼성전자, 호황後 준비하는 이재용 - 뉴스드림",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SRWpQSDB3ajh6SDJpT2xWVU1yQUZoS0JaNm14eDZzX3ctMndrVEc1MURkUW01QXBqbm85VkVaY0F5SnZaZmNQVHFuamRqaWkxZGJhMlN4bUJXMXNBYUxkY0NkNnhvSFZ4TEHSAW5BVV95cUxQZkYtWXQyQTRVazZiNTdfTkNpekZrcHBqdS1ONGswNm1NWjlNS3p4ZHlkdkRDRTlvOGszajJkeUxjcmdKdU93b01McnA1OVduNkdITGNOMVJoNkdZNWJqS3lIUlgxMU51aGZJZmNWUQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-07 11:22:33",
+          "match_score": 36.96
+        },
+        {
+          "title": "중동·아프리카 스마트폰 3대 중 1대는 삼성전자…점유율 상승",
+          "link": "https://www.yna.co.kr/view/AKR20261207130600017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-07 16:37:05",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
