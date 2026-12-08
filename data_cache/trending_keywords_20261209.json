@@ -1,0 +1,482 @@
+{
+  "timestamp": "2026-12-09T06:03:10.152068",
+  "date": "20261209",
+  "data": [
+    {
+      "keyword": "대법원장 탄핵",
+      "reason": "여당의 대법원장 탄핵소추안 발의와 국회 논의",
+      "score": 42.88,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "與, 오늘 대법원장 탄핵소추안 발의…헌정사상 두 번째",
+        "“대법원장 탄핵해야지” 與의원에...이기인 “정신차리시라” 설전",
+        "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합)"
+      ],
+      "representative_article": {
+        "title": "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261208123251001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-08 16:42:04",
+        "match_score": 42.88
+      },
+      "related_articles": [
+        {
+          "title": "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261208123251001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-08 16:42:04",
+          "match_score": 42.88
+        },
+        {
+          "title": "與, 오늘 대법원장 탄핵소추안 발의…헌정사상 두 번째",
+          "link": "https://www.yna.co.kr/view/AKR20261208174200001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-09 05:00:00",
+          "match_score": 36.88
+        },
+        {
+          "title": "“대법원장 탄핵해야지” 與의원에...이기인 “정신차리시라” 설전",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/08/KYNYOZGYG5FBDPSA3XB243XQNE/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-08 17:41:57",
+          "match_score": 32.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "우주항공 혁신",
+      "reason": "KAI와 시너지IB투자의 전략적 협력 확대",
+      "score": 45.03,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "KAI, 시너지IB투자와 우주항공 혁신기업 지원 협력",
+        "KAI, 시너지IB투자와 우주항공 혁신기업 지원 협력"
+      ],
+      "representative_article": {
+        "title": "KAI, 시너지IB투자와 우주항공 혁신기업 지원 협력",
+        "link": "https://www.yna.co.kr/view/AKR20261208156400003",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-08 17:31:01",
+        "match_score": 45.03
+      },
+      "related_articles": [
+        {
+          "title": "KAI, 시너지IB투자와 우주항공 혁신기업 지원 협력",
+          "link": "https://www.yna.co.kr/view/AKR20261208156400003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-08 17:31:01",
+          "match_score": 45.03
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축 부담금 폐지",
+      "reason": "5만 명 이상 청원 및 국토위 회부",
+      "score": 44.91,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "“재건축 부담금 폐지하라”…재초환 폐지 청원 5만1321명 동의, 국토위 회부 - 에너지경제신문",
+        "“재건축 부담금 폐지하라”…재초환 폐지 청원 5만명 동의"
+      ],
+      "representative_article": {
+        "title": "“재건축 부담금 폐지하라”…재초환 폐지 청원 5만1321명 동의, 국토위 회부 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XM0FlbEoxcl9DSHhEQzFsN0FoZjVQVlc3bDRON0s2eHk4QVVYZ2pFbGhZQklaRlRWZzJVZ28tTzcwVklKR3N5aGFOMGhJNUVKbUEtdVJ3QmY1eEU?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-08 17:48:34",
+        "match_score": 44.91
+      },
+      "related_articles": [
+        {
+          "title": "“재건축 부담금 폐지하라”…재초환 폐지 청원 5만1321명 동의, 국토위 회부 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XM0FlbEoxcl9DSHhEQzFsN0FoZjVQVlc3bDRON0s2eHk4QVVYZ2pFbGhZQklaRlRWZzJVZ28tTzcwVklKR3N5aGFOMGhJNUVKbUEtdVJ3QmY1eEU?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-08 17:48:34",
+          "match_score": 44.91
+        },
+        {
+          "title": "“재건축 부담금 폐지하라”…재초환 폐지 청원 5만명 동의",
+          "link": "https://www.mk.co.kr/news/realestate/12228604",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-08 10:33:41",
+          "match_score": 34.19
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 52.0,
+      "article_count": 10,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\"",
+        "10월 경상흑자 503억弗…올 5천억弗 신기록 눈앞",
+        "국민성장펀드 받은 PEF 운용사들, 반도체 대안 찾는다"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "호남반도체 지원 시민단체 \"광주군공항 미군 시설공사 정보공개\"",
+        "link": "https://www.yna.co.kr/view/AKR20261208153800054",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-08 17:01:00",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "호남반도체 지원 시민단체 \"광주군공항 미군 시설공사 정보공개\"",
+          "link": "https://www.yna.co.kr/view/AKR20261208153800054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-08 17:01:00",
+          "match_score": 37.67
+        },
+        {
+          "title": "국민성장펀드 받은 PEF 운용사들, 반도체 대안 찾는다",
+          "link": "https://www.chosun.com/economy/stock-finance/2026/12/09/JLDNXGFF3RDT5L4EFKHTXIQPOE/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-09 00:35:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "NH아문디운용, AI 반도체 생산시장 겨냥…파운드리 ETF 상장 - KPI뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdWhDZjVqOHc0OXJiQXctX2w2T2lOSDRUM0g0cE8tWWlJQXdHTDhSR002aGpudDgwTWVQQVZDYU5IY1JPcHhLSUY3WWlUSXBRdk9Fc1dBd9IBU0FVX3lxTE9jcjhwMnIxUndjWUdGbkQ1VDFyQXJMa2ZWTTM3aFJERHIyeklpdzgxS0lvb1B2b1RHMjZEVC1FcW9jNG9SSDRoaTNoekxfeEVlZXBR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-08 15:54:18",
+          "match_score": 36.96
+        },
+        {
+          "title": "SK하이닉스, 협력사 금융 지원 확대…반도체 공급망 강화 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ha3VuQXRXWUdrSk9IVXhLRkNwa3FXOXVpcVFURngxVGNxYW5hNTZXcm5wa0UxMnBmYkVGdVVVeHBfT1pQSjNnRWNpNG9STUZwUVJaelJxd0tjVldF?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-08 09:28:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "상의·대구시, AI·반도체 인재 양성 협력…SK도 산학 프로젝트(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261208117251003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-08 16:30:03",
+          "match_score": 28.82
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "민주당",
+      "score": 33.6,
+      "article_count": 7,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "與, 의총서 '조희대 탄핵안' 공개…野 반발 속 국회 탄핵 절차 본격화",
+        "조희대 탄핵 반대한 법관들 놓고 여야 공방…與 “왜 판사들만 성역이냐” 野 “탄핵권 남용”",
+        "트럼프 “美정부 셧다운땐 우크라 지원 중단” 亞 미군 이동도 거론"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "美 237년간 이어온 대법관 종신제… 민주당, 새 의회서 사실상 폐지 검토",
+        "link": "https://www.donga.com/news/Inter/article/all/20261208/135165360/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-09 04:30:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "美 237년간 이어온 대법관 종신제… 민주당, 새 의회서 사실상 폐지 검토",
+          "link": "https://www.donga.com/news/Inter/article/all/20261208/135165360/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-09 04:30:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "美민주당 “대법관 13명으로 늘려야”…이념지형 뒤집기 시도",
+          "link": "https://www.donga.com/news/Inter/article/all/20261208/135162203/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-08 15:55:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "CEO",
+      "score": 29.6,
+      "article_count": 6,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "국방장관, 방산업체 CEO 간담회…중소기업 상생협력 강조",
+        "앤스로픽 CEO “中 없이 美만 AI 개발 중단 안 돼”",
+        "구글, '나노 바나나 3' 출시…이미지 생성 넘어 전문 편집 도구로"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "국방장관, 방산업체 CEO 간담회…중소기업 상생협력 강조",
+        "link": "https://www.yna.co.kr/view/AKR20261208161500504",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-08 17:16:45",
+        "match_score": 29.82
+      },
+      "related_articles": [
+        {
+          "title": "국방장관, 방산업체 CEO 간담회…중소기업 상생협력 강조",
+          "link": "https://www.yna.co.kr/view/AKR20261208161500504",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-08 17:16:45",
+          "match_score": 29.82
+        },
+        {
+          "title": "앤스로픽 CEO “中 없이 美만 AI 개발 중단 안 돼”",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/09/SXKB67QN4NDEVGHSY2YSP7I3TU/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-09 00:34:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 31.8,
+      "article_count": 6,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "금리 인상 부담 커지자 … 아파트 분양 전망 악화",
+        "뜨겁던 강남아파트 경매 … 몸값 낮춰도 싸늘",
+        "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "금리 인상 부담 커지자 … 아파트 분양 전망 악화",
+        "link": "https://www.mk.co.kr/news/realestate/12229114",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-08 17:41:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "금리 인상 부담 커지자 … 아파트 분양 전망 악화",
+          "link": "https://www.mk.co.kr/news/realestate/12229114",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-08 17:41:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "뜨겁던 강남아파트 경매 … 몸값 낮춰도 싸늘",
+          "link": "https://www.mk.co.kr/news/realestate/12229113",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-08 17:40:59",
+          "match_score": 37.49
+        },
+        {
+          "title": "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜",
+          "link": "https://www.mk.co.kr/news/realestate/12228884",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-08 15:24:11",
+          "match_score": 37.49
+        },
+        {
+          "title": "“서초 신축 아파트가 마포보다 싸다”…분상제에 뒤집힌 서울 분양가",
+          "link": "https://www.mk.co.kr/news/realestate/12228793",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-08 13:47:31",
+          "match_score": 37.49
+        },
+        {
+          "title": "현영·장동민이 계약했다는 제주 아파트… 97% 악성 미분양에 '반값 떨이'?",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/08/2026120800992.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-08 10:04:48",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전기차",
+      "score": 28.5,
+      "article_count": 5,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "그리드위즈 \"종속회사 Gridwiz에 200억원 출자\"",
+        "정의선 “전기차 세액공제 혜택, 동반성장에 쓸 것”",
+        "정의선 회장 “국내생산세액공제 바탕으로 전기차 구매부담 경감 모색”"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "정의선 회장 “국내생산세액공제 바탕으로 전기차 구매부담 경감 모색”",
+        "link": "https://www.etnews.com/20261208000356",
+        "source": "전자신문",
+        "published_dt": "2026-12-08 15:05:16",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "정의선 회장 “국내생산세액공제 바탕으로 전기차 구매부담 경감 모색”",
+          "link": "https://www.etnews.com/20261208000356",
+          "source": "전자신문",
+          "published_dt": "2026-12-08 15:05:16",
+          "match_score": 37.49
+        },
+        {
+          "title": "정의선 “전기차 세액공제 혜택, 동반성장에 쓸 것”",
+          "link": "https://www.chosun.com/economy/auto/2026/12/09/IUNXZZ4ZSJEC7AZAJL3XHFAAEA/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-09 00:32:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "이용자",
+      "score": 26.4,
+      "article_count": 5,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "캔바 “AI 이용자 8000만명 돌파”… 디자인 AI 비서 ‘코라’ 출시",
+        "[테크스냅] KT, 단일 요금제 '냅냅' 개통…월 4만원대",
+        "[뉴스줌인]해외로 향하는 토스, 서비스 밑그림 그린다"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "캔바 “AI 이용자 8000만명 돌파”… 디자인 AI 비서 ‘코라’ 출시",
+        "link": "https://www.chosun.com/economy/tech_it/2026/12/09/MI4TENZWMNRTIZLEHE4DMZDGGU/",
+        "source": "조선일보-경제",
+        "published_dt": "2026-12-09 05:00:00",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "캔바 “AI 이용자 8000만명 돌파”… 디자인 AI 비서 ‘코라’ 출시",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/09/MI4TENZWMNRTIZLEHE4DMZDGGU/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-09 05:00:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "[코리아 인디게임 쇼케이스]교토·부산·쾰른서 이용자 만난 K인디게임, 스팀 '찜' 4만5400건 증가",
+          "link": "https://www.etnews.com/20261208000362",
+          "source": "전자신문",
+          "published_dt": "2026-12-08 15:13:22",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "탄핵안",
+      "score": 28.9,
+      "article_count": 5,
+      "source_count": 3,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합)",
+        "정점식, 민주 '曺탄핵안' 예고에 \"모든 수단 동원해 대응\"",
+        "與, 의총서 '조희대 탄핵안' 공개…野 반발 속 국회 탄핵 절차 본격화"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261208123251001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-08 16:42:04",
+        "match_score": 29.68
+      },
+      "related_articles": [
+        {
+          "title": "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261208123251001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-08 16:42:04",
+          "match_score": 29.68
+        },
+        {
+          "title": "정점식, 민주 '曺탄핵안' 예고에 \"모든 수단 동원해 대응\"",
+          "link": "https://www.yna.co.kr/view/AKR20261208157000001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-08 17:11:27",
+          "match_score": 28.68
+        },
+        {
+          "title": "與, 의총서 '조희대 탄핵안' 공개…野 반발 속 국회 탄핵 절차 본격화",
+          "link": "https://www.etnews.com/20261208000353",
+          "source": "전자신문",
+          "published_dt": "2026-12-08 15:02:43",
+          "match_score": 28.49
+        },
+        {
+          "title": "與 의총 생중계까지 해놓고... 조희대 탄핵안 일부만 공개",
+          "link": "https://www.chosun.com/politics/politics_general/2026/12/08/GRVPSO6DRNCG5JJ4RCKTC6CTCE/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-08 15:24:17",
+          "match_score": 28.3
+        },
+        {
+          "title": "與 조희대 탄핵안 보고 생중계, 한병도 “헌법상 국회 책무”",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/08/SKPIR3ANQZCCDOFNJPPTNYDREA/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-08 10:02:12",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
