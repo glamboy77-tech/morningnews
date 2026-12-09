@@ -1,0 +1,428 @@
+{
+  "timestamp": "2026-12-10T06:03:44.646298",
+  "date": "20261210",
+  "data": [
+    {
+      "keyword": "재개발",
+      "reason": "李대통령 재개발 시기 통제 언급",
+      "score": 41.53,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)"
+      ],
+      "representative_article": {
+        "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261209180151001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-09 22:10:58",
+        "match_score": 41.53
+      },
+      "related_articles": [
+        {
+          "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261209180151001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-09 22:10:58",
+          "match_score": 41.53
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "금리인상",
+      "reason": "연준 석 달 만에 금리 인상 재개",
+      "score": 32.71,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" - 머니투데이",
+        "[속보] 연준, 금리인상 재개…내년에도 2번 더"
+      ],
+      "representative_article": {
+        "title": "[속보] 연준, 금리인상 재개…내년에도 2번 더",
+        "link": "https://www.mk.co.kr/news/economy/12230463",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-10 04:08:52",
+        "match_score": 32.71
+      },
+      "related_articles": [
+        {
+          "title": "[속보] 연준, 금리인상 재개…내년에도 2번 더",
+          "link": "https://www.mk.co.kr/news/economy/12230463",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-10 04:08:52",
+          "match_score": 32.71
+        },
+        {
+          "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-10 05:52:00",
+          "match_score": 20.55
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "LNG운반선",
+      "reason": "한화오션 대규모 수주 발표",
+      "score": 38.5,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "한화오션, LNG운반선 10척 수주… 총 3.2조원… 창사 이래 최대 규모"
+      ],
+      "representative_article": {
+        "title": "한화오션, LNG운반선 10척 수주… 총 3.2조원… 창사 이래 최대 규모",
+        "link": "https://www.chosun.com/economy/industry-company/2026/12/10/VBW3DKD6HVB77E6JA24ML6QGVE/",
+        "source": "조선일보-경제",
+        "published_dt": "2026-12-10 00:33:00",
+        "match_score": 38.5
+      },
+      "related_articles": [
+        {
+          "title": "한화오션, LNG운반선 10척 수주… 총 3.2조원… 창사 이래 최대 규모",
+          "link": "https://www.chosun.com/economy/industry-company/2026/12/10/VBW3DKD6HVB77E6JA24ML6QGVE/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-10 00:33:00",
+          "match_score": 38.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "탄핵안",
+      "reason": "여당, 曺탄핵안 표결 추진 중",
+      "score": 30.88,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기"
+      ],
+      "representative_article": {
+        "title": "與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기",
+        "link": "https://www.yna.co.kr/view/AKR20261209180500001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-10 05:00:01",
+        "match_score": 30.88
+      },
+      "related_articles": [
+        {
+          "title": "與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기",
+          "link": "https://www.yna.co.kr/view/AKR20261209180500001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-10 05:00:01",
+          "match_score": 30.88
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "방이코오롱아파트 재건축 추진위원회 구성",
+      "score": 51.21,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "방이코오롱아파트 재건축, 추진위원회 구성 착수…연내 승인 신청 목표 - 디벨로퍼뉴스"
+      ],
+      "representative_article": {
+        "title": "방이코오롱아파트 재건축, 추진위원회 구성 착수…연내 승인 신청 목표 - 디벨로퍼뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ib2RGTXBHejViN0pxVUkxamt1SXhNbVZNc1lXV0FNX0lza0dsaUpFaEtGbUlhTGN0SXA2RFE4RXgxbTdrYjVvUlA4Qkx1VmxjXzZvY0ViVWVWNC0xMk9wWlpBT2p4Qkpa?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-09 17:11:29",
+        "match_score": 51.21
+      },
+      "related_articles": [
+        {
+          "title": "방이코오롱아파트 재건축, 추진위원회 구성 착수…연내 승인 신청 목표 - 디벨로퍼뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ib2RGTXBHejViN0pxVUkxamt1SXhNbVZNc1lXV0FNX0lza0dsaUpFaEtGbUlhTGN0SXA2RFE4RXgxbTdrYjVvUlA4Qkx1VmxjXzZvY0ViVWVWNC0xMk9wWlpBT2p4Qkpa?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-09 17:11:29",
+          "match_score": 51.21
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "주한미군",
+      "reason": "미 의회, 주한미군 감축 제한 강화",
+      "score": 40.9,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "美의회, 한미 전작권 전환 견제 강화… 주한미군 감축 제한도"
+      ],
+      "representative_article": {
+        "title": "美의회, 한미 전작권 전환 견제 강화… 주한미군 감축 제한도",
+        "link": "https://www.donga.com/news/Inter/article/all/20261210/135173111/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-10 04:30:00",
+        "match_score": 40.9
+      },
+      "related_articles": [
+        {
+          "title": "美의회, 한미 전작권 전환 견제 강화… 주한미군 감축 제한도",
+          "link": "https://www.donga.com/news/Inter/article/all/20261210/135173111/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-10 04:30:00",
+          "match_score": 40.9
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 6,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 71.3,
+      "article_count": 14,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+        "\"공무원 1만명 온다\"… 세종시 청약 흥행",
+        "입주 예정일보다 먼저 계약하면 단단홈즈 게스트 수수료 면제"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12229585",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-09 09:19:36",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229585",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229587",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 화곡동 우장산숲아이파크 59.9983㎡ 14억 4천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229582",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:35",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 등촌동 주공3 37.67㎡ 8억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229581",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "서대문구 천연뜨란채 56.02㎡ 12억 2천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229580",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:25",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "인공지능",
+      "score": 48.3,
+      "article_count": 13,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "100억짜리 기업이 2.8조 됐다…신한금융의 생산적금융 결실",
+        "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
+        "배경훈 \"AI 보안 예산 확대…내년 정보보호 전환점 삼을 것\""
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "5x5 고속철도망 구축, 신규 고속열차 도입으로 철도 이용편의 확대, 인공지능(AI)·로봇 기반 철도안전 강화, 해외진출 및 철도차량 수급 안정화 추진 - 국토교통부",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90RnVUR3h5ZG9RaUIyUjNaNlB0SjdpMlVYOVFzUmpkMEFsOVdSbnBuby02MnFocURKanJyeHpIbE42UkFXM0kybDRPbUx2UzdTc1hZRG5BZnVLWVNfWllxTDZ3d0EtbXFsWmxYU3EzMGJMWVE3N3VB?oc=5",
+        "source": "공식-국토교통부",
+        "published_dt": "2026-12-09 11:00:00",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "5x5 고속철도망 구축, 신규 고속열차 도입으로 철도 이용편의 확대, 인공지능(AI)·로봇 기반 철도안전 강화, 해외진출 및 철도차량 수급 안정화 추진 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90RnVUR3h5ZG9RaUIyUjNaNlB0SjdpMlVYOVFzUmpkMEFsOVdSbnBuby02MnFocURKanJyeHpIbE42UkFXM0kybDRPbUx2UzdTc1hZRG5BZnVLWVNfWllxTDZ3d0EtbXFsWmxYU3EzMGJMWVE3N3VB?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-09 11:00:00",
+          "match_score": 38.2
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신고가",
+      "score": 59.6,
+      "article_count": 11,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "“강남도 분당도 아닌데”…서울 집값 상승률 두 배 넘어선 ‘이 동네’",
+        "구로구 구로두산 84.9㎡ 9억 700만원 거래…최근 3년 신고가 [MAI부동산]",
+        "강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12229587",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-09 09:19:36",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "강동구 둔촌하이츠 59.79㎡ 13억 1천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229587",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 등촌동 주공3 37.67㎡ 8억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229581",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 월계주공2단지 38.64㎡, 4억 1천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229579",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "성북구 삼선동 코오롱 59.94㎡ 9억 3천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229577",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "중랑구 면목동 현대 84.09㎡ 8억 8천만원…최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12229575",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 09:19:25",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 39.2,
+      "article_count": 10,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "빌라촌 묶어 중층 아파트로 … '도심 블록형' 주택공급 추진",
+        "\"공무원 1만명 온다\"… 세종시 청약 흥행",
+        "지난달 전국 아파트 분양가 ㎡당 877만원…두달만에 최고치 경신"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "빌라촌 묶어 중층 아파트로 … '도심 블록형' 주택공급 추진",
+        "link": "https://www.mk.co.kr/news/realestate/12230101",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-09 17:08:05",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "빌라촌 묶어 중층 아파트로 … '도심 블록형' 주택공급 추진",
+          "link": "https://www.mk.co.kr/news/realestate/12230101",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 17:08:05",
+          "match_score": 38.09
+        },
+        {
+          "title": "방이코오롱아파트 재건축, 추진위원회 구성 착수…연내 승인 신청 목표 - 디벨로퍼뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ib2RGTXBHejViN0pxVUkxamt1SXhNbVZNc1lXV0FNX0lza0dsaUpFaEtGbUlhTGN0SXA2RFE4RXgxbTdrYjVvUlA4Qkx1VmxjXzZvY0ViVWVWNC0xMk9wWlpBT2p4Qkpa?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-09 17:11:29",
+          "match_score": 38.01
+        },
+        {
+          "title": "지난달 전국 아파트 분양가 ㎡당 877만원…두달만에 최고치 경신",
+          "link": "https://www.mk.co.kr/news/realestate/12229813",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 12:53:43",
+          "match_score": 37.49
+        },
+        {
+          "title": "60㎡ 이하 소형아파트 거래 5년새 최대인데…입주 물량은 27% 줄어",
+          "link": "https://www.mk.co.kr/news/realestate/12229731",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-09 11:10:03",
+          "match_score": 37.49
+        },
+        {
+          "title": "'내 조건에 맞는 신축 아파트 추천'…태성에이치에스, ‘미들맨 2.0’ 선보인다",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120900861.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-09 09:29:10",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
