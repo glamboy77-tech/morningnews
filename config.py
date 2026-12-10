@@ -10,7 +10,7 @@ class Config:
     def __init__(self):
         self.gemini_api_key = os.getenv("GEMINI_API_KEY")
         self.openai_api_key = os.getenv("OPENAI_API_KEY")
-        self.openai_model_light = os.getenv("OPENAI_MODEL_LIGHT", "gpt-4.1-mini")
+        self.openai_model_light = os.getenv("OPENAI_MODEL_LIGHT", "gpt-6-luna")
         self.openai_model_classify = os.getenv("OPENAI_MODEL_CLASSIFY", self.openai_model_light)
         self.openai_model_extract = os.getenv("OPENAI_MODEL_EXTRACT", self.openai_model_light)
         self.openai_model_summary = os.getenv("OPENAI_MODEL_SUMMARY", self.openai_model_light)
