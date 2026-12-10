@@ -1,0 +1,497 @@
+{
+  "timestamp": "2026-12-11T06:03:04.413534",
+  "date": "20261211",
+  "data": [
+    {
+      "keyword": "AI 반도체",
+      "reason": "AI 반도체 매출과 관련 기업·투자 소식이 등장했습니다.",
+      "score": 39.36,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "브로드컴, 4분기 AI 반도체 매출 245% 급증",
+        "[단독] 삼성전자·네이버, AI 반도체 '메모리 병목' 줄이는 美 특허 확보 - 뉴스저널리즘",
+        "삼성전자 19조 원 투자…AI 반도체 넘어 데이터센터 냉각산업으로 경쟁 확대 - 얼리어답터뉴스"
+      ],
+      "representative_article": {
+        "title": "삼성전자 19조 원 투자…AI 반도체 넘어 데이터센터 냉각산업으로 경쟁 확대 - 얼리어답터뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CZ1BCRi1RSEtzamhhc05CQ3V2LVRvSmlLUC1IdFJScEhCWHpxRXpoREZiNnlmS1hYdktYX3U2YVg3SHRrNUs2eVln?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-10 14:22:43",
+        "match_score": 39.36
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자 19조 원 투자…AI 반도체 넘어 데이터센터 냉각산업으로 경쟁 확대 - 얼리어답터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CZ1BCRi1RSEtzamhhc05CQ3V2LVRvSmlLUC1IdFJScEhCWHpxRXpoREZiNnlmS1hYdktYX3U2YVg3SHRrNUs2eVln?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-10 14:22:43",
+          "match_score": 39.36
+        },
+        {
+          "title": "[단독] 삼성전자·네이버, AI 반도체 '메모리 병목' 줄이는 美 특허 확보 - 뉴스저널리즘",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RF9fQ1VWX0VPNEdFSHRtYlVRYnJxLXh0eXRDTTljRVBWUk8tT2xjbTRzUlhaV3lQbzZIZEFSQWFxQ05yN05LX3czQmhJVGYtU0hvNElWd3RVdWJrTTVYa2RwYm9jUmROU2hR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-10 16:24:52",
+          "match_score": 38.16
+        },
+        {
+          "title": "브로드컴, 4분기 AI 반도체 매출 245% 급증",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/11/H5AK6AE7IJCLZCTI2B3RTWUN2I/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-11 00:34:00",
+          "match_score": 29.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "미국 금리",
+      "reason": "미 연준의 금리 인상과 시장·환율 영향이 다뤄졌습니다.",
+      "score": 31.82,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원"
+      ],
+      "representative_article": {
+        "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+        "link": "https://www.yna.co.kr/view/AKR20261210153500002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-10 15:56:02",
+        "match_score": 31.82
+      },
+      "related_articles": [
+        {
+          "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+          "link": "https://www.yna.co.kr/view/AKR20261210153500002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-10 15:56:02",
+          "match_score": 31.82
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "reason": "지수 상승과 증시 개혁, 투자 전망이 언급됐습니다.",
+      "score": 38.86,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
+        "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑"
+      ],
+      "representative_article": {
+        "title": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
+        "link": "https://www.mk.co.kr/news/economy/12231428",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-10 21:28:28",
+        "match_score": 38.86
+      },
+      "related_articles": [
+        {
+          "title": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
+          "link": "https://www.mk.co.kr/news/economy/12231428",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-10 21:28:28",
+          "match_score": 38.86
+        },
+        {
+          "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+          "link": "https://www.etnews.com/20261210000455",
+          "source": "전자신문",
+          "published_dt": "2026-12-10 16:26:09",
+          "match_score": 37.79
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "GTX",
+      "reason": "GTX-D 추진과 국가철도망 계획 관련 기사가 나왔습니다.",
+      "score": 41.09,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "“236조원 국가철도망 계획 공개”…GTX D 수서 경유·위례신사선 연장 수혜지 어딘가 보니"
+      ],
+      "representative_article": {
+        "title": "“236조원 국가철도망 계획 공개”…GTX D 수서 경유·위례신사선 연장 수혜지 어딘가 보니",
+        "link": "https://www.mk.co.kr/news/realestate/12231062",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-10 15:53:57",
+        "match_score": 41.09
+      },
+      "related_articles": [
+        {
+          "title": "“236조원 국가철도망 계획 공개”…GTX D 수서 경유·위례신사선 연장 수혜지 어딘가 보니",
+          "link": "https://www.mk.co.kr/news/realestate/12231062",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 15:53:57",
+          "match_score": 41.09
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전세사기",
+      "reason": "피해 현황과 예방·보증 관련 소식이 등장했습니다.",
+      "score": 38.16,
+      "article_count": 3,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 실시 - 일간투데이",
+        "경북 전세사기 피해자 76.8%가 40세 미만 - Tbc.co.kr",
+        "전주 전세사기 그 후 2년, 지금도 피해는 현재진행 중 - 시사IN"
+      ],
+      "representative_article": {
+        "title": "부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 실시 - 일간투데이",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMmhUc2M1QXFaOGROTXZQNnkwazE4ZFhTZ0ZCMTlmTlpta3YwOFlWWTNoSy1LdnJ4aGo5eHNucFFKTjFaTHpleW96N2RZTnRjTDV5LUNrUl8tb284aTYyMFdiY0gyOWFsX19z?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-10 22:22:59",
+        "match_score": 38.16
+      },
+      "related_articles": [
+        {
+          "title": "부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 실시 - 일간투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMmhUc2M1QXFaOGROTXZQNnkwazE4ZFhTZ0ZCMTlmTlpta3YwOFlWWTNoSy1LdnJ4aGo5eHNucFFKTjFaTHpleW96N2RZTnRjTDV5LUNrUl8tb284aTYyMFdiY0gyOWFsX19z?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-10 22:22:59",
+          "match_score": 38.16
+        },
+        {
+          "title": "경북 전세사기 피해자 76.8%가 40세 미만 - Tbc.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGNRSUlBUEJIbFJDZzhMQzlWVVd1MW40X09uZGhlX2ZuMTdJZHQ5M09tWk93QkdOZkhtLU5vOVM2Z1Q0MjVaUlh5VDctQ1R1XzEtRTNBTWpnMDJvT01kVDRhWXhKR2ZQeVo5Vk15c0I5SzVtRFNhUFBMSElWWnQyNVpIMGJFQQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-10 20:57:29",
+          "match_score": 38.16
+        },
+        {
+          "title": "전주 전세사기 그 후 2년, 지금도 피해는 현재진행 중 - 시사IN",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FRHBJcmFDQmNyWjVycFc0bko2ZEJfMHFPOUREWGdqNUk4S2ZLLS1mT2l5aV9UMDR0dklHdkV0bHFyQVN0Y1d4RnNlZ25fX3VtOWpETWNybkpsUG4wYjQ0enFSYjg1TWZScHc?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-10 16:12:47",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 78.2,
+      "article_count": 15,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
+        "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+        "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+        "link": "https://www.etnews.com/20261210000455",
+        "source": "전자신문",
+        "published_dt": "2026-12-10 16:26:09",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+          "link": "https://www.etnews.com/20261210000455",
+          "source": "전자신문",
+          "published_dt": "2026-12-10 16:26:09",
+          "match_score": 37.49
+        },
+        {
+          "title": "印 투자청 방한…삼성전자, '반도체·AI 냉각' 인도 영토 넓힌다 - 한국신용신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5COVI3V0oweWVfWnl6cnBhV1ZLWXo2YXFOSS1PZDZHQklLeXVicVI1dzJodTR6Zkx5Q0FxeXZTbTRGbzY1Y3pNdlp0VmNIZHhpZTk4SkJZdGp2RWhhc1VzRGZUYjc1M3F5YXdz?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 02:24:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자 21만원·SK하이닉스 169만원…반등에도 웃지 못하는 개미들, 외국인은 언제 돌아올까 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xcll0V1VBemxkVGNJTVNLZER5am5xWHBqazZuZ3RSWEZqUVdyTVpyRUtCdlMxWWl2aUo3X3hkX1lEX3NrU1hBaS1WdDlDNUtVbjlSMVVQdmpNMHFBRXVMa0N4VnBpMkpRdGQwcmt3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 01:30:59",
+          "match_score": 36.96
+        },
+        {
+          "title": "[단독] 삼성전자·네이버, AI 반도체 '메모리 병목' 줄이는 美 특허 확보 - 뉴스저널리즘",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RF9fQ1VWX0VPNEdFSHRtYlVRYnJxLXh0eXRDTTljRVBWUk8tT2xjbTRzUlhaV3lQbzZIZEFSQWFxQ05yN05LX3czQmhJVGYtU0hvNElWd3RVdWJrTTVYa2RwYm9jUmROU2hR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-10 16:24:52",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자 19조 원 투자…AI 반도체 넘어 데이터센터 냉각산업으로 경쟁 확대 - 얼리어답터뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CZ1BCRi1RSEtzamhhc05CQ3V2LVRvSmlLUC1IdFJScEhCWHpxRXpoREZiNnlmS1hYdktYX3U2YVg3SHRrNUs2eVln?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-10 14:22:43",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 67.7,
+      "article_count": 15,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "'허세 논란' 한준호 부인이 13년 전 구입한 일산 아파트의 굴곡진 역사",
+        "래미안 아니어도 쓴다 … 삼성물산 주거관리앱 '홈닉' 인기",
+        "분당·과천 집값도 꺾였다"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "'날개 없는 추락' 압구정 현대아파트.. 37% 폭락에도 매수세 없어",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121001310.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-10 17:11:15",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "'날개 없는 추락' 압구정 현대아파트.. 37% 폭락에도 매수세 없어",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121001310.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-10 17:11:15",
+          "match_score": 38.09
+        },
+        {
+          "title": "산북주공아파트 재건축정비사업 도시계획·교통영향평가 업체 선정 - 하우징헤럴드",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4OFY1T2FKUnlvYzZHcGI1TjRqQVhnTXNpQ3dybHV6N2RSRW9TNzhNTzQxTXZOVWpFMEdiXy1raG8tQ0w1RHdCYUt1M0pDNUJEOWZCVW1iV05fNjZ1QkVPVHFXMHNOWnhDRDQ3T1ZnUjhtd00?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-10 15:53:02",
+          "match_score": 37.71
+        },
+        {
+          "title": "집값 부담에 눈높이 낮춘 실수요자…소형 아파트 인기 심상찮네",
+          "link": "https://www.mk.co.kr/news/realestate/12230979",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 15:05:15",
+          "match_score": 37.49
+        },
+        {
+          "title": "테라스 무너지고 빗물 샌 송도 아파트의 전화위복…시공사, 하이엔드 업그레이드 선언",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121000939.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-10 10:08:04",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 삼익4단지아파트 49.5㎡ 6억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12230693",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 09:28:23",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 73.1,
+      "article_count": 14,
+      "source_count": 3,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "[정쾌호의 부동산 탐구생활] 부산까지 번진 재건축부담금, 해법 찾아야 - 국제신문",
+        "부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 실시 - 일간투데이",
+        "'날개 없는 추락' 압구정 현대아파트.. 37% 폭락에도 매수세 없어"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "[정쾌호의 부동산 탐구생활] 부산까지 번진 재건축부담금, 해법 찾아야 - 국제신문",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYm11ZFRKcXVNYmJJWTc2b2VCazZUT1Y1MG9aYkkxVGt4TktOTnNXaW9NVWNUcGFLRGpHT3gwLVBtZlVJOGlXb3lkTmxPbFlsazg5eVF0SjdJUkx0UDZtY1hTVTFYTzZhZGxLaktKaWFJLUJMOW9JMEhoLWc3MzZXZVd4VUhWY3dXTE9Z?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-10 18:44:00",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "[정쾌호의 부동산 탐구생활] 부산까지 번진 재건축부담금, 해법 찾아야 - 국제신문",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYm11ZFRKcXVNYmJJWTc2b2VCazZUT1Y1MG9aYkkxVGt4TktOTnNXaW9NVWNUcGFLRGpHT3gwLVBtZlVJOGlXb3lkTmxPbFlsazg5eVF0SjdJUkx0UDZtY1hTVTFYTzZhZGxLaktKaWFJLUJMOW9JMEhoLWc3MzZXZVd4VUhWY3dXTE9Z?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-10 18:44:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "노원구 삼익4단지아파트 49.5㎡ 6억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12230693",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 09:28:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "마포구 도화동 현대홈타운 113㎡ 19억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12230694",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 09:28:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 중앙하이츠 70.52㎡ 8억 500만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12230695",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 09:28:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 한신휴플러스 50.17㎡ 8억 2천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12230696",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-10 09:28:23",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "시스템",
+      "score": 43.9,
+      "article_count": 12,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "엠엘소프트, 접근제어에 AI 결합…침입 이후 공격도 탐지",
+        "코웨이, 고객 7만8000명 개인정보 유출…“보안 시스템 재점검”",
+        "롯데온도 개인정보 유출…불법 로그인으로 탈취"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "삼성화재, 업무용 시스템에 외부 침해 정황…“개인정보 유출 없어”",
+        "link": "https://www.mk.co.kr/news/economy/12230731",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-10 09:42:11",
+        "match_score": 37.66
+      },
+      "related_articles": [
+        {
+          "title": "삼성화재, 업무용 시스템에 외부 침해 정황…“개인정보 유출 없어”",
+          "link": "https://www.mk.co.kr/news/economy/12230731",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-10 09:42:11",
+          "match_score": 37.66
+        },
+        {
+          "title": "코웨이, 고객 7만8000명 개인정보 유출…“보안 시스템 재점검”",
+          "link": "https://www.etnews.com/20261210000424",
+          "source": "전자신문",
+          "published_dt": "2026-12-10 15:28:37",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "하이닉스",
+      "score": 61.0,
+      "article_count": 11,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
+        "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+        "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
+        "link": "https://www.yna.co.kr/view/AKR20261210187800003",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-10 18:37:11",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
+          "link": "https://www.yna.co.kr/view/AKR20261210187800003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-10 18:37:11",
+          "match_score": 37.67
+        },
+        {
+          "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+          "link": "https://www.etnews.com/20261210000455",
+          "source": "전자신문",
+          "published_dt": "2026-12-10 16:26:09",
+          "match_score": 37.49
+        },
+        {
+          "title": "삼성전자 21만원·SK하이닉스 169만원…반등에도 웃지 못하는 개미들, 외국인은 언제 돌아올까 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xcll0V1VBemxkVGNJTVNLZER5am5xWHBqazZuZ3RSWEZqUVdyTVpyRUtCdlMxWWl2aUo3X3hkX1lEX3NrU1hBaS1WdDlDNUtVbjlSMVVQdmpNMHFBRXVMa0N4VnBpMkpRdGQwcmt3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 01:30:59",
+          "match_score": 36.96
+        },
+        {
+          "title": "SK하이닉스, 日 예비 반도체 인재에 개발 노하우 전한다 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmeTRRWW0tNXVxN2hPVWJWUm11Q2xwYTd6S3gtOVFHMGVIMnpoZXlfUy1scVl6QldqWVFsUjhfOU5LdkFRNUtGM0U0YnpCb09WNkplNXR3ZWVMRFRGTkxTcWphakY?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-10 20:39:26",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자 | - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NZTRNYXBIS0ZrTTZkRzZqQnFhbHFHeHc1Q3J1LUhuVFRZc0R2a0VlT003dlpZUDVfVjMyaE9mRzRWalc4a2doMTM2Q3gyVlFFV3o5dFFiMGxwaVRuU2VickU4UUI5X0ZJeXNSRE80ZWVqT1g5?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-10 14:13:30",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
