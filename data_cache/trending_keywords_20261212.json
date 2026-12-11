@@ -1,0 +1,480 @@
+{
+  "timestamp": "2026-12-12T06:02:54.829616",
+  "date": "20261212",
+  "data": [
+    {
+      "keyword": "양자보안",
+      "reason": "AI 암호 위협 점검과 비트코인 지갑 교체가 언급됨",
+      "score": 31.07,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "국가AI전략위, AI발 암호 위협에 양자보안 전략 긴급점검"
+      ],
+      "representative_article": {
+        "title": "국가AI전략위, AI발 암호 위협에 양자보안 전략 긴급점검",
+        "link": "https://www.yna.co.kr/view/AKR20261211047400017",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-11 17:00:01",
+        "match_score": 31.07
+      },
+      "related_articles": [
+        {
+          "title": "국가AI전략위, AI발 암호 위협에 양자보안 전략 긴급점검",
+          "link": "https://www.yna.co.kr/view/AKR20261211047400017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-11 17:00:01",
+          "match_score": 31.07
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국제유",
+      "reason": "유가 급락과 에너지주·시장 반응이 다뤄짐",
+      "score": 38.16,
+      "article_count": 6,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "국제"
+      ],
+      "sample_titles": [
+        "국제유가 5.8% 급락…장중 4개월 만에 최저 - 경북매일",
+        "[美특징주]에너지株, 이스라엘 정권 교체에 국제유가 급락…주가 동반 약세 - 이데일리",
+        "뉴욕증시, 국제유가 급락 속 기술주 매도세 진정에 강세 출발 - 연합뉴스"
+      ],
+      "representative_article": {
+        "title": "국제유가 5.8% 급락…장중 4개월 만에 최저 - 경북매일",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teEhLOGZJRWtIb0xHQmxQUU1oc2VOb1BVR0hyNnZ6dzZ1bktsWFpWQ2NVRTh6UTNZUDlQVHZuQy0yRmRDY3pxWUYtamwzTV9sUG1WWjNvRzFidw?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-12 05:48:00",
+        "match_score": 38.16
+      },
+      "related_articles": [
+        {
+          "title": "국제유가 5.8% 급락…장중 4개월 만에 최저 - 경북매일",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4teEhLOGZJRWtIb0xHQmxQUU1oc2VOb1BVR0hyNnZ6dzZ1bktsWFpWQ2NVRTh6UTNZUDlQVHZuQy0yRmRDY3pxWUYtamwzTV9sUG1WWjNvRzFidw?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 05:48:00",
+          "match_score": 38.16
+        },
+        {
+          "title": "[美특징주]에너지株, 이스라엘 정권 교체에 국제유가 급락…주가 동반 약세 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzByOGxkSjl2WHpOWHdaSC10MF9uNTN1SHVzTlhIU0JvaDRLNjFBTmJtWlRuZE9aRkJrRld6ckZ5WUcyT2VpVlBURXhVaE82M0ZaT192OGJyeU9RcFJQSkNyQ1l4RkcyZU9BMkRtYmE2RTdLM19HYmptM1ZvY2haZA?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 05:00:17",
+          "match_score": 38.16
+        },
+        {
+          "title": "뉴욕증시, 국제유가 급락 속 기술주 매도세 진정에 강세 출발 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xZ0xfM1VhcFNxWTRDQXZlYldxY05JdDlITG85T1ZxTHVtSmpNYkRHX2w4SmNybEQ5d1lDMmxHR1FURWNWRW1Ealp6VGM1MmNJU1RHT19CMnlYV2vSAWBBVV95cUxPZTVWU01EdlhPZWl4bl9wNnEyWE9HdGFoNXdIN0JnSzBxRFF0cEtJNG1LY0VCMkRNZ0F0TUlpVTZXOFI4Y0cxclloVEhPV0hyX0JMYmpFd2JDTVZvclpHSDg?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-11 23:42:54",
+          "match_score": 38.16
+        },
+        {
+          "title": "내년 국제유가 전망 상향…Dubai유 97.8달러 - 에너지신문",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZanpvNlJNaHhUMkpLaTk3My02VEp1S3RFemJNeFVnXzdvc1RjR3lVeDQ3VnRpNWRRUDJnaElLUzN2TDdRY0pCdkNRcTV2bVBmbmd3cWNoSFVFbDlxd0JiQkpmenpEaUN2VDUzQWttUmtsQQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-11 16:19:03",
+          "match_score": 38.16
+        },
+        {
+          "title": "국제유가, 美·이란 갈등 완화 기대에 2%대 하락 | - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12RUdBeEdLbVVFVy1PNWx4cUN5Q1k5TUMyd3I1bVZiMEF6WDgxaWRtNXJiVG9DM0xoaGppU1dNUnl5WXFZb0tIbTJMWjlxZzRGTk55Vlo0cFl4Ty1aT3VfT1poUmFyQjZoZGFzZlpkLVRwOWti?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-11 16:13:37",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "중국산 부품",
+      "reason": "한국 수출·자동차와 미국의 관세·통제 이슈에 등장함",
+      "score": 32.05,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "美무역대표, 한국 자동차 산업 직격… “중국산 부품 세탁”"
+      ],
+      "representative_article": {
+        "title": "美무역대표, 한국 자동차 산업 직격… “중국산 부품 세탁”",
+        "link": "https://www.chosun.com/international/us/2026/12/11/PQS5AUUWMVFBFK3A5DLJN7RVYQ/",
+        "source": "조선일보-정치",
+        "published_dt": "2026-12-11 12:36:16",
+        "match_score": 32.05
+      },
+      "related_articles": [
+        {
+          "title": "美무역대표, 한국 자동차 산업 직격… “중국산 부품 세탁”",
+          "link": "https://www.chosun.com/international/us/2026/12/11/PQS5AUUWMVFBFK3A5DLJN7RVYQ/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-11 12:36:16",
+          "match_score": 32.05
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "서울 주요 단지의 시공사 경쟁과 사업 이슈가 이어짐",
+      "score": 38.91,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표 - 한국경제"
+      ],
+      "representative_article": {
+        "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NRG1sNmxXNlg3a01XOFpmbGwyMmpSSFdRaDdNRWlyMXE5aUpLTzVRT3E5ajZSYXV0dUlqWldoYUFnXzNzdFJSU3dqMmJZdXlMT2gyWFU3WlJ4dw?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-11 14:52:41",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NRG1sNmxXNlg3a01XOFpmbGwyMmpSSFdRaDdNRWlyMXE5aUpLTzVRT3E5ajZSYXV0dUlqWldoYUFnXzNzdFJSU3dqMmJZdXlMT2gyWFU3WlJ4dw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-11 14:52:41",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "개인정보 유출",
+      "reason": "기업·미국 기관과 공항 관련 정보 유출 사건이 보도됨",
+      "score": 43.08,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "웅진씽크빅, 또 개인정보 유출…보호자·자녀 이름 등 탈취",
+        "한국예탁결제원, 해킹으로 주주 63명 개인정보 유출",
+        "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출"
+      ],
+      "representative_article": {
+        "title": "웅진씽크빅, 또 개인정보 유출…보호자·자녀 이름 등 탈취",
+        "link": "https://www.yna.co.kr/view/AKR20261211169600030",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-11 19:07:20",
+        "match_score": 43.08
+      },
+      "related_articles": [
+        {
+          "title": "웅진씽크빅, 또 개인정보 유출…보호자·자녀 이름 등 탈취",
+          "link": "https://www.yna.co.kr/view/AKR20261211169600030",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-11 19:07:20",
+          "match_score": 43.08
+        },
+        {
+          "title": "한국예탁결제원, 해킹으로 주주 63명 개인정보 유출",
+          "link": "https://www.etnews.com/20261211000224",
+          "source": "전자신문",
+          "published_dt": "2026-12-11 13:34:57",
+          "match_score": 42.9
+        },
+        {
+          "title": "싱가포르 창이공항 170만명 여권 정보 등 개인정보 유출",
+          "link": "https://www.donga.com/news/Inter/article/all/20261211/135182280/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-11 09:49:00",
+          "match_score": 34.9
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "증시 급락",
+      "reason": "AI 투자 우려 속 코스피와 아시아 증시 하락이 보도됨",
+      "score": 31.07,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)"
+      ],
+      "representative_article": {
+        "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261211142451008",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-11 16:48:14",
+        "match_score": 31.07
+      },
+      "related_articles": [
+        {
+          "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261211142451008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-11 16:48:14",
+          "match_score": 31.07
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 6,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "인공지능",
+      "score": 78.7,
+      "article_count": 22,
+      "source_count": 7,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "악성 민원인 AI에이전트?…靑 \"연내 전화상담 가이드라인 마련\"",
+        "국가AI전략위, AI발 암호 위협에 양자보안 전략 긴급점검",
+        "광주인공지능사관학교 7기 수료…실무인재 212명 배출"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "광주인공지능사관학교 7기 수료…실무인재 212명 배출",
+        "link": "https://www.yna.co.kr/view/AKR20261211142200054",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-11 16:44:14",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "광주인공지능사관학교 7기 수료…실무인재 212명 배출",
+          "link": "https://www.yna.co.kr/view/AKR20261211142200054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-11 16:44:14",
+          "match_score": 37.67
+        },
+        {
+          "title": "해진공, 해양산업 인공지능 전환 중소기업으로 확대",
+          "link": "https://www.yna.co.kr/view/AKR20261211154200051",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-11 17:35:56",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 82.2,
+      "article_count": 15,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "부동산 거래신고 등에 관한 법률 시행령 일부개정령안 입법예고 - 국토교통부",
+        "“이러니 서울서울 하지”…가구당 평균자산 9억 치솟은 서울, 이유 보니",
+        "샤로수길 코앞 새 옷 입은 단독주택…투룸 풀옵션에 1주 51만원"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "부동산 거래신고 등에 관한 법률 시행령 일부개정령안 입법예고 - 국토교통부",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43UXdTVktNUkdWUFhQS2l6OUJ3ak1BWlJjTUdVUDlXRTJrRkJtNTlRbTNMYWU5OVdWdE1vOXRqeklLVzRxWEZjYUFrR1U3YUM5UU0wb3BVeWpxbldiNjVwcWE1MXBQQQ?oc=5",
+        "source": "공식-국토교통부",
+        "published_dt": "2026-12-11 10:16:29",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "부동산 거래신고 등에 관한 법률 시행령 일부개정령안 입법예고 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43UXdTVktNUkdWUFhQS2l6OUJ3ak1BWlJjTUdVUDlXRTJrRkJtNTlRbTNMYWU5OVdWdE1vOXRqeklLVzRxWEZjYUFrR1U3YUM5UU0wb3BVeWpxbldiNjVwcWE1MXBQQQ?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-11 10:16:29",
+          "match_score": 38.2
+        },
+        {
+          "title": "강서구 등촌동 코오롱하늘채 84.96㎡ 11억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12231739",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-11 10:19:33",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 개봉푸르지오 59.86㎡ 9억 7천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12231740",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-11 10:19:33",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 벽산 전용 84.878㎡ 12억 4천만원 거래…최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12231741",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-11 10:19:33",
+          "match_score": 37.49
+        },
+        {
+          "title": "마포구 신공덕래미안3차 84.69㎡ 19억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12231738",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-11 10:19:23",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 61.3,
+      "article_count": 12,
+      "source_count": 5,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+        "[단독] 압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
+        "24억 빠진 압구정 아파트에…\"지금이 기회\" 잠실·개포 집주인들 움직인다"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "24억 빠진 압구정 아파트에…\"지금이 기회\" 잠실·개포 집주인들 움직인다",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100811.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-11 11:30:00",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "24억 빠진 압구정 아파트에…\"지금이 기회\" 잠실·개포 집주인들 움직인다",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100811.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-11 11:30:00",
+          "match_score": 38.09
+        },
+        {
+          "title": "개발 사각지대 연희동 저층주거지 550가구 아파트로 변신",
+          "link": "https://www.mk.co.kr/news/realestate/12231777",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-11 11:15:00",
+          "match_score": 38.09
+        },
+        {
+          "title": "조국, '배달기사 금지 아파트' 논란에 \"직업에 찍는 낙인\"",
+          "link": "https://www.yna.co.kr/view/AKR20261211172600001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-11 20:25:11",
+          "match_score": 37.83
+        },
+        {
+          "title": "현대건설, 잠실 장미아파트 재건축 수주전 본격 돌입 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZMUFHVzlzUkhKZXBmQWNaSlhhd2VhSFREdDhUaFluSFNKMnRzRmUtMUFGT1FwVXc4NEg0SzJ6REZmaTRhTUZQLS1KcThjSUFZY29GNVQ3RGo3aHZMcU9OTTZyUXk?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-11 18:54:07",
+          "match_score": 37.71
+        },
+        {
+          "title": "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUZlVmJ1ekZRaFlYakVEMi1HZ0o2NnotcnhyWndvM0pTSTJGbkZWTXNmZXRPYXhJM1NDTE5xMnVvbzhKQlU0VTljaGRRT1VQXzEzSV9fNEtvY0tETWJZbThsTXkteWFMX0HSAW9BVV95cUxNbndzZDZYLVU5MjY1Y29DRDZGdzNZcXVXOHoxLUhqMERINGZ1SkxielRWc2JGR2xVT3VGTHU2Z3kteklhaWl1UGRia0JDVHFMeGdDV0hhX2Z0VjA0NEVtYXkzanl5MkRoSFd6N3BHdkE?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-11 14:48:48",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 67.8,
+      "article_count": 12,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
+        "디아이티, SK하이닉스에 479억원 규모 반도체 장비 공급 - 아이뉴스24",
+        "국내 AI 관련 상장사 시총 88% 반도체에 몰려… 응용 기업은 5년 새 4배로 - 조선일보"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명",
+        "link": "https://www.etnews.com/20261211000183",
+        "source": "전자신문",
+        "published_dt": "2026-12-11 12:42:24",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명",
+          "link": "https://www.etnews.com/20261211000183",
+          "source": "전자신문",
+          "published_dt": "2026-12-11 12:42:24",
+          "match_score": 37.49
+        },
+        {
+          "title": "디아이티, SK하이닉스에 479억원 규모 반도체 장비 공급 - 아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQU3FjcHltcFMydTNYVDNUeThpbS01UE4ya01jTTV2NWo0SG42UWRwOFRNZldrOGZWb19vdkhGRFdxWlRDWFo5cTNnUQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 15:53:23",
+          "match_score": 36.96
+        },
+        {
+          "title": "국내 AI 관련 상장사 시총 88% 반도체에 몰려… 응용 기업은 5년 새 4배로 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWw3LTVfZkdsUFM0NmsxUm1uOTljbW9Qcl92dS0wUnVsQWsxZ01tYzhjS0xDNVZDdlR2MFNIWlpoNEx1MGljck1RRXlkaC0xVHYySkFqTEJ2Qk1keFhCT0Z5RW5mdjNIdUFLU1QzYjAzb0ZPdXp5eXpxSmNHRlJ4Y0U5dnJDeWtLUmVj?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 15:06:18",
+          "match_score": 36.96
+        },
+        {
+          "title": "한은 “韓 AI 기업 시가총액의 88%는 반도체 부문” - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPREI3V29EM2U2c3kwemxMVExuUkt0QUVqYTRkX1RZWTBJc2NlMlpiNktoZERhbUZBMXhURWZjV1lfM3hWMGdVT1RFZHQ1Rm5vN2JUVEl0eENCUExqSThoSUNiU1RCcWtPR1JtZkgxRGdPeDFoT0dGeFQwS1NGd0xQb0hEQ2Nrd9IBmgFBVV95cUxQWl9QRnlMc25URXc2Y2xhOUI0d1RNUmgybTVUVWVoemd1aXFUUWtPT0VHb3d3Ym1VbUd3WmVHYmxFaWxJZGpYUFkzbVJCbmV2cGtDeEs0bUxrN3FJMF95V1pCV0FoaVZQdzBEM1VSMlEtMG9JdHc5bjVjaTZGbmpFaGk1bk5pUXVBUTJ1MVdzcWVHZlVxUXFmdWhn?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 15:04:32",
+          "match_score": 36.96
+        },
+        {
+          "title": "AI 기업 수출 98% 반도체 등 하드웨어 집중…한은 \"글로벌 투자 변동 유의\" - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiblo4T21BRFlmcUlucmpPbE1zNG04TFRCRHR5S1REOVgzenVIWS1fRG4xQUVfNVdEME1pYnphOGdYR01iVzh5Q1p5bzgzNDExalRNU1Y5d3dxRUpF?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-11 15:00:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
