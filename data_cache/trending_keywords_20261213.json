@@ -1,0 +1,473 @@
+{
+  "timestamp": "2026-12-13T06:03:10.186016",
+  "date": "20261213",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "반도체주와 AI·자율주행·로봇용 반도체 경쟁 언급",
+      "score": 41.16,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑ - 산경투데이",
+        "HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁 - 데일리25"
+      ],
+      "representative_article": {
+        "title": "HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁 - 데일리25",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVG42aDNvam5mLW1tS1ZZYTVZZEg0QWQ2OFZObFhMM2l0ZGZZd1JoMzJCMV9fVUlNSG4xOFNSVUI5Uzg2NnhIamZKWE5fellaYk1acUZSOC04b0VGQW5sMDF4enlyR0N4ZTh0NU9R?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-13 01:14:35",
+        "match_score": 41.16
+      },
+      "related_articles": [
+        {
+          "title": "HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVG42aDNvam5mLW1tS1ZZYTVZZEg0QWQ2OFZObFhMM2l0ZGZZd1JoMzJCMV9fVUlNSG4xOFNSVUI5Uzg2NnhIamZKWE5fellaYk1acUZSOC04b0VGQW5sMDF4enlyR0N4ZTh0NU9R?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-13 01:14:35",
+          "match_score": 41.16
+        },
+        {
+          "title": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑ - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 09:54:37",
+          "match_score": 39.96
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국제유",
+      "reason": "유가 하락과 공급 전망, 가격 안정 관련 보도",
+      "score": 39.36,
+      "article_count": 5,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "국제유가 6% 급락에도 IEA는 공급 과잉 전망 축소 - 글로벌이코노믹",
+        "국제유가 하락에 휘발유값 안정 기대 - 위클리코리아",
+        "이란 전쟁 완화 기대감에 12월11일 국제유가 하락 - 에너지신문"
+      ],
+      "representative_article": {
+        "title": "국제유가 6% 급락에도 IEA는 공급 과잉 전망 축소 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQanQ0M003elFlbWxVMFVBTktxdW9qOXNhRlZjNmo3dVg0UUszNE1iRGhEYlJSRWNINlFLS3FVeHhiT09HWTRkNV9vYUlJWDF4UUQ4bDNJV19wQWtXUXJsdGQwM0dtVDRsZkNweTZTV0h0LVVOY2FOX0NoT3huV2lkMWJ3?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-13 01:00:00",
+        "match_score": 39.36
+      },
+      "related_articles": [
+        {
+          "title": "국제유가 6% 급락에도 IEA는 공급 과잉 전망 축소 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQanQ0M003elFlbWxVMFVBTktxdW9qOXNhRlZjNmo3dVg0UUszNE1iRGhEYlJSRWNINlFLS3FVeHhiT09HWTRkNV9vYUlJWDF4UUQ4bDNJV19wQWtXUXJsdGQwM0dtVDRsZkNweTZTV0h0LVVOY2FOX0NoT3huV2lkMWJ3?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-13 01:00:00",
+          "match_score": 39.36
+        },
+        {
+          "title": "국제유가 하락에 휘발유값 안정 기대 - 위클리코리아",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWjVuTU9fZjREeGNNU0N2VTkzZWdaTms0OFpJd0JXYVpsRUg5M1p2OVZTVUE5TWNQX0NocmZQSk52M2hnSGdhM1c2cVhnb3RYMWxjazZaTGc1TVpUc2FSMG14dEQ5c3B3WjE5c2ZZM1VOeERpTTA3SWY0M3lnMHlrSVEtRjlpMkJPOVM3U1NSaWlRNl84QVhGVmVJekdoM294WGtHX0hHTTBnLXF2enFSMkpBalFnU2N3cENnX0dxS3JyMGJNNkNYX09ZaENhYXBncHFoNEhaUWJXN094cWxhSkY1RG5CWl93Z0FkNTltVGdsR2dHUk5IcHFKOWhTQUtScXQxUg?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 23:12:26",
+          "match_score": 39.36
+        },
+        {
+          "title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YdzIxdkFxR3VtZnpqZU1SWDZJejBVMGV3UGhFR01TQ0lmN3JyTWVGMjh5X2F3ZG5xOEtFQ1l3Y3dqenpwWDhrTi1QYnA1WUlqN3RwTExITXNIaHJ6UnB5cmVGSmFtWU1Hdm5N0gFwQVVfeXFMT0hlcGFINlQweURvMzR4Y1l6TG5iSHlEVVNTZm1pa1kzWGp4dWVEUHdHaDBPZk9nS3llaG1vTGVwMFFCRGt0RFY1LWlCMi1YVEJjMDRyOXhpb0szWkZWdzh0NlFkMDRxYU1pcjQ5OGFKcQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 17:42:22",
+          "match_score": 39.36
+        },
+        {
+          "title": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락 - 에너지신문",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LLXpXNG1zYmJ1TUEtX1VvUW1tNThQS3BFV0VYQThGMmdUbVlyQmNPYTZsTzJZVmx0Y0h0aFhtcUxiYlk1cTN2WVA0MU5QSHNvczBvd1RXZ3d4bmpNQWJTVVlWRlBvaWUxWEdsaDNRSGdjUQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 21:14:30",
+          "match_score": 38.16
+        },
+        {
+          "title": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑ - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 09:54:37",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "여러 지역의 재건축 추진·시공사 선정·사업 여건 보도",
+      "score": 38.91,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "목동8단지 재건축, 대우건설 시공사 선정…1조1000억원 규모 - 디벨로퍼뉴스"
+      ],
+      "representative_article": {
+        "title": "목동8단지 재건축, 대우건설 시공사 선정…1조1000억원 규모 - 디벨로퍼뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWbmRhOFdZZ2dnN2pEVGpSWG1NblB2d1ZSb0ItbXFQbDdCcDVQRzhBZUFTX1ZLNmtycGJ3aDI4ODZ1LUZpV2c5YjhsdlNCYVU3aVhrdjh3bGlQeDhnQktnT1QzRGlFTkFx?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-12 17:11:14",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "목동8단지 재건축, 대우건설 시공사 선정…1조1000억원 규모 - 디벨로퍼뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWbmRhOFdZZ2dnN2pEVGpSWG1NblB2d1ZSb0ItbXFQbDdCcDVQRzhBZUFTX1ZLNmtycGJ3aDI4ODZ1LUZpV2c5YjhsdlNCYVU3aVhrdjh3bGlQeDhnQktnT1QzRGlFTkFx?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 17:11:14",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전세사기",
+      "reason": "예방 캠페인과 부동산 안전망 구축 관련 보도",
+      "score": 40.56,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "인천 부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 - 시정일보",
+        "“전세 사기 막고 내 집 지킨다”…용인 수지구, 부동산 안전망 구축 - 용인신문"
+      ],
+      "representative_article": {
+        "title": "인천 부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 - 시정일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tMnJPdU9zSWJXQzMyc1BwOEd1TkJQVno1TVN6OHJITlljMzBfeXNRRUctS2hqV0pNcnFTZkl4Nk5QVFBUbVZpbF9NVUZzTDYyMjZLNlpuZWtBb2pibUY0bWhxbmhndnc1T1R3?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-12 16:19:00",
+        "match_score": 40.56
+      },
+      "related_articles": [
+        {
+          "title": "인천 부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 - 시정일보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tMnJPdU9zSWJXQzMyc1BwOEd1TkJQVno1TVN6OHJITlljMzBfeXNRRUctS2hqV0pNcnFTZkl4Nk5QVFBUbVZpbF9NVUZzTDYyMjZLNlpuZWtBb2pibUY0bWhxbmhndnc1T1R3?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 16:19:00",
+          "match_score": 40.56
+        },
+        {
+          "title": "“전세 사기 막고 내 집 지킨다”…용인 수지구, 부동산 안전망 구축 - 용인신문",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdk5sT25BMUNKMTRXM2U1OGIwa3B4ZnBMak1tNVhfSDBINm13enkzMm1rRE5fenM1YUtMUzBScEJQQzNDNnk1OUFnU0xycnpnVU9MWTlWT2lFNFFIVkVpLUZoYU4?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 14:23:18",
+          "match_score": 21.55
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "정보 유출",
+      "reason": "기업 고객 정보 유출 사례 보도",
+      "score": 39.9,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+        "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려"
+      ],
+      "representative_article": {
+        "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+        "link": "https://www.etnews.com/20261212000034",
+        "source": "전자신문",
+        "published_dt": "2026-12-12 14:17:46",
+        "match_score": 39.9
+      },
+      "related_articles": [
+        {
+          "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+          "link": "https://www.etnews.com/20261212000034",
+          "source": "전자신문",
+          "published_dt": "2026-12-12 14:17:46",
+          "match_score": 39.9
+        },
+        {
+          "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/12/PIUSMD2GRVDYBJNQXB2ALTIRKM/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-12 15:35:58",
+          "match_score": 31.9
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "자산 격차",
+      "reason": "순자산 집중과 지역별 부동산 자산 격차 언급",
+      "score": 41.58,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "부동산이 가른 자산 격차…경기 84% 뛸 때 대구는 3%↑"
+      ],
+      "representative_article": {
+        "title": "부동산이 가른 자산 격차…경기 84% 뛸 때 대구는 3%↑",
+        "link": "https://www.yna.co.kr/view/AKR20261212043300002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-13 05:53:02",
+        "match_score": 41.58
+      },
+      "related_articles": [
+        {
+          "title": "부동산이 가른 자산 격차…경기 84% 뛸 때 대구는 3%↑",
+          "link": "https://www.yna.co.kr/view/AKR20261212043300002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-13 05:53:02",
+          "match_score": 41.58
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 6,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 36.6,
+      "article_count": 6,
+      "source_count": 4,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+        "국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"",
+        "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUZlVmJ1ekZRaFlYakVEMi1HZ0o2NnotcnhyWndvM0pTSTJGbkZWTXNmZXRPYXhJM1NDTE5xMnVvbzhKQlU0VTljaGRRT1VQXzEzSV9fNEtvY0tETWJZbThsTXkteWFMX0HSAW9BVV95cUxNbndzZDZYLVU5MjY1Y29DRDZGdzNZcXVXOHoxLUhqMERINGZ1SkxielRWc2JGR2xVT3VGTHU2Z3kteklhaWl1UGRia0JDVHFMeGdDV0hhX2Z0VjA0NEVtYXkzanl5MkRoSFd6N3BHdkE?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-12 21:49:30",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUZlVmJ1ekZRaFlYakVEMi1HZ0o2NnotcnhyWndvM0pTSTJGbkZWTXNmZXRPYXhJM1NDTE5xMnVvbzhKQlU0VTljaGRRT1VQXzEzSV9fNEtvY0tETWJZbThsTXkteWFMX0HSAW9BVV95cUxNbndzZDZYLVU5MjY1Y29DRDZGdzNZcXVXOHoxLUhqMERINGZ1SkxielRWc2JGR2xVT3VGTHU2Z3kteklhaWl1UGRia0JDVHFMeGdDV0hhX2Z0VjA0NEVtYXkzanl5MkRoSFd6N3BHdkE?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 21:49:30",
+          "match_score": 37.71
+        },
+        {
+          "title": "“전기차 좋대서 샀는데 충전할 곳이…” 서울 아파트 주차시설 살펴보니",
+          "link": "https://www.mk.co.kr/news/realestate/12232524",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-12 09:26:21",
+          "match_score": 37.49
+        },
+        {
+          "title": "은행 주담대 금리 5% 육박에 아파트 분양 시장 한파 예고 - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFbG5oMDYyMjN6UjF6LWo3bTVCYjZnVElPamt1RkcxeXZCUVlJclIyMm13amMwUk9nMVF1UW42ZFNGMVhJaTk2b2l0dFBfV2pJdHAtLWVUZlZIQ1MzSlYtaXlMOA?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-13 00:00:43",
+          "match_score": 36.96
+        },
+        {
+          "title": "아파트 분양가 10년 새 두 배↑…내 집 마련 부담 가중 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ubGlkRUtsUURUOFBISkFoUmNXTFI3MGR2STZGaTB3OExMMDk4cUpXQ0FUcUtXRVBZUHI5OHNjZFlMam0ycVV0NXNFZllPWVpGN2pyNHRUTEI4akl4bDJJenMzUUkzUQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 21:40:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "서울 아파트 상승폭 또 줄었다…전세는 상승 지역 더 늘어 - :: 위즈경제 ::",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUHMtRDNoeDN4M0FEVXFTZGxBQ3dMdGxmaEdBb3FTZ1B5d0RldVpRb3lJRWpjb2lEanZIWlduU0ZTQldJR2o0dUFhUWllYndxYkQxaA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 16:07:12",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 39.1,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
+        "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유 - 뉴시스",
+        "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수 - 뉴시스"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유 - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pRURhanBEZWJLUlUwckNsaXRTWnZ5TURPQ2RYQi1XRHZ2UkJuUVVSMVBNUHZ4bUxSc0JwS1pMVzhFa0pKbkhPQ3B0cW9qNzV1V1NWN1ROcEw2SFNieTFiTdIBeEFVX3lxTE1LYUZudEFFenhuRE14dzkwVGFGM0JXdEpRVzNzYUVtUlNUcFJ4MHYzbnpURW9BTzBDT0pwQzdNRmtBcDh5SE9Zay13WVQ1eG1ldjB0b25xNVE4TmhFWExvbWgwOHRiZUs0MV9LX2xDSXpBRVBOY1dBbg?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-13 00:00:00",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pRURhanBEZWJLUlUwckNsaXRTWnZ5TURPQ2RYQi1XRHZ2UkJuUVVSMVBNUHZ4bUxSc0JwS1pMVzhFa0pKbkhPQ3B0cW9qNzV1V1NWN1ROcEw2SFNieTFiTdIBeEFVX3lxTE1LYUZudEFFenhuRE14dzkwVGFGM0JXdEpRVzNzYUVtUlNUcFJ4MHYzbnpURW9BTzBDT0pwQzdNRmtBcDh5SE9Zay13WVQ1eG1ldjB0b25xNVE4TmhFWExvbWgwOHRiZUs0MV9LX2xDSXpBRVBOY1dBbg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-13 00:00:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-12 14:01:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "부동산이 가른 자산 격차…경기 84% 뛸 때 대구는 3%↑",
+          "link": "https://www.yna.co.kr/view/AKR20261212043300002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-13 05:53:02",
+          "match_score": 37.67
+        },
+        {
+          "title": "인천 부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인 - 시정일보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tMnJPdU9zSWJXQzMyc1BwOEd1TkJQVno1TVN6OHJITlljMzBfeXNRRUctS2hqV0pNcnFTZkl4Nk5QVFBUbVZpbF9NVUZzTDYyMjZLNlpuZWtBb2pibUY0bWhxbmhndnc1T1R3?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 16:19:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "“전세 사기 막고 내 집 지킨다”…용인 수지구, 부동산 안전망 구축 - 용인신문",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdk5sT25BMUNKMTRXM2U1OGIwa3B4ZnBMak1tNVhfSDBINm13enkzMm1rRE5fenM1YUtMUzBScEJQQzNDNnk1OUFnU0xycnpnVU9MWTlWT2lFNFFIVkVpLUZoYU4?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 14:23:18",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전문가",
+      "score": 25.3,
+      "article_count": 4,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",
+        "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유 - 뉴시스",
+        "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유 - 뉴시스",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pRURhanBEZWJLUlUwckNsaXRTWnZ5TURPQ2RYQi1XRHZ2UkJuUVVSMVBNUHZ4bUxSc0JwS1pMVzhFa0pKbkhPQ3B0cW9qNzV1V1NWN1ROcEw2SFNieTFiTdIBeEFVX3lxTE1LYUZudEFFenhuRE14dzkwVGFGM0JXdEpRVzNzYUVtUlNUcFJ4MHYzbnpURW9BTzBDT0pwQzdNRmtBcDh5SE9Zay13WVQ1eG1ldjB0b25xNVE4TmhFWExvbWgwOHRiZUs0MV9LX2xDSXpBRVBOY1dBbg?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-13 00:00:00",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pRURhanBEZWJLUlUwckNsaXRTWnZ5TURPQ2RYQi1XRHZ2UkJuUVVSMVBNUHZ4bUxSc0JwS1pMVzhFa0pKbkhPQ3B0cW9qNzV1V1NWN1ROcEw2SFNieTFiTdIBeEFVX3lxTE1LYUZudEFFenhuRE14dzkwVGFGM0JXdEpRVzNzYUVtUlNUcFJ4MHYzbnpURW9BTzBDT0pwQzdNRmtBcDh5SE9Zay13WVQ1eG1ldjB0b25xNVE4TmhFWExvbWgwOHRiZUs0MV9LX2xDSXpBRVBOY1dBbg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-13 00:00:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUZlVmJ1ekZRaFlYakVEMi1HZ0o2NnotcnhyWndvM0pTSTJGbkZWTXNmZXRPYXhJM1NDTE5xMnVvbzhKQlU0VTljaGRRT1VQXzEzSV9fNEtvY0tETWJZbThsTXkteWFMX0HSAW9BVV95cUxNbndzZDZYLVU5MjY1Y29DRDZGdzNZcXVXOHoxLUhqMERINGZ1SkxielRWc2JGR2xVT3VGTHU2Z3kteklhaWl1UGRia0JDVHFMeGdDV0hhX2Z0VjA0NEVtYXkzanl5MkRoSFd6N3BHdkE?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 21:49:30",
+          "match_score": 37.71
+        },
+        {
+          "title": "\"기준금리 3.5% 넘으면 집값 압박↑\"…전문가가 꼽은 2027년 부동산 변수 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYLTRhWTB1NEpSYUVxcmxReC0yVDQ5Q3dNR0lma0VZOXIzbUc3MkJKbnlZRVByS0VTMnA2MlhkeXcydHZNZ3RjQ3I0amNTLXZ3S1hkSmJYLUVzYWJ5V281YdIBeEFVX3lxTE5rc1UxSzloMGI0cHhTVDBQRmU3OFBDMFFza1RGMGw1VHYxcDl3VXlFdTlSb2VvZ2M3ZW1odmZHekNtZGMxLXdDMW1ZbUdWc1pxcjctV0xGazFmY1pIWXplSHl1c0JYRVBPcGFTU1V1MWZLQVliRWlrZQ?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-12 14:01:00",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "머니투데",
+      "score": 22.5,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\" - 머니투데이",
+        "또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감 - 머니투데이",
+        "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUZlVmJ1ekZRaFlYakVEMi1HZ0o2NnotcnhyWndvM0pTSTJGbkZWTXNmZXRPYXhJM1NDTE5xMnVvbzhKQlU0VTljaGRRT1VQXzEzSV9fNEtvY0tETWJZbThsTXkteWFMX0HSAW9BVV95cUxNbndzZDZYLVU5MjY1Y29DRDZGdzNZcXVXOHoxLUhqMERINGZ1SkxielRWc2JGR2xVT3VGTHU2Z3kteklhaWl1UGRia0JDVHFMeGdDV0hhX2Z0VjA0NEVtYXkzanl5MkRoSFd6N3BHdkE?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-12 21:49:30",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "\"돈 한 푼 안 들이고 새집 받던 시절 끝\"…아파트 재건축 전문가의 진단 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80LUZlVmJ1ekZRaFlYakVEMi1HZ0o2NnotcnhyWndvM0pTSTJGbkZWTXNmZXRPYXhJM1NDTE5xMnVvbzhKQlU0VTljaGRRT1VQXzEzSV9fNEtvY0tETWJZbThsTXkteWFMX0HSAW9BVV95cUxNbndzZDZYLVU5MjY1Y29DRDZGdzNZcXVXOHoxLUhqMERINGZ1SkxielRWc2JGR2xVT3VGTHU2Z3kteklhaWl1UGRia0JDVHFMeGdDV0hhX2Z0VjA0NEVtYXkzanl5MkRoSFd6N3BHdkE?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-12 21:49:30",
+          "match_score": 37.71
+        },
+        {
+          "title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YdzIxdkFxR3VtZnpqZU1SWDZJejBVMGV3UGhFR01TQ0lmN3JyTWVGMjh5X2F3ZG5xOEtFQ1l3Y3dqenpwWDhrTi1QYnA1WUlqN3RwTExITXNIaHJ6UnB5cmVGSmFtWU1Hdm5N0gFwQVVfeXFMT0hlcGFINlQweURvMzR4Y1l6TG5iSHlEVVNTZm1pa1kzWGp4dWVEUHdHaDBPZk9nS3llaG1vTGVwMFFCRGt0RFY1LWlCMi1YVEJjMDRyOXhpb0szWkZWdzh0NlFkMDRxYU1pcjQ5OGFKcQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-12 17:42:22",
+          "match_score": 36.96
+        },
+        {
+          "title": "또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUlZBcEtMdndOWmtKQUhjbmRSS2xRc2drMkVyQ0VLMEpiUy1DaThFR2tHd05MbVdXUjZtb3JUYjB3UjBIR1N0Zy14WDdrc2xpSV9zOFcxYlhMQlgzdnhUbXdBNFBRTFZS0gFuQVVfeXFMTUJfV2dsaHhTTHFMS19sWWNUa1AwNXdNZ1h5SWRUVDV6ZW1WU1NCU2FqY3pzNkNPNnR2S1l1b0V6SjBobUp1Nkl3MXM2aC10QnJGTFlzY3ZOVnpoVnVqTDNISy1GM2p5RHZQci1FYnc?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-12 16:01:29",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
