@@ -1,0 +1,502 @@
+{
+  "timestamp": "2026-12-15T06:02:52.234624",
+  "date": "20261215",
+  "data": [
+    {
+      "keyword": "재건축",
+      "reason": "주요 단지 수주와 정비사업 관련 소식이 이어짐",
+      "score": 40.71,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
+        "매탄1구역 재건축사업 정비사업전문관리업자·설계자 선정 - 하우징헤럴드"
+      ],
+      "representative_article": {
+        "title": "매탄1구역 재건축사업 정비사업전문관리업자·설계자 선정 - 하우징헤럴드",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVdUp6R0xHcXRMU2l0SlZTcTJYeXdrbnBHcy13dkMtT0J6ZTF0S0Rrb0Z4Y2JUS1o2OWV5dlV2d2RQS2tfcnc2Nmd4QlZmZlh5VVY3azQ5UzZNbUdpMEdOSGlGTmN3YzJLME5VUmo0TGdkcVk?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-14 16:13:21",
+        "match_score": 40.71
+      },
+      "related_articles": [
+        {
+          "title": "매탄1구역 재건축사업 정비사업전문관리업자·설계자 선정 - 하우징헤럴드",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVdUp6R0xHcXRMU2l0SlZTcTJYeXdrbnBHcy13dkMtT0J6ZTF0S0Rrb0Z4Y2JUS1o2OWV5dlV2d2RQS2tfcnc2Nmd4QlZmZlh5VVY3azQ5UzZNbUdpMEdOSGlGTmN3YzJLME5VUmo0TGdkcVk?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-14 16:13:21",
+          "match_score": 40.71
+        },
+        {
+          "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
+          "link": "https://www.mk.co.kr/news/realestate/12233698",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-14 15:55:34",
+          "match_score": 39.2
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전작권",
+      "reason": "전환 시기 논의와 대체 사령부 창설 논의가 보도됨",
+      "score": 38.5,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "한미국방 오늘 회담, 전작권 전환 시기 등 논의",
+        "[단독] 軍, 연합사 대체할 사령부 창설 논의… 전작권 전환 ‘속도’",
+        "한미 국방장관 회담, 15일 워싱턴서 개최…전작권 전환 집중 논의"
+      ],
+      "representative_article": {
+        "title": "한미국방 오늘 회담, 전작권 전환 시기 등 논의",
+        "link": "https://www.donga.com/news/Politics/article/all/20261215/135200214/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-15 04:30:00",
+        "match_score": 38.5
+      },
+      "related_articles": [
+        {
+          "title": "한미국방 오늘 회담, 전작권 전환 시기 등 논의",
+          "link": "https://www.donga.com/news/Politics/article/all/20261215/135200214/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-15 04:30:00",
+          "match_score": 38.5
+        },
+        {
+          "title": "한미 국방장관 회담, 15일 워싱턴서 개최…전작권 전환 집중 논의",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135194412/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-14 10:31:24",
+          "match_score": 37.6
+        },
+        {
+          "title": "[단독] 軍, 연합사 대체할 사령부 창설 논의… 전작권 전환 ‘속도’",
+          "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/15/5HT2S227NFBFXMBDXMP45BURRI/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-15 05:00:00",
+          "match_score": 31.9
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국민연금",
+      "reason": "재정 악화 시 수령액 인상률 조정 검토와 수령 사례가 보도됨",
+      "score": 38.7,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "[단독] 국민연금 재정 악화되면 수령액 인상률 조정 검토",
+        "[단독] 국민연금 재정 악화되면 수령액 인상률 조정 검토",
+        "“203만원 내고 5400만원 수령” 국민연금 초창기 가입자 '26배' 대박…2006년생은 얼마 받을까"
+      ],
+      "representative_article": {
+        "title": "“203만원 내고 5400만원 수령” 국민연금 초창기 가입자 '26배' 대박…2006년생은 얼마 받을까",
+        "link": "https://www.etnews.com/20261214000487",
+        "source": "전자신문",
+        "published_dt": "2026-12-14 17:52:57",
+        "match_score": 38.7
+      },
+      "related_articles": [
+        {
+          "title": "“203만원 내고 5400만원 수령” 국민연금 초창기 가입자 '26배' 대박…2006년생은 얼마 받을까",
+          "link": "https://www.etnews.com/20261214000487",
+          "source": "전자신문",
+          "published_dt": "2026-12-14 17:52:57",
+          "match_score": 38.7
+        },
+        {
+          "title": "[단독] 국민연금 재정 악화되면 수령액 인상률 조정 검토",
+          "link": "https://www.mk.co.kr/news/economy/12233885",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-14 17:34:05",
+          "match_score": 35.86
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 102.1,
+      "article_count": 18,
+      "source_count": 9,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+        "중기부, 오픈이노베이션 지원 6배 확대…내년 3대 메가프로젝트 연계",
+        "일본 10~12월 대기업 제조업 경기지수 +27…“35년7개월 만에 최고”"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "전남광주시, 반도체 정주 여건 신속 행정협의체 가동",
+        "link": "https://www.yna.co.kr/view/AKR20261214152800054",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-14 17:15:16",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "전남광주시, 반도체 정주 여건 신속 행정협의체 가동",
+          "link": "https://www.yna.co.kr/view/AKR20261214152800054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-14 17:15:16",
+          "match_score": 37.67
+        },
+        {
+          "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261214043451008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-14 16:21:38",
+          "match_score": 37.67
+        },
+        {
+          "title": "\"호남 반도체 성공 관건은 인재 양성·산업생태계 구축\"",
+          "link": "https://www.yna.co.kr/view/AKR20261214137000054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-14 16:17:49",
+          "match_score": 37.67
+        },
+        {
+          "title": "\"韓반도체 中생산 바이든이 방치\"",
+          "link": "https://www.mk.co.kr/news/economy/12233866",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-14 17:28:27",
+          "match_score": 37.66
+        },
+        {
+          "title": "빛의 속도로 AI 반도체 매일 ‘출석 체크’?…中 밀반입 막을 美의원 아이디어",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135197432/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-14 16:56:34",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "정부가",
+      "score": 56.1,
+      "article_count": 15,
+      "source_count": 7,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
+        "정부 \"외부 AI에 공공서비스 개방, 데이터 주권 등 고려해 신중\"",
+        "정부, 글로벌 빅테크와와 시험 부정행위 대응…AI 답변 차단·수사 공조 추진"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "[2026 우수 정보보호 기술 성과]정부가 인정한 보안기술, 금융·제조·공공으로 확산",
+        "link": "https://www.etnews.com/20261214000190",
+        "source": "전자신문",
+        "published_dt": "2026-12-14 17:00:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "[2026 우수 정보보호 기술 성과]정부가 인정한 보안기술, 금융·제조·공공으로 확산",
+          "link": "https://www.etnews.com/20261214000190",
+          "source": "전자신문",
+          "published_dt": "2026-12-14 17:00:00",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "앞두고",
+      "score": 50.0,
+      "article_count": 11,
+      "source_count": 8,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "[단독] 국민연금 재정 악화되면 수령액 인상률 조정 검토",
+        "李 “지금 할 수 있는 것은 북핵-미사일 진전 막는 것”",
+        "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "미 달러화 강세…주요국 금리 결정 앞두고 긴축 경로 주시 - 연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBycG4xUU9PZWdsUVcxbE5KM21aU09iS2lhejk2M0N5UFpNYmRWeGlaRDMydjVLQW1kNzJwSTVBNXBNa2gzNWFCUmZxMTdpQmthN1ZSR0RfV19hajF0SzQzSDZ5QmEyOGo0TkZ0NC1xZ24?oc=5",
+        "source": "키워드-금리환율코스피",
+        "published_dt": "2026-12-15 00:17:12",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "미 달러화 강세…주요국 금리 결정 앞두고 긴축 경로 주시 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBycG4xUU9PZWdsUVcxbE5KM21aU09iS2lhejk2M0N5UFpNYmRWeGlaRDMydjVLQW1kNzJwSTVBNXBNa2gzNWFCUmZxMTdpQmthN1ZSR0RfV19hajF0SzQzSDZ5QmEyOGo0TkZ0NC1xZ24?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-15 00:17:12",
+          "match_score": 36.96
+        },
+        {
+          "title": "“20년 넘게 쥐고 있던 서울집 팔았습니다”…장특공제 개편 앞두고 역대 최다 매도",
+          "link": "https://www.mk.co.kr/news/realestate/12233448",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-14 11:01:44",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "플랫폼",
+      "score": 34.6,
+      "article_count": 9,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "인스타·페북·뮤즈 2~3시간 '먹통'…메타 플랫폼 오류 추정(종합)",
+        "오프라인 뷰티 시장 놓고 정면충돌…무신사·올리브영 갈등 격화",
+        "11번가, 한진에 물류대행도 맡긴다... 이커머스-물류 '합종연횡' 가속"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "국민들 쥐어짜 산업계 전기요금 보전? 모순으로 얼룩진 ‘지역별 차등요금제’ - 에너지플랫폼뉴스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LOVcxUFlBUzJmMEdRekZCdEZSQ2tQdTlDQ3drcFdUTF9vS3BBaFdSSGRyaFZ1UFFjSWEtdFNhSk5YNTlEMkpKV05hN2VGRVF3TWhHT1gxMmhZME5iTUpGWjktdEJybkVOV1prUGluQ1_SAXBBVV95cUxOSzlXMVBZQVMyZjBHUXpGQnRGUkNrUHU5Q0N3a3BXVExfb0twQWhXUkhkcmhWdVBRY0lhLXRTYUpOWDU5RDJKSldOYTdlRkVRd01oR09YMTJoWTBOYk1KRlo5LXRCcm5FTldaa1BpbkNf?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-14 16:40:11",
+        "match_score": 34.96
+      },
+      "related_articles": [
+        {
+          "title": "국민들 쥐어짜 산업계 전기요금 보전? 모순으로 얼룩진 ‘지역별 차등요금제’ - 에너지플랫폼뉴스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LOVcxUFlBUzJmMEdRekZCdEZSQ2tQdTlDQ3drcFdUTF9vS3BBaFdSSGRyaFZ1UFFjSWEtdFNhSk5YNTlEMkpKV05hN2VGRVF3TWhHT1gxMmhZME5iTUpGWjktdEJybkVOV1prUGluQ1_SAXBBVV95cUxOSzlXMVBZQVMyZjBHUXpGQnRGUkNrUHU5Q0N3a3BXVExfb0twQWhXUkhkcmhWdVBRY0lhLXRTYUpOWDU5RDJKSldOYTdlRkVRd01oR09YMTJoWTBOYk1KRlo5LXRCcm5FTldaa1BpbkNf?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-14 16:40:11",
+          "match_score": 34.96
+        },
+        {
+          "title": "인스타·페북·뮤즈 2~3시간 '먹통'…메타 플랫폼 오류 추정(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261214124952017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-14 16:25:37",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 47.8,
+      "article_count": 8,
+      "source_count": 4,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "“반도체 성과급 막겠다” 법적 대응 예고… 내년 임단협 앞둔 삼성전자 노노갈등",
+        "삼성전자 “기밀 유출 차단” 스마트 안경 반입 일부 제한",
+        "젠슨 황, AI 반도체 판매 대신 임대…SK하이닉스·삼성전자에 또 다른 변수 - 데일리25"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261214043451008",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-14 16:21:38",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "[특징주] 삼성전자 하락 마감에…반도체 소부장주 상승폭 축소(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261214043451008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-14 16:21:38",
+          "match_score": 37.67
+        },
+        {
+          "title": "젠슨 황, AI 반도체 판매 대신 임대…SK하이닉스·삼성전자에 또 다른 변수 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xNkIyemZKVDBIamRTbFQ3Um9ScXJfdXlPTWRJZkMyVUM3dXp1clk4NURUbXlHYlN0Q1duYWNDZnJFU3V2YjQ0WElFNFhCT01NZDdvbFRtYUJSbDhqelpKSmJjUFF2ZDFMVG9QRnJB?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-15 03:40:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자 반도체, 'AI안경'에 뚫릴라...\"조건부 반입 허용\" - 이코노미스트",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OVnRRYkd3Z3pidmFQQTBvci1zZmZ2QmFvTXdteWdwaHd3UWIzbzhLekEyZlFTcTJxZFRhc2QtR0NnSHBHVTFHd29LejktZW1xTHdOYjRDNjI2TDJTcXJnZnJR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-14 16:28:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자, 리벨리온에 2억 달러 투자 검토…국산 AI 반도체 육성 속도 - 엠에스투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PV3hIQURTYU45MC1lemttNi1VR2VZRHRRZTY0MWxoVGZiR1RwZEJibTVpNlpTNllsYjZqZi1qajFkanZfY2w4ODdWSjBTbXh3T1NtZTNRQmdKSXZyRmZuek92eldnMkcweUxRTG8ycl_SAXBBVV95cUxNT1d4SEFEU2FOOTAtZXprbTYtVUdlWUR0UWU2NDFsaFRmYkdUcGRCYm01aTZaUzZZbGI2amYtamoxZGp2X2NsODg3VkowU214d09TbWUzUUJnSkl2ckZmbnpPdnpXZzJHMHlMUUxvMnJf?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-14 16:27:45",
+          "match_score": 36.96
+        },
+        {
+          "title": "‘반도체 질주’ 삼성전자, 완제품·노사·주주환원 해법 모색 본격화 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96X3psQXo5cG1fQi1ZallpVHZiNmZnYlJUd0FLS09KYl9PY0x1TS0tTHRYa0I0UnZkcG95QmZ3Q1U5dThaOGZJcEhDSml5dkhadDBBczBVcDd5cFhVT0VSWDRkSUo?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-14 14:07:19",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "트럼프",
+      "score": 41.7,
+      "article_count": 8,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+        "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
+        "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) - 연합인포맥스"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
+        "link": "https://www.etnews.com/20261214000444",
+        "source": "전자신문",
+        "published_dt": "2026-12-14 16:11:17",
+        "match_score": 38.49
+      },
+      "related_articles": [
+        {
+          "title": "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
+          "link": "https://www.etnews.com/20261214000444",
+          "source": "전자신문",
+          "published_dt": "2026-12-14 16:11:17",
+          "match_score": 38.49
+        },
+        {
+          "title": "트럼프 “이방카가 유엔 대사 맡으면 세계 평화 올 것”…딸은 “생각 없어”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135196823/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-14 16:05:20",
+          "match_score": 37.3
+        },
+        {
+          "title": "中서 홀대받은 다카이치, 美선 어떨까…트럼프와 회담은 미정",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135194571/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-14 11:04:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5idHFQc0VKQkdsaHVDU3pZbzBTc1R1X1RQS2RiV19GcEFMTlFfRXNGLUpvOE4tU21FTmxyRjMzSlhraEpTZ0VZSkdPZWNvUHI4ZEdFVGJzY3VWLVFHWkItRzBLUzc2WVRORGdtcXFMdTk?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-15 03:29:39",
+          "match_score": 36.96
+        },
+        {
+          "title": "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261215/135200616/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-15 03:21:00",
+          "match_score": 29.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "G20",
+      "score": 35.6,
+      "article_count": 8,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+        "李 “지금 할 수 있는 것은 북핵-미사일 진전 막는 것”",
+        "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+        "link": "https://www.donga.com/news/Politics/article/all/20261215/135200616/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-15 03:21:00",
+        "match_score": 38.3
+      },
+      "related_articles": [
+        {
+          "title": "李 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261215/135200616/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-15 03:21:00",
+          "match_score": 38.3
+        },
+        {
+          "title": "‘G20 창설 주도’ 마틴 前총리 별세",
+          "link": "https://www.donga.com/news/People/article/all/20261215/135199969/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-15 04:30:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "英·美, 푸틴 G20 화상 참석 놓고 충돌…“맞설 것” vs “존중하길”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135195406/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-14 13:19:12",
+          "match_score": 37.3
+        },
+        {
+          "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5idHFQc0VKQkdsaHVDU3pZbzBTc1R1X1RQS2RiV19GcEFMTlFfRXNGLUpvOE4tU21FTmxyRjMzSlhraEpTZ0VZSkdPZWNvUHI4ZEdFVGJzY3VWLVFHWkItRzBLUzc2WVRORGdtcXFMdTk?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-15 03:29:39",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
