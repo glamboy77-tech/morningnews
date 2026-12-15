@@ -1,0 +1,577 @@
+{
+  "timestamp": "2026-12-16T06:03:12.033537",
+  "date": "20261216",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "메모리 경쟁·생산시설 투자·수출 규제",
+      "score": 39.36,
+      "article_count": 10,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설 구축",
+        "LG이노텍, 반도체 기판 사업에 3조 투자…\"핵심사업으로 육성\"(종합)",
+        "\"반도체 제조장비 매출, 2028년까지 5년 연속 최고치 경신 전망\""
+      ],
+      "representative_article": {
+        "title": "[2026 결산-반도체] AI 메모리 호황…삼성·SK 투자 가속 - 한국금융경제신문",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3eEl1eEJKNEtBNHdVLS1lNDRUYmF4ZnlWS1BhMUpycC1wTmUzUjZwRHh1SGd1S2VKLU1tLUVlQi1SekhnVnBDNXJvMm9oY0xUVjZ0VmZWNm5wVWt6TWRsbVRFeFVaU0xoUXEtTNIBcEFVX3lxTFA5d1pobzJ5UXRwQlNrZndjLUJtTWQwUGc5bWJNSnZTek9WUk4tcU0xdnVSaXpJNXN1SmEwM2JVOE5xVmFvZWVZVFVFaXMyN0VNREVqNEZ2SHlXa0kxYmVLU25nVVBiS3ZLRnV1WG5BdEQ?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-15 16:30:00",
+        "match_score": 39.36
+      },
+      "related_articles": [
+        {
+          "title": "[2026 결산-반도체] AI 메모리 호황…삼성·SK 투자 가속 - 한국금융경제신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3eEl1eEJKNEtBNHdVLS1lNDRUYmF4ZnlWS1BhMUpycC1wTmUzUjZwRHh1SGd1S2VKLU1tLUVlQi1SekhnVnBDNXJvMm9oY0xUVjZ0VmZWNm5wVWt6TWRsbVRFeFVaU0xoUXEtTNIBcEFVX3lxTFA5d1pobzJ5UXRwQlNrZndjLUJtTWQwUGc5bWJNSnZTek9WUk4tcU0xdnVSaXpJNXN1SmEwM2JVOE5xVmFvZWVZVFVFaXMyN0VNREVqNEZ2SHlXa0kxYmVLU25nVVBiS3ZLRnV1WG5BdEQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-15 16:30:00",
+          "match_score": 39.36
+        },
+        {
+          "title": "美 의회, AI 반도체 수출 규제 강화 요구…삼성·SK하이닉스 긴장 - 센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZVhXVWtwRk9takE0WXIxV0tieGI0VmpfQnRUbzZIYV9kVHBCZ3U1S1JXVC1ZZ1J2eHJsZ2YydXdxZjA0dGQzb21MbzdLVFItMWxSZXRONGVQd2hheXN3blRiSVFCc0lGRHVBXw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-15 15:05:00",
+          "match_score": 39.36
+        },
+        {
+          "title": "LG이노텍, 반도체 기판 사업에 3조 투자…\"핵심사업으로 육성\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261215164151003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-15 17:23:41",
+          "match_score": 38.88
+        },
+        {
+          "title": "손윤익 SK하이닉스 부사장, 반도체학회 기조연설…\"메모리가 AI 성능 좌우\" - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWNsU3FRMGc3N3dXLXh6c21DaTNhb2ItQ3ZiSTRMMURtUm41Y2VZcmViM0MyVHRmcG5PR0NXT2JCMUZ1MkU2X2ZMbnlKTF82THVyRlMzZmxkZWVuY19rRlcxWjVKN1NQb2dwWGZmMzNwX0N5SVA0aXNLS2t2WTNyR29ldGE?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-15 15:07:03",
+          "match_score": 38.16
+        },
+        {
+          "title": "반도체·로봇·냉각…삼성·SK·LG, AI 투자 전선 넓힌다 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80WkdUdk1SU0V2Nl8zRWhzUDVoUTgyMkZYTUZGRXZ0YTRnVUI4dExHd0Z5eDFvSjRXak5xZ3JyUl9sVENVeWJiVU83eS1oYnlCdkNGemw3bWs4T1loR2VqVExHX2I?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-15 14:33:53",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "GTX",
+      "reason": "노선 연장 추진과 집값·수혜지 관련 보도",
+      "score": 38.91,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "GTX-A는 개통했는데 일산 집값은 왜 그대로일까",
+        "GTX 빼면 ‘이 노선’이 으뜸 … 5차 철도망 136조 중 진짜 수혜지 따로 있다",
+        "천안시, GTX-C 남부 연장 신속 추진·국비 지원 촉구 - 경충일보"
+      ],
+      "representative_article": {
+        "title": "천안시, GTX-C 남부 연장 신속 추진·국비 지원 촉구 - 경충일보",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93WHBQN1dwUkhIdGdzZVNyT3kyb2lvMHpYbkQtemMzd2ZXVktlYzU5V1lkNWVLYm1JVmYwaXlBQ0Fiako4WjMxR1dSZy1PRHJ3VS03eGpPUG0?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-16 05:01:10",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "천안시, GTX-C 남부 연장 신속 추진·국비 지원 촉구 - 경충일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93WHBQN1dwUkhIdGdzZVNyT3kyb2lvMHpYbkQtemMzd2ZXVktlYzU5V1lkNWVLYm1JVmYwaXlBQ0Fiako4WjMxR1dSZy1PRHJ3VS03eGpPUG0?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 05:01:10",
+          "match_score": 38.91
+        },
+        {
+          "title": "조용호 오산시장 “GTX-C 오산연장 국비 지원·신속 추진돼야” - 광교신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hbnhOX2taRmM4Z2pmeGhsejZPMTROS0o5TERDa2RaYTM1cEJ5ekZxaUdmZ0FQb3NwVGxoaWlUSG4zQU9oc2JLampjdGxzc2JmUUFjVUxUYjlndzBJQ3JhRmxuajZyMnVZ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 02:45:31",
+          "match_score": 38.91
+        },
+        {
+          "title": "아산시, GTX-C 남부 연장 본선 동시 개통 공동기자회견 - 충청뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KTWFNQmJuODV3d0M4Rmt5TW5Db095X1BlRzhXLWNvTnZnV21kQzdHcTJmRTZROER5dmVvZmtyNnJhckdPOUtOekhXa2VSNlYwWXRuRzJ5ZWt6SnhiTkg3NDhLOFhuR1BXdjRTQg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 00:46:40",
+          "match_score": 38.91
+        },
+        {
+          "title": "최원용 평택시장, GTX-C 연장 추진 “속도감 있게”... - 세계환경신문",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aRUtpTXpIZGJzM3AyRDBKRkhONWduTDNZX2hJczZKRHBiZk93bGtCR3lKdkg4THdLdTVmRDcwSFVIR0RoMEsyN3Y5NWx0M2VUTW1xb0RSZ3pwRF9KRFhN?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-15 19:15:47",
+          "match_score": 38.91
+        },
+        {
+          "title": "GTX 빼면 ‘이 노선’이 으뜸 … 5차 철도망 136조 중 진짜 수혜지 따로 있다",
+          "link": "https://www.mk.co.kr/news/realestate/12234793",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 05:00:00",
+          "match_score": 31.49
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "G20",
+      "reason": "정상 행사와 트럼프의 발언·운영 논란",
+      "score": 39.1,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "분열 민낯 생중계된 트럼프의 ‘G20 쇼’",
+        "“목 마른가? 돈 내라”…트럼프, 개인 리조트서 'G20' 열더니 '생수 3달러' 물 장사",
+        "트럼프, G20 만찬서 “여기 마음에 안 드는 사람들 몇 있어”"
+      ],
+      "representative_article": {
+        "title": "분열 민낯 생중계된 트럼프의 ‘G20 쇼’",
+        "link": "https://www.donga.com/news/Inter/article/all/20261216/135207671/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-16 04:30:00",
+        "match_score": 39.1
+      },
+      "related_articles": [
+        {
+          "title": "분열 민낯 생중계된 트럼프의 ‘G20 쇼’",
+          "link": "https://www.donga.com/news/Inter/article/all/20261216/135207671/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-16 04:30:00",
+          "match_score": 39.1
+        },
+        {
+          "title": "“목 마른가? 돈 내라”…트럼프, 개인 리조트서 'G20' 열더니 '생수 3달러' 물 장사",
+          "link": "https://www.etnews.com/20261215000258",
+          "source": "전자신문",
+          "published_dt": "2026-12-15 14:17:37",
+          "match_score": 38.99
+        },
+        {
+          "title": "트럼프, G20 만찬서 “여기 마음에 안 드는 사람들 몇 있어”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261215/135205801/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-15 17:22:00",
+          "match_score": 38.8
+        },
+        {
+          "title": "G20서 ‘트럼프 생수’ 3달러에 판매…“장삿속 너무하네” 불만 폭주",
+          "link": "https://www.donga.com/news/Inter/article/all/20261215/135203750/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-15 14:34:00",
+          "match_score": 38.8
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 75.5,
+      "article_count": 15,
+      "source_count": 5,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
+        "현대건설, 디에이치 입주민에 자산관리 서비스…내년 방배서 첫선",
+        "“서울 집값, 공급이 충분해지면 내릴까” … 숫자로 본 앞으로 10년 [손품100]"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "강남구, 은마아파트 이주 기간 10개월 확보… 대규모 재건축 이주 수요 분산 추진 - 서프라이즈뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQ0ZMVEFERlB3YnpNMVdsenNiV0hWLU1iWjM4cGZ3aVpyOEFTX2JDUkM4OTFoeTg3OHFTZ09lUnVNOFAwVWFaVmh3UUJWMHQ3dHgwdmFxNDl5OWxvNm1WX3FsQkR4bGJHcURpWFVn?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-16 05:38:51",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "강남구, 은마아파트 이주 기간 10개월 확보… 대규모 재건축 이주 수요 분산 추진 - 서프라이즈뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQ0ZMVEFERlB3YnpNMVdsenNiV0hWLU1iWjM4cGZ3aVpyOEFTX2JDUkM4OTFoeTg3OHFTZ09lUnVNOFAwVWFaVmh3UUJWMHQ3dHgwdmFxNDl5OWxvNm1WX3FsQkR4bGJHcURpWFVn?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 05:38:51",
+          "match_score": 37.71
+        },
+        {
+          "title": "11월 기준 서울 민간아파트 분양가 평당 6천264만원",
+          "link": "https://www.yna.co.kr/view/AKR20261215170100003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-15 17:28:46",
+          "match_score": 37.67
+        },
+        {
+          "title": "\"이웃말고 원수\" 반포 60억 아파트, '출입 금지!' 치졸한 싸움",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502554.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-15 17:56:10",
+          "match_score": 37.49
+        },
+        {
+          "title": "\"더 떨어질까 걱정에 못사요\" 서울 아파트 토허 신청 최저",
+          "link": "https://www.mk.co.kr/news/realestate/12234894",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-15 17:39:16",
+          "match_score": 37.49
+        },
+        {
+          "title": "10월 전국 부동산 거래, 7개월만에 반등…아파트가 끌었다",
+          "link": "https://www.mk.co.kr/news/realestate/12234882",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-15 17:33:01",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국토교통부",
+      "score": 64.4,
+      "article_count": 12,
+      "source_count": 4,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "국토교통부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고 - 국토교통부",
+        "우수 물류신기술등의 지정 및 관리 등에 관한 규정 일부 개정안 행정예고 - 국토교통부",
+        "홍지선 국토장관, 건설업계 간담회…\"현장 규제 신속 개선\""
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "홍지선 장관, “현장 어려움, 개선할 수 있는 과제부터 신속히 해결할 것”, 즉시 개선할 수 있는 과제는 신속 반영, 관계부처 협의 과제는 후속 검토 - 국토교통부",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KRWpFaU9nbEZwUVhUSXVqMlVfQmZVMHZMa0dpdXNnVHl1UXV6SENfbGlPenZRZEloc1VUOE42ZkxRQjNkZklKR29QZ3k0MEJCeHI0RUVNcXZJUGFiemJyMlBQVXpuZmpiQV9Jazc1OU94VDBESENJ?oc=5",
+        "source": "공식-국토교통부",
+        "published_dt": "2026-12-15 17:29:00",
+        "match_score": 39.2
+      },
+      "related_articles": [
+        {
+          "title": "홍지선 장관, “현장 어려움, 개선할 수 있는 과제부터 신속히 해결할 것”, 즉시 개선할 수 있는 과제는 신속 반영, 관계부처 협의 과제는 후속 검토 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KRWpFaU9nbEZwUVhUSXVqMlVfQmZVMHZMa0dpdXNnVHl1UXV6SENfbGlPenZRZEloc1VUOE42ZkxRQjNkZklKR29QZ3k0MEJCeHI0RUVNcXZJUGFiemJyMlBQVXpuZmpiQV9Jazc1OU94VDBESENJ?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-15 17:29:00",
+          "match_score": 39.2
+        },
+        {
+          "title": "국토교통부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLTEZJdHRWdGVBZFB6UGltdHpjWDBHTFg1THZxd3JaSzNSclhKRzhEQ2hUR1RmMEtjb25yQnFJREx5QVVtRkNKWVRnSEY0akRaV2xLWFA2NF9VZ1F6SEhQWC15bG5YUQ?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-15 18:24:10",
+          "match_score": 38.2
+        },
+        {
+          "title": "우수 물류신기술등의 지정 및 관리 등에 관한 규정 일부 개정안 행정예고 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kckRUcFNmTi1vUnVTTEx2RF9zbVFpWV94d1Fycm5ReU91aDhQYnZVaGhUSFh4dEhUSHRGRUl3Nk04Rk1WMmJ3TGpNSlhJaUdpYndFLXoyVGxaNFNhYXZuOFJiWWRjdw?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-15 17:46:20",
+          "match_score": 38.2
+        },
+        {
+          "title": "하루 평균 이용객 전년 동기 대비 11.2% 증가… 수서 축은 29.8% 늘어, 운임할인·마일리지 등 100일간 851억 원 혜택 적용… 환승객은 44% 증가, 통합 성과를 분야별 객관적 평가… 통합 1년 계기로 국민에게 공개 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DX3d1Q2EwSzA3ci1qc1Nka0wyQkhnV2JsTVpzM1hqSUJCUjVTOU5UMl9KS0tObl81UzBCYWc5YnExbXowblV0dmNIVzZEY3lUdmZvYTNwaW1TOVZuQ05DdVQ3Qm1sSkozV1p3WVB4VFZORTZqRTlR?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-15 11:00:00",
+          "match_score": 38.2
+        },
+        {
+          "title": "매입임대·청년주거 정책 안내부터 전세사기 예방·금융 상담까지 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrTXQtYnllWFM5dEtvVFk3Ul9mTGlpWkZpT0dlVV9TT1JfT2F0VkxhcTk1ZEExQk1jQW9CZVJFdnNxOEtXclNhM0tOZVotazUzanUzN19KRGFxZDVKLTNUMDZMSWxtRkdad0ZYZDZFYTdUNTVVWVRF?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-15 11:00:00",
+          "match_score": 38.2
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "SK하이닉스",
+      "score": 68.9,
+      "article_count": 11,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
+        "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
+        "“SK하이닉스, 日 미야기현에 반도체 후공정 공장 건설 추진” - 동아일보"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
+        "link": "https://www.yna.co.kr/view/AKR20261215171700003",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-15 17:40:13",
+        "match_score": 43.23
+      },
+      "related_articles": [
+        {
+          "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
+          "link": "https://www.yna.co.kr/view/AKR20261215171700003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-15 17:40:13",
+          "match_score": 43.23
+        },
+        {
+          "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261215156351061",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-15 23:18:28",
+          "match_score": 43.08
+        },
+        {
+          "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
+          "link": "https://www.yna.co.kr/view/AKR20261215156300061",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-15 16:39:01",
+          "match_score": 43.08
+        },
+        {
+          "title": "“SK하이닉스, 日 미야기현에 반도체 후공정 공장 건설 추진” - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oc0E0eUppNDY4aEo3T2c3ajdpWEZvUkk4RU9SVHdFNXhteVFyMHE2UW5OUC1UdjFsV29aOVdJZF9UbVNVQ1V4cDctNllrR2hlc1A1UF8yMzJfakJJMWpEb2xsdVhzMDZyaTFmclNSbGNwOGlNamfSAWZBVV95cUxPcnVNV1lGWklPeEM5cGpVdHc1YWx2b3NFQ3BnZWtueUJieWRCai1KbHZIOUN3X1p2MzhvbGVWX2o4d0JnLU5zbU93M0ZXV2Fmcm52dkE4dG92WF9kX1hYUldscFZ6SWc?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-16 00:30:00",
+          "match_score": 42.36
+        },
+        {
+          "title": "SK하이닉스, 고객 AI 시스템 최적화 메모리 개발 플랫폼 구축 - 디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhNGFGVHNYSDNXYm15Z0NxYy1KVjVtbVRFQVprcFlETmRKTFZ1SGZwM3YtWkotMEVWYTJDQUZ2ZzVNSUlMUUF0aWtzMW1qNWFiS3NoeFBfTWQ5MUp0dVlWdHVQTTZuQQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-15 19:11:00",
+          "match_score": 42.36
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "score": 51.4,
+      "article_count": 9,
+      "source_count": 4,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "재초환 부과 임박…전국 재건축 조합장들 청와대 앞 삭발 예고 - 에너지경제신문",
+        "소형 많이 짓는 재개발 녹지규제 완화",
+        "대치선경 재건축 제동…임대주택 피하려던 얕은수 걸렸다"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "대치선경 재건축 제동…임대주택 피하려던 얕은수 걸렸다",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502326.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-15 18:06:06",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "대치선경 재건축 제동…임대주택 피하려던 얕은수 걸렸다",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502326.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-15 18:06:06",
+          "match_score": 38.09
+        },
+        {
+          "title": "청담동 역세권 재건축 수주전에 제일건설·동양건설산업만 뛰어든 이유",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121500813.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-15 09:45:39",
+          "match_score": 38.09
+        },
+        {
+          "title": "재초환 부과 임박…전국 재건축 조합장들 청와대 앞 삭발 예고 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFV3FEaXdrenY1SDdnR09mNEYyUUhRU3JoOW5QRXplSE9lNWFkaXhkMjQ3N2JsUkVSa0VoQVRVbms0Y0F1SEdJdmRXYjlBQkRKS29mQy1ESThpTlJ5RXEwTVJoaw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-15 16:05:49",
+          "match_score": 37.71
+        },
+        {
+          "title": "강남구, 은마아파트 이주 기간 10개월 확보… 대규모 재건축 이주 수요 분산 추진 - 서프라이즈뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQ0ZMVEFERlB3YnpNMVdsenNiV0hWLU1iWjM4cGZ3aVpyOEFTX2JDUkM4OTFoeTg3OHFTZ09lUnVNOFAwVWFaVmh3UUJWMHQ3dHgwdmFxNDl5OWxvNm1WX3FsQkR4bGJHcURpWFVn?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 05:38:51",
+          "match_score": 37.71
+        },
+        {
+          "title": "재건축 조합장들 오늘 청와대 앞 모인다…\"재초환법 폐지하라\" - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SLWM4SDVMOVItVHdUQzl6Vm1VcVNDeTFLd2p3bUF1ck9FOVMxRUxpSjNOMDF4bld6MlVlMXdpZEpnRVkwZGMzZFZiYmpsX0todldGMzRjRnkxei04LVp3T9IBeEFVX3lxTE0taElRQVpfakNkOEYyUUdWLS0zY01pRXZJYWhCR0ptVEJGMUVVajJ2XzU5VUdpVHNRRkNHMlo3Z1lnSzN5TVlrTVc4NGEyZUE0VGhoVEhieUhCZG5iRVFWbEF6MkRRaUdERllJbUZYVG42dWZJQ2I0MQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 05:30:00",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "조희대",
+      "score": 39.4,
+      "article_count": 9,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "국힘, '조희대 보복 탄핵' 대국민 보고대회…여의도역서 의총",
+        "대법원장 탄핵소추에 법관 \"유감\"…대학생들은 거리서 시국선언(종합)",
+        "대법원장 탄핵 규탄집회 참석한 한동훈, 물체에 얼굴 맞아(종합2보)"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "국힘, '조희대 보복 탄핵' 대국민 보고대회…여의도역서 의총",
+        "link": "https://www.yna.co.kr/view/AKR20261215168200001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-16 05:00:00",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "국힘, '조희대 보복 탄핵' 대국민 보고대회…여의도역서 의총",
+          "link": "https://www.yna.co.kr/view/AKR20261215168200001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-16 05:00:00",
+          "match_score": 38.67
+        },
+        {
+          "title": "與, '조희대·한준호 정국' 돌파구 고심…당내 \"민심 살벌\" 우려(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261215096151001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-15 16:50:41",
+          "match_score": 38.67
+        },
+        {
+          "title": "오세훈 \"조희대 탄핵은 사법부장악 의도…헌재 조속히 기각해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261215153100004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-15 16:30:07",
+          "match_score": 37.67
+        },
+        {
+          "title": "與, 조희대 탄핵소추단장 서영교, 간사 박주민... 용혜인도",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/15/COWIJGXDSZFMVOOKJVEGDD3S74/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-15 09:50:19",
+          "match_score": 29.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대법원장",
+      "score": 33.5,
+      "article_count": 8,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "국힘, '조희대 보복 탄핵' 대국민 보고대회…여의도역서 의총",
+        "대법원장 탄핵소추에 법관 \"유감\"…대학생들은 거리서 시국선언(종합)",
+        "대법원장 탄핵 규탄집회 참석한 한동훈, 물체에 얼굴 맞아(종합2보)"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "대법원장 탄핵소추에 법관 \"유감\"…대학생들은 거리서 시국선언(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261215176651063",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-15 19:33:54",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "대법원장 탄핵소추에 법관 \"유감\"…대학생들은 거리서 시국선언(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261215176651063",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-15 19:33:54",
+          "match_score": 37.67
+        },
+        {
+          "title": "대법원장 탄핵 규탄집회 참석한 한동훈, 물체에 얼굴 맞아(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261215175852053",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-15 19:26:23",
+          "match_score": 37.67
+        },
+        {
+          "title": "전국 대학 총학생회, 여야에 '대법원장 탄핵' 관련 공개 질의",
+          "link": "https://www.yna.co.kr/view/AKR20261215144000004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-15 15:58:36",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "한국은행",
+      "score": 32.5,
+      "article_count": 7,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "신현송 \"물가 안정 확신때까지 대응\"… 추가긴축 예고",
+        "2026년 10월 통화 및 유동성 | 통화정책 보도자료(상세) | 보도자료 | 뉴스 및 의사록 | 뉴스/정보 | 한국은행 홈페이지 - bok.or.kr",
+        "금통위원들 \"AI 불확실성·내수 고려해 추가 인상 속도 정해야\""
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "2026년 10월 통화 및 유동성 | 통화정책 보도자료(상세) | 보도자료 | 뉴스 및 의사록 | 뉴스/정보 | 한국은행 홈페이지 - bok.or.kr",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMVVLUzV3eUhsVkdjeEhQZ0VOUVJJelR3TXI5eUFybXBVcVp2RVNXQVRNZEJUdEdRS1RPeXhuQlMzNTNtRVFZSUplcGRHQTVjcGp0Tk1TbGJPRGd5T0hPSXdGN3p0ckVadlJIXzlCTEg1LWlaclAxaF9rdmJJbU9RRlVYYUQ?oc=5",
+        "source": "공식-한국은행",
+        "published_dt": "2026-12-15 12:27:07",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "2026년 10월 통화 및 유동성 | 통화정책 보도자료(상세) | 보도자료 | 뉴스 및 의사록 | 뉴스/정보 | 한국은행 홈페이지 - bok.or.kr",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMVVLUzV3eUhsVkdjeEhQZ0VOUVJJelR3TXI5eUFybXBVcVp2RVNXQVRNZEJUdEdRS1RPeXhuQlMzNTNtRVFZSUplcGRHQTVjcGp0Tk1TbGJPRGd5T0hPSXdGN3p0ckVadlJIXzlCTEg1LWlaclAxaF9rdmJJbU9RRlVYYUQ?oc=5",
+          "source": "공식-한국은행",
+          "published_dt": "2026-12-15 12:27:07",
+          "match_score": 38.2
+        },
+        {
+          "title": "한국은행 “내년에도 2% 목표 웃도는 고물가”",
+          "link": "https://www.etnews.com/20261215000166",
+          "source": "전자신문",
+          "published_dt": "2026-12-15 14:00:00",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
