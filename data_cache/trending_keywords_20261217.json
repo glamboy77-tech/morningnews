@@ -1,0 +1,590 @@
+{
+  "timestamp": "2026-12-17T06:03:05.921637",
+  "date": "20261217",
+  "data": [
+    {
+      "keyword": "AI 반도체",
+      "reason": "AI칩 수출 통제와 한국 기업의 반도체 공급망 관련 보도가 이어짐",
+      "score": 38.16,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "美의회 ‘AI반도체 中 우회 반입’ 조사 대상에 한국 포함",
+        "삼성전자, AI 반도체 호황 속 스마트폰·가전의 역설…DX부문 임원 연봉 동결 - 이코노미사이언스",
+        "[초점] 美 AI반도체 봉쇄 재심의…삼성·SK 中공장 예외 - 자본시장뉴스"
+      ],
+      "representative_article": {
+        "title": "삼성전자, AI 반도체 호황 속 스마트폰·가전의 역설…DX부문 임원 연봉 동결 - 이코노미사이언스",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10anhWRktPRkgxS2g5QnZBYUNBVGR0ZVFlZFo5djdLc1RaUmlUb21naHdKeVNFQ0dWU1duaEoyQXZlcUNhTnNZTWw5MVp3ZHQxQ2RveGNkT2QtWXRuYlp3MTBxZkFrVHdwWmYyZ25nOA?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-16 14:00:00",
+        "match_score": 38.16
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자, AI 반도체 호황 속 스마트폰·가전의 역설…DX부문 임원 연봉 동결 - 이코노미사이언스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10anhWRktPRkgxS2g5QnZBYUNBVGR0ZVFlZFo5djdLc1RaUmlUb21naHdKeVNFQ0dWU1duaEoyQXZlcUNhTnNZTWw5MVp3ZHQxQ2RveGNkT2QtWXRuYlp3MTBxZkFrVHdwWmYyZ25nOA?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-16 14:00:00",
+          "match_score": 38.16
+        },
+        {
+          "title": "美의회 ‘AI반도체 中 우회 반입’ 조사 대상에 한국 포함",
+          "link": "https://www.donga.com/news/Inter/article/all/20261216/135210224/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-16 15:43:00",
+          "match_score": 24.8
+        },
+        {
+          "title": "[초점] 美 AI반도체 봉쇄 재심의…삼성·SK 中공장 예외 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ja2N6UEpXYXZ2eWxKNWFyTnYxZTFXY2Rfblp2d016ZHdKbEhHTWRCbXhxXy1VQ1l3OVdfZzB1c0tOdWxnazd4czVJdkhFZFBXUDloUTd2M3A2TmU2bFkyRVpXNW85S3p1?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-16 13:00:00",
+          "match_score": 19.15
+        },
+        {
+          "title": "내년 사업 전략 짜는 삼성 \"AI·반도체 투트랙\"…DX 수익·DS 격차 정조준 - 뉴스투데이",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pb1hHek1VdkQ4NERrbFFETGhwZ2lfN0ZtMklFS2RvRVhWdTc1Mk12MFFDS0ZJUHpHSkNGbnFqM3R6bWt4eC1UUUIyc2hNUWdCeFBCV0t2SHE3bHhPcUE?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-16 10:34:59",
+          "match_score": 19.15
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재초환",
+      "reason": "재건축 조합의 폐지 요구와 제도 관련 보도가 이어짐",
+      "score": 40.11,
+      "article_count": 5,
+      "source_count": 3,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "“재초환 폐지하라” 들고일어난 전국 재건축 조합",
+        "\"재초환에 착공못해\" 거리 나온 재건축조합",
+        "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들"
+      ],
+      "representative_article": {
+        "title": "“재초환 폐지하라”…재건축 조합장들 '삭발 투쟁' - 뉴스토마토",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSVJwRXlFdkNFNklBRTZhWUktZkkwN2ViY2Q4cnNCcFZYTjlGa2lwaUU0QVB6YmpGcEpHbFdXYkppRTFsU3ZWOGRzRGVQa3cxeEdkd01NbmdqZWMyVmMxNQ?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-16 16:37:42",
+        "match_score": 40.11
+      },
+      "related_articles": [
+        {
+          "title": "“재초환 폐지하라”…재건축 조합장들 '삭발 투쟁' - 뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSVJwRXlFdkNFNklBRTZhWUktZkkwN2ViY2Q4cnNCcFZYTjlGa2lwaUU0QVB6YmpGcEpHbFdXYkppRTFsU3ZWOGRzRGVQa3cxeEdkd01NbmdqZWMyVmMxNQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 16:37:42",
+          "match_score": 40.11
+        },
+        {
+          "title": "\"재초환에 착공못해\" 거리 나온 재건축조합",
+          "link": "https://www.mk.co.kr/news/realestate/12235793",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 17:12:44",
+          "match_score": 39.89
+        },
+        {
+          "title": "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+          "link": "https://www.mk.co.kr/news/economy/12235505",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 13:38:50",
+          "match_score": 39.3
+        },
+        {
+          "title": "삭발 투쟁에 소송도 불사...청와대 향한 조합장들 “재초환 폐지하라”",
+          "link": "https://www.mk.co.kr/news/realestate/12235494",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 13:22:15",
+          "match_score": 38.7
+        },
+        {
+          "title": "“재초환 폐지하라” 들고일어난 전국 재건축 조합",
+          "link": "https://www.chosun.com/economy/real_estate/2026/12/17/YZMD3QBX3RCQPK5VKTR2GYEBIQ/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-17 00:42:00",
+          "match_score": 31.45
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국제유",
+      "reason": "유가 반등과 하락, 원유 재고 관련 보도가 이어짐",
+      "score": 40.56,
+      "article_count": 4,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등 - 연합뉴스",
+        "국제유가, 넉 달 만의 최저치서 반등…美 원유 재고 143만 배럴 감소 - 글로벌이코노믹",
+        "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락 - 경북신문"
+      ],
+      "representative_article": {
+        "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVU1E4SUNkUWVHMzA2dFhFQzlQeUZYWDBXd0Q3bTRKNHFaYTFUaFNuYnJHMER3akt0S1VsQ3JiV0JDRVpZbTFHbENTekNNUFVOZ1huQkpaYnBrT2fSAWBBVV95cUxNeFdla29JLU5ob1RqU0tOSndEUm9lUXVlTXFwbjFiOXI5eUczcGJpcXFiRlF4R1o1NU9INWpFaFlNS1U3SldOcVpoRXFGUDVvczV2bDBLT3h0TnZsNE9lbF8?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-17 05:49:04",
+        "match_score": 40.56
+      },
+      "related_articles": [
+        {
+          "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVU1E4SUNkUWVHMzA2dFhFQzlQeUZYWDBXd0Q3bTRKNHFaYTFUaFNuYnJHMER3akt0S1VsQ3JiV0JDRVpZbTFHbENTekNNUFVOZ1huQkpaYnBrT2fSAWBBVV95cUxNeFdla29JLU5ob1RqU0tOSndEUm9lUXVlTXFwbjFiOXI5eUczcGJpcXFiRlF4R1o1NU9INWpFaFlNS1U3SldOcVpoRXFGUDVvczV2bDBLT3h0TnZsNE9lbF8?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-17 05:49:04",
+          "match_score": 40.56
+        },
+        {
+          "title": "국제유가, 넉 달 만의 최저치서 반등…美 원유 재고 143만 배럴 감소 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFlRNGRPRWpzUDVUdGd3S1ZfZVU0V1E1ZENGU3FPa25IREpEdkZvNGVsQVJQalVKNXY4WGNXOXdXbG5qZHVTUDQ4eHlmcmxXQW9xNnBrRHpsV2syekJWMlFPNll0SjU2cTY1NFpMOFJTalZxckZ2WG1OVWlPbHZHUDZ3?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-17 01:00:00",
+          "match_score": 40.56
+        },
+        {
+          "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락 - 경북신문",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90a19mYWNSRUt2bWExNmZQTmNIaGtESmMxSURRZjNmeEZNVlZ4MDZnMktHLW1MZ3dSVkR4M1BlNW5hdUZzVWVqSklqcnR2UEF4WTBTaDVnTXA?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-16 21:14:40",
+          "match_score": 38.16
+        },
+        {
+          "title": "[국제유가] 美 긴축·中 경기 둔화에 수요 위축 우려…WTI 1.86% 하락 - 굿모닝경제",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ydlQ0TDg0aTZONmh1YjBpMDhTYUtkdldGQTJYZGJyOGFSY0FHaFBrSDFlWmNoWUR3dmx4OFZyWWxTdmthaUk1UzBqRFpyVVZVQUpZT3QzTW10UmtKbXpGdHEtd1BDNEhtUm05aA?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-16 10:37:35",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "G20",
+      "reason": "정상회의와 미중·한반도 논의 관련 보도가 이어짐",
+      "score": 38.4,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후(종합2보)",
+        "G20 회의 서둘러 끝낸 트럼프…李 발언기회 못 얻었다",
+        "G20 정상들, 도럴 선언 채택…슈퍼인공지능·에너지 등 ‘경제 협력’ 방점"
+      ],
+      "representative_article": {
+        "title": "G20 회의 서둘러 끝낸 트럼프…李 발언기회 못 얻었다",
+        "link": "https://www.donga.com/news/Inter/article/all/20261216/135209824/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-16 10:54:00",
+        "match_score": 38.4
+      },
+      "related_articles": [
+        {
+          "title": "G20 회의 서둘러 끝낸 트럼프…李 발언기회 못 얻었다",
+          "link": "https://www.donga.com/news/Inter/article/all/20261216/135209824/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-16 10:54:00",
+          "match_score": 38.4
+        },
+        {
+          "title": "G20 정상들, 도럴 선언 채택…슈퍼인공지능·에너지 등 ‘경제 협력’ 방점",
+          "link": "https://www.donga.com/news/Politics/article/all/20261217/135215440/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-17 03:16:09",
+          "match_score": 38.4
+        },
+        {
+          "title": "트럼프 “G20 열린 내 리조트 숙박료는 푼돈…돈벌이 원하지 않아”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261216/135209705/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-16 10:49:00",
+          "match_score": 38.4
+        },
+        {
+          "title": "北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261216156252504",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-16 20:24:33",
+          "match_score": 29.88
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "인공지능",
+      "score": 100.7,
+      "article_count": 29,
+      "source_count": 7,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "교육부 \"과제·교육자료에 AI 활용 명시…과도한 의존 경계\"(종합)",
+        "李대통령, '모두아이' 비판에 \"정략적 반대보다 국가입장서 보길\"",
+        "G20 회의 서둘러 끝낸 트럼프…李 발언기회 못 얻었다"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결 - 인공지능신문",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZFVKMkJla3BtV1lNUjMxT19zLXQ5SER4cmtJSXl0c3JVb1FQckU5VVl1SFQ2T0FvSUdzbVNqMnR0X05McWp4OXlqRkFYd203bHd5d0hlN1Y1UWJyZlEzaDYwRG1XdWs?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-16 17:02:13",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결 - 인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZFVKMkJla3BtV1lNUjMxT19zLXQ5SER4cmtJSXl0c3JVb1FQckU5VVl1SFQ2T0FvSUdzbVNqMnR0X05McWp4OXlqRkFYd203bHd5d0hlN1Y1UWJyZlEzaDYwRG1XdWs?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-16 17:02:13",
+          "match_score": 36.96
+        },
+        {
+          "title": "G20 정상들, 도럴 선언 채택…슈퍼인공지능·에너지 등 ‘경제 협력’ 방점",
+          "link": "https://www.donga.com/news/Politics/article/all/20261217/135215440/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-17 03:16:09",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "score": 93.9,
+      "article_count": 15,
+      "source_count": 5,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "\"삼성과 SK 빼고 수주 미미한 현엔은 넣고\"…\"공정위의 수상한 재건축 담합조사\" 반발",
+        "부산 재개발*재건축 거물 업체, 수상한 선정 정황 - 부산경남대표방송 KNN 뉴스",
+        "“재초환 폐지하라” 들고일어난 전국 재건축 조합"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "노원구, 상계주공1단지 재건축 조합설립추진위 승인",
+        "link": "https://www.yna.co.kr/view/AKR20261216140400004",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-16 15:37:58",
+        "match_score": 38.12
+      },
+      "related_articles": [
+        {
+          "title": "노원구, 상계주공1단지 재건축 조합설립추진위 승인",
+          "link": "https://www.yna.co.kr/view/AKR20261216140400004",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-16 15:37:58",
+          "match_score": 38.12
+        },
+        {
+          "title": "\"삼성과 SK 빼고 수주 미미한 현엔은 넣고\"…\"공정위의 수상한 재건축 담합조사\" 반발",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602257.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-16 16:43:26",
+          "match_score": 38.09
+        },
+        {
+          "title": "\"재초환에 착공못해\" 거리 나온 재건축조합",
+          "link": "https://www.mk.co.kr/news/realestate/12235793",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 17:12:44",
+          "match_score": 38.09
+        },
+        {
+          "title": "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+          "link": "https://www.mk.co.kr/news/economy/12235505",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 13:38:50",
+          "match_score": 38.09
+        },
+        {
+          "title": "대치선경 아파트 '꼼수 설계'에 재건축 제동..\"임대는 저층에, 물량 늘리기는 편법\"",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502326.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-16 13:27:13",
+          "match_score": 38.09
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 53.7,
+      "article_count": 12,
+      "source_count": 3,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
+        "PF대출 20조 줄었는데 연체율 12배 급등",
+        "\"아이 무서워\" 반포 아파트촌의 '외부인 출입금지'"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "위블록, 글로벌 부동산 토큰화 나선다…SGC와 업무협약",
+        "link": "https://www.mk.co.kr/news/stock/12235444",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-16 11:22:39",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "위블록, 글로벌 부동산 토큰화 나선다…SGC와 업무협약",
+          "link": "https://www.mk.co.kr/news/stock/12235444",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 11:22:39",
+          "match_score": 37.49
+        },
+        {
+          "title": "관악구 신림동 동부 7억 4천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12235284",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 08:54:26",
+          "match_score": 37.49
+        },
+        {
+          "title": "성북구 길음현대 59.98㎡ 7억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12235281",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 08:54:16",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 가양동 한보구암마을 59.58㎡, 9억 4천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12235282",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 08:54:16",
+          "match_score": 37.49
+        },
+        {
+          "title": "영등포구 문래베어스타운 84.9㎡ 12억 4천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12235283",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 08:54:16",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 66.7,
+      "article_count": 11,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "삼전닉스 낸 법인세 41조 … 올 대기업 납부 57% 달해",
+        "삼성전자, 美 반도체에 180조원 붓는다…2나노 공장 3곳 추가 - 한국신용신문",
+        "삼성전자 최광표 마스터·이석준 연구원, IEEE 펠로우 선정"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "삼성전자, 美 반도체에 180조원 붓는다…2나노 공장 3곳 추가 - 한국신용신문",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XQThqTVRQYUpvVnRSb3h3dHBMQkRLR3NoNDFkeFpIbE1GTXdRSmJiWndqdjhHbFA3cURTNnI5QXBSLVBTTVp0LXMwZGZoRW0wekRfbFhNdDg2NWNKR1BWbmREcVYtUXVacTVv?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-17 03:08:00",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자, 美 반도체에 180조원 붓는다…2나노 공장 3곳 추가 - 한국신용신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XQThqTVRQYUpvVnRSb3h3dHBMQkRLR3NoNDFkeFpIbE1GTXdRSmJiWndqdjhHbFA3cURTNnI5QXBSLVBTTVp0LXMwZGZoRW0wekRfbFhNdDg2NWNKR1BWbmREcVYtUXVacTVv?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-17 03:08:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "삼성전자 최광표 마스터·이석준 연구원, IEEE 펠로우 선정",
+          "link": "https://www.yna.co.kr/view/AKR20261216168100003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-16 17:43:44",
+          "match_score": 37.67
+        },
+        {
+          "title": "삼성전자, DX부문 임원 전원 내년 연봉 동결…흑자 전환 총력",
+          "link": "https://www.etnews.com/20261216000298",
+          "source": "전자신문",
+          "published_dt": "2026-12-16 14:23:01",
+          "match_score": 37.49
+        },
+        {
+          "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQmM5Ny1CbFZZSVZPcVlWWU1DeE5jZG5abXpmZ1JDWDVZSWc1bGtXTHo2VmNNb21GX0dldy1BSjdHb2djaVFhZThIQktPWWEzcDFVdDFPNVZkdW92ZGk2Z9IBeEFVX3lxTE4wZlJYaVVFZG96VFdrNVR2V2Y2d3BlZXBKLWpuNHBWSWlmWWNZNUJFb1Zzd1FXNHd6SndxWTR0X1ZKREZobW56aG1rZThkSm9BMTZFTzVzMkhONkZMRmlQZkd2U3E3QVk0X0J5ZEFIU2ZrSE8xWFd3Yw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-17 00:00:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결 - 인공지능신문",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZFVKMkJla3BtV1lNUjMxT19zLXQ5SER4cmtJSXl0c3JVb1FQckU5VVl1SFQ2T0FvSUdzbVNqMnR0X05McWp4OXlqRkFYd203bHd5d0hlN1Y1UWJyZlEzaDYwRG1XdWs?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-16 17:02:13",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 48.6,
+      "article_count": 9,
+      "source_count": 6,
+      "categories": [
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "청담르엘 배달 갈등에 배민도 나섰다…관리사무소에 협조 요청",
+        "올해 서울 아파트, 매매보다 월세가 더 올라",
+        "“눈 튀어나오겠네” 입주 2년만 전세 9억→16억 아파트 - 문화일보"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "대치선경 아파트 '꼼수 설계'에 재건축 제동..\"임대는 저층에, 물량 늘리기는 편법\"",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502326.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-16 13:27:13",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "대치선경 아파트 '꼼수 설계'에 재건축 제동..\"임대는 저층에, 물량 늘리기는 편법\"",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502326.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-16 13:27:13",
+          "match_score": 38.09
+        },
+        {
+          "title": "\"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\"",
+          "link": "https://www.yna.co.kr/view/AKR20261216143000003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-16 15:52:16",
+          "match_score": 37.67
+        },
+        {
+          "title": "\"아이 무서워\" 반포 아파트촌의 '외부인 출입금지'",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121502554.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-16 16:57:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "‘집값은 수십억, 인심은 저렴’…놀이터 때문에 반포 대장 아파트 단지 ‘감정싸움’",
+          "link": "https://www.mk.co.kr/news/realestate/12235580",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 14:45:03",
+          "match_score": 37.49
+        },
+        {
+          "title": "지하에 데이터센터 들어선 日아파트 “수돗물 45도 온수만 나와”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261216/135211869/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-16 15:34:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "청와대",
+      "score": 45.8,
+      "article_count": 9,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도",
+        "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
+        "\"재초환에 착공못해\" 거리 나온 재건축조합"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oY0Z2VlZzOUJMWmtPVmt3dk1GQ0NjTWJGUDR4Q2c1ajM3UUtlTFBEWUExZ3VvdDUydWdYZ1Z6RTJZRzN4WnBZQ2E3YmVfa1RyaVdKTjlBLXF0Zw?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-16 16:53:17",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oY0Z2VlZzOUJMWmtPVmt3dk1GQ0NjTWJGUDR4Q2c1ajM3UUtlTFBEWUExZ3VvdDUydWdYZ1Z6RTJZRzN4WnBZQ2E3YmVfa1RyaVdKTjlBLXF0Zw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 16:53:17",
+          "match_score": 37.71
+        },
+        {
+          "title": "[현장] “새집 지어 놓고 팔아야 할 판”…재건축 조합장들 청와대 앞 빗속 삭발 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GTlZpa0V0cjIwaEtiTjBPczdDQld1OGJtQWkybmFCZkhDOTd1QTdBVXZsczVJOVk3MUoxRXNOc3h2QVZaTHN4V3RBbmxIemZ3T1Jzc0ZpUUFpNDg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-16 14:50:58",
+          "match_score": 37.71
+        },
+        {
+          "title": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121600789.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-16 13:34:52",
+          "match_score": 37.49
+        },
+        {
+          "title": "“재초환은 재산권 침해”…청와대로 몰려간 재건축조합원들",
+          "link": "https://www.mk.co.kr/news/economy/12235505",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 13:38:50",
+          "match_score": 29.09
+        },
+        {
+          "title": "삭발 투쟁에 소송도 불사...청와대 향한 조합장들 “재초환 폐지하라”",
+          "link": "https://www.mk.co.kr/news/realestate/12235494",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-16 13:22:15",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
