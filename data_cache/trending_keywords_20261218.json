@@ -1,0 +1,507 @@
+{
+  "timestamp": "2026-12-18T06:03:22.292945",
+  "date": "20261218",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "삼성의 미국 투자 확대와 SK하이닉스, AI 칩 생산 관련 기사가 등장",
+      "score": 39.49,
+      "article_count": 4,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "11조 던진 외국인…매도세 약화? “반도체 팔자” 아직 안끝났다",
+        "삼성, 美 반도체 투자 180조원으로 확대",
+        "삼성전자, 美 텍사스에 최대 180조 투자…AI 반도체 승부수 - 더퍼블릭"
+      ],
+      "representative_article": {
+        "title": "11조 던진 외국인…매도세 약화? “반도체 팔자” 아직 안끝났다",
+        "link": "https://www.etnews.com/20261217000366",
+        "source": "전자신문",
+        "published_dt": "2026-12-17 14:48:54",
+        "match_score": 39.49
+      },
+      "related_articles": [
+        {
+          "title": "11조 던진 외국인…매도세 약화? “반도체 팔자” 아직 안끝났다",
+          "link": "https://www.etnews.com/20261217000366",
+          "source": "전자신문",
+          "published_dt": "2026-12-17 14:48:54",
+          "match_score": 39.49
+        },
+        {
+          "title": "삼성전자, 美 텍사스에 최대 180조 투자…AI 반도체 승부수 - 더퍼블릭",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxRGYwdVRPcGg4NXNoZGFNZEpCQTdtWEl5OC1JVmJBdnRmQkpLMURJTHkzbG5Nam1TbEFzNjJSdHdraS10Zi1VdEY5dVJPSWthbVJaMEwwVXlFQ2w0YUhUdmVSd3MwcjFiVFlB0gFvQVVfeXFMT2tQNGRJMzBGeVB2cmV1eEg0NWxOOUJFLWF3MFAwWjJOclBJZVRrUHY2dnl3blhrQS10dWFyay0xTU9QMHdYSU01bXQ1OGRwblBTcmo5X18xTTgzUl9ONVZpMzVZZ01QTE5NTWR2b0lR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-17 16:50:15",
+          "match_score": 38.16
+        },
+        {
+          "title": "삼성전자, 美 투자 50조→180조 확대…AI 반도체 공급망 선점 - 서울이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kMG9qTHE4NjZBLUxPOExZWHpiWHpsUTBUOWFvWklCVGVMdVhuMU9vSm5ZdkVreDlIMmpLS2pWbDVNeGx1SEhxTVQ5bVNsX0xlWldoX0FINml3OG1VZmpnQV9xalREOUpIN1VaQVdB?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-17 10:49:00",
+          "match_score": 38.16
+        },
+        {
+          "title": "삼성, 美 반도체 투자 180조원으로 확대",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/18/3AF6P6VZSFEZ5JTKKKUBB6PIMA/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-18 00:45:00",
+          "match_score": 29.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "정비사업 추진과 점검, 재건축초과이익환수제 관련 기사가 이어짐",
+      "score": 42.21,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "창원시, 재개발·재건축 정비사업 실태점검 ‘추진위’까지 확대... 연간 점검 대상 2배 늘린다 > 뉴스 - 더코리아",
+        "창원시, 재개발·재건축 실태점검 강화…추진위 단계부터 점검 - 연합뉴스",
+        "시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에서 삭발"
+      ],
+      "representative_article": {
+        "title": "창원시, 재개발·재건축 정비사업 실태점검 ‘추진위’까지 확대... 연간 점검 대상 2배 늘린다 > 뉴스 - 더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hRVdJSXNfNVZ2ZG5FRTFJU0dlQ19VaXpHcVNzcXpleUxDUDZMSHA5MUJfT0xfTU9wXzlGbmpfZ0xtSS1ucUVFMFRXVQ?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-17 23:23:45",
+        "match_score": 42.21
+      },
+      "related_articles": [
+        {
+          "title": "창원시, 재개발·재건축 정비사업 실태점검 ‘추진위’까지 확대... 연간 점검 대상 2배 늘린다 > 뉴스 - 더코리아",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hRVdJSXNfNVZ2ZG5FRTFJU0dlQ19VaXpHcVNzcXpleUxDUDZMSHA5MUJfT0xfTU9wXzlGbmpfZ0xtSS1ucUVFMFRXVQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-17 23:23:45",
+          "match_score": 42.21
+        },
+        {
+          "title": "용호2구역 재건축정비사업 마을흔적문화보전사업 협력업체 선정 - 하우징헤럴드",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXMFVTRldOcF96M1VQWF80NmNyZEVLUV9Sb2xqb0gwMEgtQUttTVdFaDA1QjUzb0dRSWpuZ2k1aXYtOHM3MnpfUnhWNDVZMF9aQ29XOENTSWlWRThyU0VhR0hOc0Y0MHZzX0lpNGVXUnZUTDA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-17 15:46:10",
+          "match_score": 40.71
+        },
+        {
+          "title": "시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에서 삭발",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121701247.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-17 11:38:40",
+          "match_score": 40.3
+        },
+        {
+          "title": "창원시, 재개발·재건축 실태점검 강화…추진위 단계부터 점검 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1INDhZdTFxOXRlOTNtOFZndHpOVERqbUFuVEp2VzJJaktHbGFsazlNVTIyS0ZFNTcyZ0J5TzVWQ1M1MWpTby04Q2JfUVZjR1ZWaUx1V19DRHI4MmPSAWBBVV95cUxQQkpUdTN4NnRYWXNRdjdNNUZ0cUZrWWkwbXJsT0ozUFhqVHhabnNMT0NnSjM4LUpMdDhPeG42ZjN5cncxNTI0cTRzdVB0R2szU1otV3NkajhxQk1QaEZSMGo?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-17 15:07:13",
+          "match_score": 39.21
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "핵무기",
+      "reason": "일본의 유사시 핵무기 반입 문서화와 핵잠수함 도입 논의가 다뤄짐",
+      "score": 41.2,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "국제"
+      ],
+      "sample_titles": [
+        "日 ‘유사시 핵무기 반입’ 문서화 불발",
+        "日 ‘유사시 핵무기 반입 허용’ 불발…‘핵잠’ 도입 여부는 2028년 결론"
+      ],
+      "representative_article": {
+        "title": "日 ‘유사시 핵무기 반입’ 문서화 불발",
+        "link": "https://www.donga.com/news/Inter/article/all/20261218/135222241/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-18 04:30:00",
+        "match_score": 41.2
+      },
+      "related_articles": [
+        {
+          "title": "日 ‘유사시 핵무기 반입’ 문서화 불발",
+          "link": "https://www.donga.com/news/Inter/article/all/20261218/135222241/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-18 04:30:00",
+          "match_score": 41.2
+        },
+        {
+          "title": "日 ‘유사시 핵무기 반입 허용’ 불발…‘핵잠’ 도입 여부는 2028년 결론",
+          "link": "https://www.donga.com/news/Inter/article/all/20261217/135219132/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-17 16:02:00",
+          "match_score": 40.0
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신고가",
+      "score": 100.1,
+      "article_count": 19,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "美서 트럭째 털린 2억달러 엔비디아칩, 고속도로서 회수",
+        "\"서울 집값 꺾인다는데 19억 신고가\" 8년째 표류한 남산타운, 왜?",
+        "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "\"서울 집값 꺾인다는데 19억 신고가\" 8년째 표류한 남산타운, 왜?",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121702379.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-17 17:13:07",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "\"서울 집값 꺾인다는데 19억 신고가\" 8년째 표류한 남산타운, 왜?",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121702379.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-17 17:13:07",
+          "match_score": 38.09
+        },
+        {
+          "title": "노원구 월계주공2단지 58.65㎡, 6억 7천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236335",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "동대문구 용두동 신동아 58.59㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236327",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:25",
+          "match_score": 37.49
+        },
+        {
+          "title": "동대문구 답십리동 동답한신 35.45㎡ 5억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236326",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:15",
+          "match_score": 37.49
+        },
+        {
+          "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236340",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 106.4,
+      "article_count": 19,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "오를 땐 소외, 내릴 땐 먼저 … 김포·평택 아파트의 비애",
+        "대치은마, 10억 떨어져도 안 팔린다..양도세-보유세-재초환 3중고에 매물만",
+        "“부모 부동산에 따라 자산 격차 더 확대”…강남3구 상속·증여, 6년 래 최다"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12236340",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-17 08:57:36",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236340",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 월계주공2단지 58.65㎡, 6억 7천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236335",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 방화동 마곡중앙하이츠아파트 59.34㎡ 8억 800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236339",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "양천구 목동 현대 83.16㎡, 18억 1천만원 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236338",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 월계동 한진한화그랑빌 59.94㎡ 11억 9천만원 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236336",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "지난해",
+      "score": 58.0,
+      "article_count": 16,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "작년 제조업 이익 29% 껑충… 삼전닉스 빼면 전년比 5%↓",
+        "\"아빠는 육아휴직 중\"… 男비중 30% 첫 돌파",
+        "울산 11월 수출, 작년보다 45.6% 증가…석유제품·선박 호조"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "한은 강원본부 \"지난해 강원기업 성장성·수익성 둔화 지속\"",
+        "link": "https://www.yna.co.kr/view/AKR20261217153100062",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-17 16:28:47",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "한은 강원본부 \"지난해 강원기업 성장성·수익성 둔화 지속\"",
+          "link": "https://www.yna.co.kr/view/AKR20261217153100062",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-17 16:28:47",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 94.9,
+      "article_count": 16,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "노원구 월계주공2단지 58.65㎡, 6억 7천만원 `최근 3년 신고가` [MAI부동산]",
+        "강서구 방화동 마곡중앙하이츠아파트 59.34㎡ 8억 800만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12236340",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-17 08:57:36",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236340",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 월계주공2단지 58.65㎡, 6억 7천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236335",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 방화동 마곡중앙하이츠아파트 59.34㎡ 8억 800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236339",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "양천구 목동 현대 83.16㎡, 18억 1천만원 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236338",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 월계동 한진한화그랑빌 59.94㎡ 11억 9천만원 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236336",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국토부",
+      "score": 46.3,
+      "article_count": 15,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
+        "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "강서구 방화동 마곡중앙하이츠아파트 59.34㎡ 8억 800만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
+        "link": "https://www.mk.co.kr/news/realestate/12236475",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-17 10:36:50",
+        "match_score": 29.09
+      },
+      "related_articles": [
+        {
+          "title": "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
+          "link": "https://www.mk.co.kr/news/realestate/12236475",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 10:36:50",
+          "match_score": 29.09
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 50.9,
+      "article_count": 12,
+      "source_count": 3,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "다음달부터 재개발ㆍ재건축 이주비 대출 한도 늘어난다…담보가치 ‘새 아파트 기준’ 명문화 - 대한경제",
+        "\"서울 집값 꺾인다는데 19억 신고가\" 8년째 표류한 남산타운, 왜?",
+        "오를 땐 소외, 내릴 땐 먼저 … 김포·평택 아파트의 비애"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "다음달부터 재개발ㆍ재건축 이주비 대출 한도 늘어난다…담보가치 ‘새 아파트 기준’ 명문화 - 대한경제",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSbmM0NmVBUWZmR01CN2s0R2tUVl9nSXlUSUJrdmpiem9OenlIVDNmVkc1WEx4cGE3azhyQUhGNUJnelNFSlpyTWd4NXhTcTJRV3pMaWdaOFhoaEEzTWNLdWtrUkxpdmZtTHlhdDFrcEI3M1k?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-18 05:00:20",
+        "match_score": 38.01
+      },
+      "related_articles": [
+        {
+          "title": "다음달부터 재개발ㆍ재건축 이주비 대출 한도 늘어난다…담보가치 ‘새 아파트 기준’ 명문화 - 대한경제",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSbmM0NmVBUWZmR01CN2s0R2tUVl9nSXlUSUJrdmpiem9OenlIVDNmVkc1WEx4cGE3azhyQUhGNUJnelNFSlpyTWd4NXhTcTJRV3pMaWdaOFhoaEEzTWNLdWtrUkxpdmZtTHlhdDFrcEI3M1k?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-18 05:00:20",
+          "match_score": 38.01
+        },
+        {
+          "title": "“집보다 많은 자동차”…주차 스트레스에 아파트 주거만족도 뚝",
+          "link": "https://www.mk.co.kr/news/business/12236680",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 15:09:34",
+          "match_score": 37.49
+        },
+        {
+          "title": "KTX울산역세권에 아파트 436가구…현대엔지니어링, 18일 견본주택 개관",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121701064.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-17 10:49:32",
+          "match_score": 37.49
+        },
+        {
+          "title": "금천구 럭키남서울아파트 49.75㎡ 5억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236340",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 방화동 마곡중앙하이츠아파트 59.34㎡ 8억 800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12236339",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-17 08:57:36",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "이재명",
+      "score": 26.9,
+      "article_count": 7,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "李대통령 \"한-페루 FTA 성과 바탕 교역확대…방산 지속협력\"",
+        "李대통령, 페루 산사태에 \"깊은 위로…실종자 무사귀환 기도\"",
+        "국힘, 서울역서 '曺탄핵 기각 촉구' 원내대책회의"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "민주당 갈등 책임 물었더니... 이재명·김민석 66.3% 정청래·유시민 23.9%",
+        "link": "https://www.chosun.com/politics/opinion-poll/2026/12/17/BKNBZS6NNZGHZBKRG5W5DZGGSQ/",
+        "source": "조선일보-정치",
+        "published_dt": "2026-12-17 11:34:49",
+        "match_score": 28.3
+      },
+      "related_articles": [
+        {
+          "title": "민주당 갈등 책임 물었더니... 이재명·김민석 66.3% 정청래·유시민 23.9%",
+          "link": "https://www.chosun.com/politics/opinion-poll/2026/12/17/BKNBZS6NNZGHZBKRG5W5DZGGSQ/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-17 11:34:49",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
