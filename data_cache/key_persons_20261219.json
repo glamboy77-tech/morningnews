@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-12-19T06:02:20.587190",
+  "date": "20261219",
+  "data": {
+    "이재명": {
+      "articles": [
+        {
+          "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+          "link": "https://www.yna.co.kr/view/AKR20261219005200001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 05:47:32",
+          "description": "(마이애미=연합뉴스) 임형섭 기자 = 미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 것과 관...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219005200001_01_i_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "deduped_sources": [
+            {
+              "source": "연합뉴스-경제",
+              "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+              "link": "https://www.yna.co.kr/view/AKR20261219005200001"
+            }
+          ],
+          "priority_score": 3,
+          "pol_subcategory": "지방/행정",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "李대통령, 다시 미국 도착…마러라고서 트럼프와 네 번째 대좌(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261218008051001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-18 19:20:32",
+          "description": "(마이애미=연합뉴스) 임형섭 설승은 기자 = 이재명 대통령은 18일(현지시간) 페루 공식 방문을 마치고 도널드 트럼프 대통령과의 정상회담을 위해...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817310001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "정상/외교",
+          "is_representative": true,
+          "related_full_sources": [
+            {
+              "source": "연합뉴스-정치",
+              "title": "李대통령, 다시 미국 도착…마러라고서 트럼프와 네 번째 대좌",
+              "link": "https://www.yna.co.kr/view/AKR20261218008000001"
+            }
+          ]
+        },
+        {
+          "title": "MB “똘똘 뭉쳐 李정권 총공격해야”... 친이계 만나 국힘 단일대오 당부",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/19/CBQL46GHFBHANLSIWECVOM6IMI/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-19 00:27:58",
+          "description": "이명박(MB) 전 대통령이 18일 국민의힘 내 옛 친이(친이명박)계 인사들과 만나 “우리가 하나로 똘똘 뭉쳐 이재명 정권을 향해 싸워야 한다”며 야당의 단일대오를 당부했다. 이 전 대통령은 이날 서울 강남의 한 식당에서 옛 친이계 및 이명박 정부에서 일했던 국민의힘 전·현직 의원들과 ‘트리플 크라운 데이’ 만찬을 가졌다. 이 전 대통령 측 인사들은 2007",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/JKCQ5PBTK5IFRDBSYBSXP6SBYM.jpg?auth=fb9f59278a6374d25f21a0d537bbc8cb18c308676f0b92732537d3b7cbd79e17&smart=true&width=5173&height=3575",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "당내 정국",
+          "is_representative": false,
+          "related_full_sources": []
+        }
+      ],
+      "count": 3,
+      "role": "한국 대통령"
+    }
+  }
+}

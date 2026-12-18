@@ -1,0 +1,477 @@
+{
+  "timestamp": "2026-12-19T06:02:33.935044",
+  "date": "20261219",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "반도체 투자·실적·공급망 이슈가 함께 언급됨",
+      "score": 38.16,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중 - 한국경제",
+        "삼성전자, 미국 반도체에 130조원 추가 투자…텍사스에 공장 3곳 더 짓는다 - 한국미디어일보"
+      ],
+      "representative_article": {
+        "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중 - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TUNEUXpEenBsNGZILTJOZWF6MTVaMEE3Z1hOcTFGMTJIR015X0U2YzVtUnpFcmJuVFFjSTdzelRCRHVKdS1nYTZUUE9uaGNxLW5sc2RNbkVzdw?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-18 17:45:11",
+        "match_score": 38.16
+      },
+      "related_articles": [
+        {
+          "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TUNEUXpEenBsNGZILTJOZWF6MTVaMEE3Z1hOcTFGMTJIR015X0U2YzVtUnpFcmJuVFFjSTdzelRCRHVKdS1nYTZUUE9uaGNxLW5sc2RNbkVzdw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-18 17:45:11",
+          "match_score": 38.16
+        },
+        {
+          "title": "삼성전자, 미국 반도체에 130조원 추가 투자…텍사스에 공장 3곳 더 짓는다 - 한국미디어일보",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1neE5YR2lzcGNvQm55RGJDRTl0T2M1NEtxbEc4UXJGYWdfdmg2RkFiUEU0cTB4ZGthNWlrNnJDTWlxbFI4ZXBQMFRrdVJUNE1YV0ZqUXdPZlpWY25GQzQyMk5KQmN0YmVkZFhZNUdmMlNaS3BneG5rdnlvdDQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-18 09:25:00",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대미투자",
+      "reason": "정부의 대미투자 추가 송금이 거듭 보도됨",
+      "score": 28.6,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "국제"
+      ],
+      "sample_titles": [
+        "정부, 대미투자 1호에 76억 달러 추가 송금…누적 100억 달러"
+      ],
+      "representative_article": {
+        "title": "정부, 대미투자 1호에 76억 달러 추가 송금…누적 100억 달러",
+        "link": "https://www.donga.com/news/Economy/article/all/20261218/135225294/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-18 16:12:00",
+        "match_score": 28.6
+      },
+      "related_articles": [
+        {
+          "title": "정부, 대미투자 1호에 76억 달러 추가 송금…누적 100억 달러",
+          "link": "https://www.donga.com/news/Economy/article/all/20261218/135225294/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-18 16:12:00",
+          "match_score": 28.6
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "서울 주요 구역의 재건축 심의·정비사업 진행 소식",
+      "score": 39.3,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "대구 재건축 단지가 서울 '빅 10'  대신 지역 건설사 선호하는 이유?",
+        "압구정3구역, 목동 8·10단지 통합심의 통과…1.3만가구 재건축 속도"
+      ],
+      "representative_article": {
+        "title": "압구정3구역, 목동 8·10단지 통합심의 통과…1.3만가구 재건축 속도",
+        "link": "https://www.mk.co.kr/news/realestate/12237250",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-18 10:00:00",
+        "match_score": 39.3
+      },
+      "related_articles": [
+        {
+          "title": "압구정3구역, 목동 8·10단지 통합심의 통과…1.3만가구 재건축 속도",
+          "link": "https://www.mk.co.kr/news/realestate/12237250",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 10:00:00",
+          "match_score": 39.3
+        },
+        {
+          "title": "대구 재건축 단지가 서울 '빅 10'  대신 지역 건설사 선호하는 이유?",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121800838.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-18 09:37:25",
+          "match_score": 39.2
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전세임대",
+      "reason": "LH의 청년·수도권 전세임대 공급과 제도 개선 관련 보도",
+      "score": 40.56,
+      "article_count": 3,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "LH, 2030년까지 전세임대 19만 1000호 공급… 청년 주거안정 강화 - 천지일보",
+        "LH, 청년 주거복지 의견 듣고 전세임대 개선 모색 - 전기신문",
+        "LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스"
+      ],
+      "representative_article": {
+        "title": "LH, 2030년까지 전세임대 19만 1000호 공급… 청년 주거안정 강화 - 천지일보",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XTmZCbEZVR0g3cTMxbHBaWjVncVREaGNoVGVNTEVaODhHaFZSZGlsM1dFYVpQX0tXazRraWRGRTNzRC1kM1c1elJtNC1rNElaVWNLMmZOLTJnQ2pxWWoxMXRYYTlpMWp5ZWc?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-18 23:25:35",
+        "match_score": 40.56
+      },
+      "related_articles": [
+        {
+          "title": "LH, 2030년까지 전세임대 19만 1000호 공급… 청년 주거안정 강화 - 천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XTmZCbEZVR0g3cTMxbHBaWjVncVREaGNoVGVNTEVaODhHaFZSZGlsM1dFYVpQX0tXazRraWRGRTNzRC1kM1c1elJtNC1rNElaVWNLMmZOLTJnQ2pxWWoxMXRYYTlpMWp5ZWc?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-18 23:25:35",
+          "match_score": 40.56
+        },
+        {
+          "title": "LH, 청년 주거복지 의견 듣고 전세임대 개선 모색 - 전기신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SEdQenAzTm9XT01RWGp1WVE1SDhhUmJOWklCRTNfX1lZVmFyLXVha05JS05fdEZqQmYyRXYweHA1MVZxUTl1RldyUmgxNlZzYWs2Q0p6RmpNcE1JdmRfS2tmSFNmUnl4QXgzSNIBcEFVX3lxTE9TY2ZNakgxYWpkbW42dUdBSmc2SDd0WFdRSjJHODhHTTNidHJWcmQzMGUwQWQ4TEFNR0NnZmVtQmZ3NXN1bzJGVVFxX0NXQ2N6QzhoUWtsSUNZYVdTZ2FzQTZXbllVZVNXaTBYYWZDMUw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-18 22:53:36",
+          "match_score": 40.56
+        },
+        {
+          "title": "LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1N3NWNUdQa1NWa2RVd3dWR2ktS2hKcHNfUWJ6RG5YWnc2ZzgzOGJJMEI5LVJMR1N3SkF4NThocHZ1bVozd05EWHpaRlpfWEh0RG9BaEJ6WHBEXzVweFNFTNIBYEFVX3lxTFB1N3NWNUdQa1NWa2RVd3dWR2ktS2hKcHNfUWJ6RG5YWnc2ZzgzOGJJMEI5LVJMR1N3SkF4NThocHZ1bVozd05EWHpaRlpfWEh0RG9BaEJ6WHBEXzVweFNFTA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-18 15:30:00",
+          "match_score": 40.56
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 74.9,
+      "article_count": 16,
+      "source_count": 7,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "주담대 보름 만에 1.4조 늘었다…아파트 중도금·잔금 ‘집단대출’ 몰려",
+        "DL이앤씨, 부천 중동역서측 수주…도시정비 5조 육박 '역대 최대'",
+        "전기요금 줄인 아파트는 뭐가 다를까…경기도 우수 사례 6곳 - 경기도뉴스포털"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "대학 캠퍼스에 들어선 언덕 위의 아파트…한국 부촌 역사를 바꿨다 [슈퍼리치의 아파트]",
+        "link": "https://www.mk.co.kr/news/realestate/12238060",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-18 18:12:57",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "대학 캠퍼스에 들어선 언덕 위의 아파트…한국 부촌 역사를 바꿨다 [슈퍼리치의 아파트]",
+          "link": "https://www.mk.co.kr/news/realestate/12238060",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 18:12:57",
+          "match_score": 38.09
+        },
+        {
+          "title": "삼성물산서 15년 동안 ‘래미안’ 만들었던 전문가…국내 아파트 브랜드의 역사와 미래를 묻다",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121801656.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-18 15:19:39",
+          "match_score": 37.49
+        },
+        {
+          "title": "11월 전국 아파트 청약 경쟁률 5.21대 1…서울 31개월 만에 최저",
+          "link": "https://www.mk.co.kr/news/realestate/12237617",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 10:49:39",
+          "match_score": 37.49
+        },
+        {
+          "title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+          "link": "https://www.chosun.com/economy/real_estate/2026/12/18/MY4GMNZWHEYTGNTFGUYGEMBXGM/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-18 21:05:45",
+          "match_score": 37.3
+        },
+        {
+          "title": "전기요금 줄인 아파트는 뭐가 다를까…경기도 우수 사례 6곳 - 경기도뉴스포털",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclotN0JfNTduNlZYNktIUVFCdy1hNWdxZjRRTGlOeXhZcWphSVdtdTlDWGVYRXFxODV3Q3gwUEpNdkY3SmFDc1hVdmdRVktiWGtDWGFHcDdrNmFON0VTd3NjZXdmVDdsbVZ6TExuMDg2UHRodkJGbjRBMTQ5RUlhUjhyRlVCLWhVdkJlMA?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-18 14:03:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 59.0,
+      "article_count": 12,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "“금·은·비트코인도 다 떨어지는데”… 전 세계 돈 몰린 곳은",
+        "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+        "삼성물산서 15년 동안 ‘래미안’ 만들었던 전문가…국내 아파트 브랜드의 역사와 미래를 묻다"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "부동산 개발업 매출 1년새 8.7조 증발…종사자도 7300명 줄어",
+        "link": "https://www.mk.co.kr/news/realestate/12237686",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-18 13:13:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "부동산 개발업 매출 1년새 8.7조 증발…종사자도 7300명 줄어",
+          "link": "https://www.mk.co.kr/news/realestate/12237686",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 13:13:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "전국 부동산 등기 신청 감소 속 서울은 ‘역주행’…거래 흐름 엇갈려",
+          "link": "https://www.mk.co.kr/news/realestate/12237524",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 09:51:20",
+          "match_score": 37.49
+        },
+        {
+          "title": "성북구 월곡두산위브 84.766㎡ 11억 1500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12237456",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 09:00:24",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 하계동 극동 70.56㎡ 8억 8천만원 거래…최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12237457",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 09:00:24",
+          "match_score": 37.49
+        },
+        {
+          "title": "송파구 위례24단지(꿈에그린) 84.96㎡ 22억 9천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12237458",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-18 09:00:24",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대법원장",
+      "score": 31.2,
+      "article_count": 9,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "'曺탄핵소추 규탄' 서울대 학생총회 소집·로스쿨 성명(종합2보)",
+        "서울남부·북부지법 \"대법원장 탄핵 소추에 깊은 유감\"(종합2보)",
+        "與일각, '국민배당' 우려…김남국 \"돈으로 민심 얻으려는 정치\"(종합)"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "서울남부·북부지법 \"대법원장 탄핵 소추에 깊은 유감\"(종합2보)",
+        "link": "https://www.yna.co.kr/view/AKR20261218096952004",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-18 18:31:47",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "서울남부·북부지법 \"대법원장 탄핵 소추에 깊은 유감\"(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261218096952004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-18 18:31:47",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 47.3,
+      "article_count": 8,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+        "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
+        "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+        "link": "https://www.etnews.com/20261218000202",
+        "source": "전자신문",
+        "published_dt": "2026-12-18 10:50:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+          "link": "https://www.etnews.com/20261218000202",
+          "source": "전자신문",
+          "published_dt": "2026-12-18 10:50:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/18/GVRGKMRQGI4DIZJZMY4WCYTEMI/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-18 17:30:03",
+          "match_score": 37.3
+        },
+        {
+          "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이' - 블로터",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IT21SSjU1VUhVcnk0ZDdoeFVaRzJNdWNEcjVLSUxxMFBveDQwUzRhbXhkQWViWlQ4VXRwSURNdTh4VTlJTmc1RnNjdG1QZE5GdWtaTDNydEdqU0RkVWotWjFoc0h5SUlj0gFsQVVfeXFMT3RCeHd0Q2lGRnF2RGJvQ3RZRkUxcjZHVE1EU2t0ek1DQ0gxcFVEdjhCY0tOQ3owc0x5N1djSGFuRGtqSHJyUlVxamp1MUV1M1BRRTlsTXM2RTN0emYxcklNWVZYS29RdnhnYmF3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-18 14:52:05",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자와 손잡고 만든 AI칩…리벨리온, 국내 넘어 해외로 - 이지경제",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LRmpSeXkwa0xkVEtOMk02dk1sa3lJS2VPWUo4WUNFLUJwX01yNFJ0VGYzakVYRUFpQVd4dWdSbjZ2eWwzOFIyUmh3c01xQWVudWk0cDFjdndINDVOUXI4NTN6bEJMS0VZWDJqYmZR?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-18 13:43:59",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자, 2030년 DDR6 시대 예고…AI 서버용 저전력 메모리 시장 선점 나선다 - 제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jYlBuYlYyc1F5V3RzQmtSRUtpRnZzUGtSQnJhNWx1UUlqaHdrelFFaVpMWmdDeWpqV0RENVJiNDVvSlpKR3BiNVUwMFNadGR3ZTBtdkdOWGprZTc3Z05vakdiTlgtTWc?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-18 13:11:42",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "자회사",
+      "score": 34.1,
+      "article_count": 8,
+      "source_count": 5,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "카카오, 데이터센터 자회사서 636억원 회수…\"사업 영향 없어\"",
+        "넥슨 '데이브 더 다이버', 모드 공식 지원…내년 신작 소식",
+        "SK네트웍스, 1280억원에 FSK L&S 지분 100% 인수… “AI 연계 물류 사업 확대”"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "카카오, 데이터센터 자회사서 636억원 회수…\"사업 영향 없어\"",
+        "link": "https://www.yna.co.kr/view/AKR20261218157700017",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-18 18:09:21",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "카카오, 데이터센터 자회사서 636억원 회수…\"사업 영향 없어\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218157700017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-18 18:09:21",
+          "match_score": 37.67
+        },
+        {
+          "title": "토스, 자회사 토스플레이스 유상증자에 600억원 출자",
+          "link": "https://www.yna.co.kr/view/AKR20261218146700017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-18 17:00:53",
+          "match_score": 37.67
+        },
+        {
+          "title": "HLB 자회사 엘레바, 담관암 신약 '리픽투' 美 공식 출시",
+          "link": "https://www.etnews.com/20261218000153",
+          "source": "전자신문",
+          "published_dt": "2026-12-18 10:05:26",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "계열사",
+      "score": 32.5,
+      "article_count": 7,
+      "source_count": 5,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+        "라운드 일자부터 스코어까지… 골프존그룹, 개인정보 ‘릴레이’ 유출",
+        "우리금융, 정보보호센터 신설… 포용금융·영업력 강화"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+        "link": "https://www.yna.co.kr/view/AKR20261218164800008",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-18 19:38:18",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218164800008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-18 19:38:18",
+          "match_score": 37.67
+        },
+        {
+          "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TUNEUXpEenBsNGZILTJOZWF6MTVaMEE3Z1hOcTFGMTJIR015X0U2YzVtUnpFcmJuVFFjSTdzelRCRHVKdS1nYTZUUE9uaGNxLW5sc2RNbkVzdw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-18 17:45:11",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
