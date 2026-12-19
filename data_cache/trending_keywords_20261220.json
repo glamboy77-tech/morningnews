@@ -1,0 +1,493 @@
+{
+  "timestamp": "2026-12-20T06:03:14.720408",
+  "date": "20261220",
+  "data": [
+    {
+      "keyword": "대법원장 탄핵",
+      "reason": "탄핵 결의와 찬반 집회, 학생총회 논의가 이어졌습니다.",
+      "score": 44.28,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "4대 과기원도 대법원장 탄핵 시국선언 확산…광주과기원 동참",
+        "민주당 전남광주시당 당원대회…대법원장 탄핵 결의",
+        "주말 도심 대법원장 탄핵 찬반집회 맞서…\"사법부 독립\"vs\"개혁\""
+      ],
+      "representative_article": {
+        "title": "주말 도심 대법원장 탄핵 찬반집회 맞서…\"사법부 독립\"vs\"개혁\"",
+        "link": "https://www.yna.co.kr/view/AKR20261219054800004",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-19 17:56:25",
+        "match_score": 44.28
+      },
+      "related_articles": [
+        {
+          "title": "주말 도심 대법원장 탄핵 찬반집회 맞서…\"사법부 독립\"vs\"개혁\"",
+          "link": "https://www.yna.co.kr/view/AKR20261219054800004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 17:56:25",
+          "match_score": 44.28
+        },
+        {
+          "title": "4대 과기원도 대법원장 탄핵 시국선언 확산…광주과기원 동참",
+          "link": "https://www.yna.co.kr/view/AKR20261219034600017",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 12:23:11",
+          "match_score": 42.03
+        },
+        {
+          "title": "민주당 전남광주시당 당원대회…대법원장 탄핵 결의",
+          "link": "https://www.yna.co.kr/view/AKR20261219042100054",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 14:00:59",
+          "match_score": 41.88
+        },
+        {
+          "title": "이화여대도 학생총회 소집 요건 충족…대법원장 탄핵 안건 논의",
+          "link": "https://www.yna.co.kr/view/AKR20261219046700004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 15:22:01",
+          "match_score": 35.88
+        },
+        {
+          "title": "대법원장 탄핵 역풍... 김민석부터 위태롭다",
+          "link": "https://www.chosun.com/politics/2026/12/20/QP7NSEM7J5GPLJATUU6UD4A5YI/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-20 05:00:00",
+          "match_score": 32.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "reason": "미국 투자와 HBM4 증산, 중국의 메모리 계약 관련 기사가 나왔습니다.",
+      "score": 44.16,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
+        "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 - 시사프리즘",
+        "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증' - 이코노미트리뷴"
+      ],
+      "representative_article": {
+        "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증' - 이코노미트리뷴",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-19 12:00:00",
+        "match_score": 44.16
+      },
+      "related_articles": [
+        {
+          "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증' - 이코노미트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 12:00:00",
+          "match_score": 44.16
+        },
+        {
+          "title": "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
+          "link": "https://www.etnews.com/20261219000062",
+          "source": "전자신문",
+          "published_dt": "2026-12-19 17:40:18",
+          "match_score": 38.79
+        },
+        {
+          "title": "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 - 시사프리즘",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsa0dWaU42eDFRV2lPUHVGdGY0dHBrRG10MGdnbHdweE5BNWtYT1c0cVV0MFRaYVBGRzJfc2haSVE5QzJSdE5tTHpnQmg4S1BsaE1SazAydXQ2eUVlQ2dvNGdHTjVXNVln?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 17:20:50",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "여의도·압구정 등 정비사업과 강남 재건축 부담이 보도됐습니다.",
+      "score": 38.91,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 - 더구루"
+      ],
+      "representative_article": {
+        "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 - 더구루",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-20 00:00:07",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-20 00:00:07",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "한미정상회담",
+      "score": 32.3,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "[한미정상회담] 李대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+        "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
+        "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "[한미정상회담] 李대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+        "link": "https://www.yna.co.kr/view/AKR20261219061400001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-19 22:52:28",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "[한미정상회담] 李대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+          "link": "https://www.yna.co.kr/view/AKR20261219061400001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 22:52:28",
+          "match_score": 38.67
+        },
+        {
+          "title": "美 백악관, 한미정상회담 앞두고 '알래스카 LNG' 또 언급",
+          "link": "https://www.etnews.com/20261219000003",
+          "source": "전자신문",
+          "published_dt": "2026-12-19 08:30:50",
+          "match_score": 37.49
+        },
+        {
+          "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+          "link": "https://www.yna.co.kr/view/AKR20261219027200071",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 10:18:40",
+          "match_score": 29.68
+        },
+        {
+          "title": "[한미정상회담] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견",
+          "link": "https://www.yna.co.kr/view/AKR20261219047400003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-19 16:43:32",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 33.0,
+      "article_count": 6,
+      "source_count": 2,
+      "categories": [
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
+        "“증시 반등땐 다시 반도체?”…반토막 난 삼전닉스 노리는 개미들, 이게 맞나?",
+        "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 - 시사프리즘"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 - 시사프리즘",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsa0dWaU42eDFRV2lPUHVGdGY0dHBrRG10MGdnbHdweE5BNWtYT1c0cVV0MFRaYVBGRzJfc2haSVE5QzJSdE5tTHpnQmg4S1BsaE1SazAydXQ2eUVlQ2dvNGdHTjVXNVln?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-19 17:20:50",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 - 시사프리즘",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsa0dWaU42eDFRV2lPUHVGdGY0dHBrRG10MGdnbHdweE5BNWtYT1c0cVV0MFRaYVBGRzJfc2haSVE5QzJSdE5tTHpnQmg4S1BsaE1SazAydXQ2eUVlQ2dvNGdHTjVXNVln?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 17:20:50",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자·SK하이닉스 호황 2년 뒤 끝난다?…KB증권 “공급 과잉 우려 시기상조” - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OY1BxOWY0SGZmQURNbjU1WnRoUF84UHJkcFV6YkJPd3RaTzBmaUVuTVlsWE5lS2xVSXd6bjlJbTRsdFhhejBHcm94UnJjNVlUYlNVNWtWc09TUVNiNlFOVVdfdHpOelRZalIwWU93?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 11:10:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자, 30년 텍사스 여정 새 장 ‘181조 베팅’… 갈 길 바쁜 국내 규제 - 미디어펜",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RWkYwaURrTk5qZHN6cnExQUgzbmtCYkI1VFJSSG9MQWVxY0FFMzBEM0Yxd3g5UlpmTHdPY2pVQ1U2X29QbF8wS1doaDhiTnZKVmdiRNIBWEFVX3lxTE93ekNFTkRHd1lUVFdCb2RXNjg4ZzlRTFRHTDMxWGM2WlphSllvcm92cndrRjNPeG94QnMyd1Y2alY4R0RzOVB0RVI5S0lCWFNoZ291bnItSUw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 09:24:14",
+          "match_score": 36.96
+        },
+        {
+          "title": "[집중분석] 전대미문의 실적 써가는 삼성전자…메모리 슈퍼사이클 그 이후의 승부수 - 더퍼블릭",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10emYzZkE1M1htQXNXR1pXM3JQYmNiSGNkQ2tYcV9OWndsaTRSRmpleWU5OUYxWXBBRjRBRFJ6aHVkdlU1RGdEN2FGeERrd0xzcjJKQkdPdVQ0U0l2cWR0VEExbjJvV09obkNN0gFvQVVfeXFMTktsUkpGc3UxeEhoZy1rYndqSW1tMlFZRE9JUHJ4TVdFVVlvVjR3UmYtZUZNQV9mdDZXZUp1NzgyZmhlcFdDeXJITm5taGJON2Q1QUU3SEItdEN2RnluU3VwMGFYRjI2Vm5RelBKNFln?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 09:05:08",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "트럼프",
+      "score": 28.2,
+      "article_count": 5,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "[한미정상회담] 李대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+        "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
+        "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+        "link": "https://www.yna.co.kr/view/AKR20261219027200071",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-19 10:18:40",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+          "link": "https://www.yna.co.kr/view/AKR20261219027200071",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 10:18:40",
+          "match_score": 38.67
+        },
+        {
+          "title": "미 연준, 금리 동결…트럼프 \"바보 같은 사람\" 파월 저격 - JTBC",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sU1JtbHpMdUFTQkxSSlR6NjNTQ0ttZ3U5NE1KOHZidmF5LThvb0NwdGs0aHlSLVBEZWVkTXd5UGtJb2FvbDBjQnFCUi1XQi03V1lfQlE5RlJYbFpxOGVOMzNxZy04ZW9ETmxIRm9yekdVclRrc0REdnI1RQ?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-20 01:26:14",
+          "match_score": 36.96
+        },
+        {
+          "title": "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
+          "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/20/P62N4BEGEBGHROIJLKBR65QGEQ/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-20 05:30:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 29.0,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 - 더구루",
+        "“수십억대 아파트만 이러는 줄 알았죠”…서울 6억대까지 번진 집주인 대출",
+        "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 - 더구루",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-20 00:00:07",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심 - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-20 00:00:07",
+          "match_score": 37.71
+        },
+        {
+          "title": "[속보]중계그린아파트 재건축, 조합설립을 위한 준비 ‘착착’...추진위원회 제 규정 제정· 협력업체 선정 - 하우징타임즈",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56eFd6MHZhblVXeXBTX2xLaUZJb0pOWkVMTm5NYXhUS3dZZEZnMEZiaE9CZHBtUTJsU2J0SnptXzExbU9kekk1QnItVVA4eWUtNTl4MEdtalEwWE5CQmhSQXUtSm5lcmZzdmJzeVBVdEQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-19 12:25:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "“수십억대 아파트만 이러는 줄 알았죠”…서울 6억대까지 번진 집주인 대출",
+          "link": "https://www.mk.co.kr/news/realestate/12238430",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-19 19:56:01",
+          "match_score": 37.49
+        },
+        {
+          "title": "이제 집 살 타이밍 시작? 2주 연속 하락한 서울 아파트값 - 네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oaktGVWg0eWszeFgyOXFYbHVxbkhDa0tfa0t1R2JKa1oxdEkwT0E2SmZUcUVIQXVPQUtxLW43eDhEenpJQk1xdS1JSFd6LXdwa3c?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-20 01:47:41",
+          "match_score": 36.96
+        },
+        {
+          "title": "기존 시세 2배 넘은 아파트 분양가 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11bzN2R1didE9Rb0lVT1U5eEZhLXR2X0JNaFRNUjQtLXhZWTR4UW55TW9lRmxUZE5XTTM5VHBPRmgxejNzRnVWTGg2dTA1ejA2MzRRRVZPRlRjNVE?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-19 21:44:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "잇따라",
+      "score": 20.6,
+      "article_count": 4,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "4대 과기원도 대법원장 탄핵 시국선언 확산…광주과기원 동참",
+        "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+        "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+        "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+        "source": "AI타임스",
+        "published_dt": "2026-12-20 05:22:01",
+        "match_score": 29.09
+      },
+      "related_articles": [
+        {
+          "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+          "source": "AI타임스",
+          "published_dt": "2026-12-20 05:22:01",
+          "match_score": 29.09
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전남광주",
+      "score": 22.7,
+      "article_count": 4,
+      "source_count": 3,
+      "categories": [
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "김민석 \"어려운 시기…DJ 같은 지혜·단단함으로 문제 해결\"",
+        "민주당 전남광주시당 당원대회…대법원장 탄핵 결의",
+        "'반도체특별시' 전남광주 공간전략 짠다…산단·주거·교통·교육 잇는다"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "민주당 전남광주시당 당원대회…대법원장 탄핵 결의",
+        "link": "https://www.yna.co.kr/view/AKR20261219042100054",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-19 14:00:59",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "민주당 전남광주시당 당원대회…대법원장 탄핵 결의",
+          "link": "https://www.yna.co.kr/view/AKR20261219042100054",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-19 14:00:59",
+          "match_score": 37.67
+        },
+        {
+          "title": "'반도체특별시' 전남광주 공간전략 짠다…산단·주거·교통·교육 잇는다",
+          "link": "https://www.etnews.com/20261218000125",
+          "source": "전자신문",
+          "published_dt": "2026-12-19 09:30:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "전남광주 전세 7주째 하락…서울은 9.8% 급등 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wcm11ci1JdzZDUHdBTUJKOU9nbEZDYXpIcGF2N2xvTXVxZlJ0QkphM3VmbGtPbnJMekdLNXBHWGR0RmxmQktvZDNOcTZBSm8yLVRmX0EweFpGYVpwWXJ5SDJWSGNtYzJyV3Rmdlh6Zw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-19 12:18:06",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "SK하이닉스",
+      "score": 21.4,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
+        "“증시 반등땐 다시 반도체?”…반토막 난 삼전닉스 노리는 개미들, 이게 맞나?",
+        "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증' - 이코노미트리뷴"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증' - 이코노미트리뷴",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-19 12:00:00",
+        "match_score": 42.36
+      },
+      "related_articles": [
+        {
+          "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증' - 이코노미트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 12:00:00",
+          "match_score": 42.36
+        },
+        {
+          "title": "삼성전자·SK하이닉스 호황 2년 뒤 끝난다?…KB증권 “공급 과잉 우려 시기상조” - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OY1BxOWY0SGZmQURNbjU1WnRoUF84UHJkcFV6YkJPd3RaTzBmaUVuTVlsWE5lS2xVSXd6bjlJbTRsdFhhejBHcm94UnJjNVlUYlNVNWtWc09TUVNiNlFOVVdfdHpOelRZalIwWU93?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-19 11:10:00",
+          "match_score": 42.36
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
