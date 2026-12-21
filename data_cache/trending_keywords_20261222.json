@@ -1,0 +1,515 @@
+{
+  "timestamp": "2026-12-22T06:02:28.568422",
+  "date": "20261222",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "수출통제 우려와 산업·시장 관련 보도가 이어졌습니다.",
+      "score": 38.4,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "호남권반도체산단 토허제 94% 축소…부동산거래 숨통 트이나",
+        "中, 3년 5개월만에 ‘반도체 핵심 원료’ 갈륨 美에 수출"
+      ],
+      "representative_article": {
+        "title": "中, 3년 5개월만에 ‘반도체 핵심 원료’ 갈륨 美에 수출",
+        "link": "https://www.donga.com/news/Inter/article/all/20261221/135237246/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-21 11:20:00",
+        "match_score": 38.4
+      },
+      "related_articles": [
+        {
+          "title": "中, 3년 5개월만에 ‘반도체 핵심 원료’ 갈륨 美에 수출",
+          "link": "https://www.donga.com/news/Inter/article/all/20261221/135237246/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-21 11:20:00",
+          "match_score": 38.4
+        },
+        {
+          "title": "호남권반도체산단 토허제 94% 축소…부동산거래 숨통 트이나",
+          "link": "https://www.yna.co.kr/view/AKR20261221119700054",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-21 15:35:27",
+          "match_score": 35.97
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "1기 신도시와 서울·지방 정비사업 소식이 나왔습니다.",
+      "score": 40.5,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "내년 1기 신도시 10만가구 재건축 길 열린다",
+        "1기 신도시 재건축 '온도차'…경기 '순항' 인천은 '삐걱' - 뉴스토마토",
+        "GS건설 올 재건축 수주 11조 돌파"
+      ],
+      "representative_article": {
+        "title": "내년 1기 신도시 10만가구 재건축 길 열린다",
+        "link": "https://www.mk.co.kr/news/realestate/12239590",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-21 17:43:59",
+        "match_score": 40.5
+      },
+      "related_articles": [
+        {
+          "title": "내년 1기 신도시 10만가구 재건축 길 열린다",
+          "link": "https://www.mk.co.kr/news/realestate/12239590",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 17:43:59",
+          "match_score": 40.5
+        },
+        {
+          "title": "1기 신도시 재건축 '온도차'…경기 '순항' 인천은 '삐걱' - 뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZzFrQVJSTDF3eTFvZnZPa3poeGRiSVdZZ0pUOXItaXh2akFHeXZCX2lnUGdmUUZCalE3VGJEZVJmcENoUnQ1WHB5Q0RxSnFOX0F1aGdhU1NwX01Za3NHaA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-21 17:48:56",
+          "match_score": 40.41
+        },
+        {
+          "title": "부천 중동신도시 통합재건축 ‘순항’…4개 마을 예비사업시행자 지정 - 경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMGpPMExEQUt3M3pzV1pndHNDY1NGS0Y5NU1pcV9nMkU5R1BkN2hodTdtZUhIOUc3LWRSeDFWckdPM2MxQWZYdHhndlVrQ0NCaDhwUmJFeHA2Q0U?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-21 10:47:19",
+          "match_score": 38.91
+        },
+        {
+          "title": "GS건설 올 재건축 수주 11조 돌파",
+          "link": "https://www.mk.co.kr/news/realestate/12239420",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 16:35:50",
+          "match_score": 30.2
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "GTX-A",
+      "reason": "전 구간 개통과 삼성역 무정차 통과 일정이 언급됐습니다.",
+      "score": 43.9,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "빠르면 내년 5월 GTX-A 전구간 뚫린다",
+        "1년 밀린 GTX-A 전 구간 개통…내년 5~6월 삼성역 ‘무정차 통과’"
+      ],
+      "representative_article": {
+        "title": "1년 밀린 GTX-A 전 구간 개통…내년 5~6월 삼성역 ‘무정차 통과’",
+        "link": "https://www.mk.co.kr/news/society/12239426",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-21 16:37:44",
+        "match_score": 43.9
+      },
+      "related_articles": [
+        {
+          "title": "1년 밀린 GTX-A 전 구간 개통…내년 5~6월 삼성역 ‘무정차 통과’",
+          "link": "https://www.mk.co.kr/news/society/12239426",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 16:37:44",
+          "match_score": 43.9
+        },
+        {
+          "title": "빠르면 내년 5월 GTX-A 전구간 뚫린다",
+          "link": "https://www.mk.co.kr/news/realestate/12239544",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 17:36:31",
+          "match_score": 40.89
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전세난",
+      "reason": "공급 감소 우려와 서울 미리내집 공급 소식이 나왔습니다.",
+      "score": 38.91,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "[기획] 내년 전세난 더 무섭다…공급 절벽에 재건축 이주까지 - 매일일보",
+        "전세난 속 서울 ‘미리내집’ 823가구 풀린다…역대 최대"
+      ],
+      "representative_article": {
+        "title": "[기획] 내년 전세난 더 무섭다…공급 절벽에 재건축 이주까지 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NRUJEb3VvNTZNSkY0ZUlsUkthXzRpTHNUWExyQThZSlptNlpLdktEa0Y5TjQ0OTNZRHZrS1pGMmhNWXJsMXhSTVhZS0RJWjF0czliUEdPNjVRZGpaZlVJcThuWEs?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-21 15:22:16",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "[기획] 내년 전세난 더 무섭다…공급 절벽에 재건축 이주까지 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NRUJEb3VvNTZNSkY0ZUlsUkthXzRpTHNUWExyQThZSlptNlpLdktEa0Y5TjQ0OTNZRHZrS1pGMmhNWXJsMXhSTVhZS0RJWjF0czliUEdPNjVRZGpaZlVJcThuWEs?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-21 15:22:16",
+          "match_score": 38.91
+        },
+        {
+          "title": "전세난 속 서울 ‘미리내집’ 823가구 풀린다…역대 최대",
+          "link": "https://www.mk.co.kr/news/realestate/12239122",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 11:45:59",
+          "match_score": 31.49
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 69.9,
+      "article_count": 17,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
+        "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "12월 2주차 대구 아파트 전세 상승, 매매는 하락…경북은 매매·전세 동반 약세 - 영남경제"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "link": "https://www.etnews.com/20261221000387",
+        "source": "전자신문",
+        "published_dt": "2026-12-21 18:13:09",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+          "link": "https://www.etnews.com/20261221000387",
+          "source": "전자신문",
+          "published_dt": "2026-12-21 18:13:09",
+          "match_score": 37.49
+        },
+        {
+          "title": "새해 첫달부터 입주 반토막 … 서울아파트는 465가구뿐",
+          "link": "https://www.mk.co.kr/news/realestate/12239418",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 16:35:49",
+          "match_score": 37.49
+        },
+        {
+          "title": "내년 1월 입주아파트 올해의 ‘반토막’…서울은 고작 465가구뿐",
+          "link": "https://www.mk.co.kr/news/realestate/12239113",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 11:33:39",
+          "match_score": 37.49
+        },
+        {
+          "title": "압구정동 현대2차 97억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238969",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:18",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 방학동 삼익세라믹아파트 58.77㎡ 4억 4800만원 거래…최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238973",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:18",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 84.5,
+      "article_count": 17,
+      "source_count": 3,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "호남권반도체산단 토허제 94% 축소…부동산거래 숨통 트이나",
+        "새해 첫달부터 입주 반토막 … 서울아파트는 465가구뿐",
+        "\"울산 국평 10억 시대 열리나 \"…야음동 옛 홈플러스 부지 42층 복합단지 개발"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "호남권반도체산단 토허제 94% 축소…부동산거래 숨통 트이나",
+        "link": "https://www.yna.co.kr/view/AKR20261221119700054",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-21 15:35:27",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "호남권반도체산단 토허제 94% 축소…부동산거래 숨통 트이나",
+          "link": "https://www.yna.co.kr/view/AKR20261221119700054",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-21 15:35:27",
+          "match_score": 37.67
+        },
+        {
+          "title": "영등포구 현대6차 50.55㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238979",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:29",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 쌍문동 삼익세라믹 42.93㎡, 최근 3년 신고가 3억 8500만원 거래 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238974",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 창동 신창 49.77㎡ 4억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238975",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 중계무지개 49.54㎡, 7억 4천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238976",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "시스템",
+      "score": 44.9,
+      "article_count": 13,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "새마을금고, 상시감시 악성앱 탐지 시스템 도입…상호금융 최초",
+        "이슬람 사원 통해 중동으로…메를로랩, EMS로 글로벌 시장 '노크'",
+        "우리은행, 전사 'AI 에이전트' 도입…기업여신 40% 빨라진다"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "새마을금고, 상시감시 악성앱 탐지 시스템 도입…상호금융 최초",
+        "link": "https://www.yna.co.kr/view/AKR20261221127000002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-21 15:58:13",
+        "match_score": 28.68
+      },
+      "related_articles": [
+        {
+          "title": "새마을금고, 상시감시 악성앱 탐지 시스템 도입…상호금융 최초",
+          "link": "https://www.yna.co.kr/view/AKR20261221127000002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-21 15:58:13",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신고가",
+      "score": 61.0,
+      "article_count": 11,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "영등포구 현대6차 50.55㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+        "도봉구 쌍문동 삼익세라믹 42.93㎡, 최근 3년 신고가 3억 8500만원 거래 [MAI부동산]",
+        "도봉구 창동 신창 49.77㎡ 4억 2천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "도봉구 쌍문동 삼익세라믹 42.93㎡, 최근 3년 신고가 3억 8500만원 거래 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12238974",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-21 09:15:28",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "도봉구 쌍문동 삼익세라믹 42.93㎡, 최근 3년 신고가 3억 8500만원 거래 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238974",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 중계무지개 49.54㎡, 7억 4천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238976",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "동대문구 이문동 현대 59.92㎡ 10억 1500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238970",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:18",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 도봉동 럭키 84.86㎡ 6억 6천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238971",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:18",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 도봉동 서원 49.77㎡ 4억 9500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238972",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:18",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 65.9,
+      "article_count": 11,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "영등포구 현대6차 50.55㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+        "도봉구 쌍문동 삼익세라믹 42.93㎡, 최근 3년 신고가 3억 8500만원 거래 [MAI부동산]",
+        "도봉구 창동 신창 49.77㎡ 4억 2천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "영등포구 현대6차 50.55㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12238979",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-21 09:15:29",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "영등포구 현대6차 50.55㎡ 10억원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238979",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:29",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 쌍문동 삼익세라믹 42.93㎡, 최근 3년 신고가 3억 8500만원 거래 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238974",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 창동 신창 49.77㎡ 4억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238975",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 중계무지개 49.54㎡, 7억 4천만원 `최근 3년 신고가` [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238976",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 하계동 학여울청구 59.4㎡ 8억 4300만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12238977",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-21 09:15:28",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "플랫폼",
+      "score": 44.2,
+      "article_count": 10,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "나라살림 한눈에 보고 AI로 분석…'모두의 재정' 공개",
+        "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+        "[2026년 하반기 혁신상품 대상]“AI 에이전트·제로트러스트·피지컬AI”…현장에서 증명하는 실행의 시대"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "패션 플랫폼, 크리에이터 커머스 1000억원 시대…“콘텐츠가 매출이 된다”",
+        "link": "https://www.etnews.com/20261221000269",
+        "source": "전자신문",
+        "published_dt": "2026-12-21 16:00:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "패션 플랫폼, 크리에이터 커머스 1000억원 시대…“콘텐츠가 매출이 된다”",
+          "link": "https://www.etnews.com/20261221000269",
+          "source": "전자신문",
+          "published_dt": "2026-12-21 16:00:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "항만용 블록체인 플랫폼 등 부산 특화 3개 플랫폼 상용화",
+          "link": "https://www.etnews.com/20261221000187",
+          "source": "전자신문",
+          "published_dt": "2026-12-21 16:00:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "[부산형 앵커사업 오픈-UIC] 국립한국해양대, 조선해양산업 혁신 플랫폼으로 도약",
+          "link": "https://www.etnews.com/20261221000166",
+          "source": "전자신문",
+          "published_dt": "2026-12-21 14:00:00",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
