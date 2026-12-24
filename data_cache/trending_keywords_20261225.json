@@ -1,0 +1,529 @@
+{
+  "timestamp": "2026-12-25T06:03:31.680743",
+  "date": "20261225",
+  "data": [
+    {
+      "keyword": "공공기관 이전",
+      "reason": "지방 이전 계획에 대한 지역·기관의 반발과 유치 움직임이 다뤄짐",
+      "score": 32.09,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "李대통령 “공공기관 이전, 개별 이해관계 넘어 국가 균형발전 동참해야”"
+      ],
+      "representative_article": {
+        "title": "李대통령 “공공기관 이전, 개별 이해관계 넘어 국가 균형발전 동참해야”",
+        "link": "https://www.etnews.com/20261224000161",
+        "source": "전자신문",
+        "published_dt": "2026-12-24 15:01:43",
+        "match_score": 32.09
+      },
+      "related_articles": [
+        {
+          "title": "李대통령 “공공기관 이전, 개별 이해관계 넘어 국가 균형발전 동참해야”",
+          "link": "https://www.etnews.com/20261224000161",
+          "source": "전자신문",
+          "published_dt": "2026-12-24 15:01:43",
+          "match_score": 32.09
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "석유 최고가격",
+      "reason": "가격 동결과 정유사 손실보전 관련 보도가 반복됨",
+      "score": 47.1,
+      "article_count": 6,
+      "source_count": 4,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+        "'석유 최고가격제' 정유사에 1조 손실보상",
+        "정부, 14차 석유 최고가격 동결…정유사 3분기 손실보전금 1조78억원"
+      ],
+      "representative_article": {
+        "title": "정부, 14차 석유 최고가격 동결…정유사 3분기 손실보전금 1조78억원",
+        "link": "https://www.etnews.com/20261224000189",
+        "source": "전자신문",
+        "published_dt": "2026-12-24 18:00:00",
+        "match_score": 47.1
+      },
+      "related_articles": [
+        {
+          "title": "정부, 14차 석유 최고가격 동결…정유사 3분기 손실보전금 1조78억원",
+          "link": "https://www.etnews.com/20261224000189",
+          "source": "전자신문",
+          "published_dt": "2026-12-24 18:00:00",
+          "match_score": 47.1
+        },
+        {
+          "title": "14차 석유 최고가격 동결… 정유사 3분기 손실보전금 1조78억원",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/24/GRRTOYRTMNTDGOLCHAYWGY3CHE/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-24 18:00:00",
+          "match_score": 46.9
+        },
+        {
+          "title": "석유 최고가격 동결… 산업부 “국제유가 안정세, 단계적 정상화 검토” - 메트로신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSzkxbnRacFk0SWFxeWsxR3c3NmtNRTJ4NHh1SUxsR19YeGJUaTRrTW1RYkw3MlMzT1l3RVc4bVJFbjVrVXVKbEJNNUpNdGpqa1RlQThhZW5CandsekNJdA?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-24 17:30:00",
+          "match_score": 42.36
+        },
+        {
+          "title": "올해 마지막 석유 최고가격 동결… 정유사 손실 보전에 1조원 추가 투입",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/24/U4QRGJ5M5FFIXJJXC46SVHJIYU/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-24 18:00:00",
+          "match_score": 37.9
+        },
+        {
+          "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+          "link": "https://www.mk.co.kr/news/economy/12242472",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-24 18:01:00",
+          "match_score": 35.26
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국민연금",
+      "reason": "국내주식 투자 비중과 환헤지 운용 방침이 보도됨",
+      "score": 43.0,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
+        "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장"
+      ],
+      "representative_article": {
+        "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장",
+        "link": "https://www.chosun.com/economy/stock-finance/2026/12/24/GU2DCOJYMJRDCZLGGNQWEYRRGA/",
+        "source": "조선일보-경제",
+        "published_dt": "2026-12-24 21:08:39",
+        "match_score": 43.0
+      },
+      "related_articles": [
+        {
+          "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장",
+          "link": "https://www.chosun.com/economy/stock-finance/2026/12/24/GU2DCOJYMJRDCZLGGNQWEYRRGA/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-24 21:08:39",
+          "match_score": 43.0
+        },
+        {
+          "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
+          "link": "https://www.mk.co.kr/news/economy/12242659",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-24 21:13:55",
+          "match_score": 41.26
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전세난",
+      "reason": "전세 매물과 수도권 세입자 부담 관련 보도가 이어짐",
+      "score": 41.76,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "수도권으로 번진 전세난…세입자 부담 커지나 - 더구루"
+      ],
+      "representative_article": {
+        "title": "수도권으로 번진 전세난…세입자 부담 커지나 - 더구루",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LTmlUckE1c3RyOEY3TUhGZEhrU1J4T0lBaEY0MDNUUFlyTTJUWTJmcmJLT0FsSERmLS1lWUVqU2NlOFlodklfb1FIUVB0UElIY0ZVZFdXM29UT2JFN3ltQXZITQ?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-25 00:00:40",
+        "match_score": 41.76
+      },
+      "related_articles": [
+        {
+          "title": "수도권으로 번진 전세난…세입자 부담 커지나 - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LTmlUckE1c3RyOEY3TUhGZEhrU1J4T0lBaEY0MDNUUFlyTTJUWTJmcmJLT0FsSERmLS1lWUVqU2NlOFlodklfb1FIUVB0UElIY0ZVZFdXM29UT2JFN3ltQXZITQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 00:00:40",
+          "match_score": 41.76
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 77.3,
+      "article_count": 14,
+      "source_count": 9,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+        "트럼프 “반도체 통제법, 대규모 무역전쟁 부를것” 거부권 시사",
+        "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261224035951008",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-24 16:16:57",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261224035951008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-24 16:16:57",
+          "match_score": 37.67
+        },
+        {
+          "title": "동부건설, ‘4446억원 규모’ 앰코 반도체 산업시설 증축공사 계약",
+          "link": "https://www.mk.co.kr/news/realestate/12242562",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-24 17:46:47",
+          "match_score": 37.49
+        },
+        {
+          "title": "3분기 건설계약 77조원 … 반도체 훈풍에 28% 급증",
+          "link": "https://www.mk.co.kr/news/realestate/12242471",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-24 17:22:13",
+          "match_score": 37.49
+        },
+        {
+          "title": "반도체 훈풍에 3분기 건설 계약액 77조…1년 새 28% 늘었다",
+          "link": "https://www.mk.co.kr/news/realestate/12242087",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-24 11:51:06",
+          "match_score": 37.49
+        },
+        {
+          "title": "트럼프 “반도체 통제법, 대규모 무역전쟁 부를것” 거부권 시사",
+          "link": "https://www.donga.com/news/Inter/article/all/20261225/135264911/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-25 01:40:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국제유",
+      "score": 64.8,
+      "article_count": 11,
+      "source_count": 4,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+        "'석유 최고가격제' 정유사에 1조 손실보상",
+        "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+        "link": "https://www.yna.co.kr/view/AKR20261225006100072",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-25 05:32:07",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+          "link": "https://www.yna.co.kr/view/AKR20261225006100072",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-25 05:32:07",
+          "match_score": 37.67
+        },
+        {
+          "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+          "link": "https://www.yna.co.kr/view/AKR20261224116100003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-24 18:00:02",
+          "match_score": 37.67
+        },
+        {
+          "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓ - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBENHd5TGZ3MFg3N283SllUY19GYmlmQjdYbHpDaDZPT2NvNHB2dENBb3ROZkdsek5BcUxFZXg3OF8yNjRReXRZRkdsVXFxQkcwZ2c?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-25 05:32:07",
+          "match_score": 36.96
+        },
+        {
+          "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aVFFCZXZQYmpqTElmMDJzSHh5SnByYk1nY2hyeTJIdlVYNEgyMnczT2huX3hVRGUwdWY3ZjdLaE02SUlHWWQ3b2NfNFdodkhteXVXTFZVcS00a1XSAWBBVV95cUxPMnhpbzZ0MG9kTGwwTDFNZFFmQVpITGJ6alJsMC13MDFuNVJ2MU1BM203bTYxQThPUTJsX0lsMUQ0eVNFblp5ZURfTTRIV0YtREVBTlNJemhIWjdIaTBydmQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-24 18:00:02",
+          "match_score": 36.96
+        },
+        {
+          "title": "석유 최고가, 2주 더 동결‥국제유가 보며 단계적 종료 수순 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dTVJRlRHQXdncGdTY2MyeWNTbllHVllpckRCem9UTnZqS080RmIzRjlzNjluV0x5Qml3dmZOMWxQSmxKcEtWYkRTbmRwRnh6VmM3Q0ZYdDFmTUJYckJ3Wk1fWDd4QmJBUTFWRnNmZFdlLTlYTFHSAXZBVV95cUxNelZabU9XZ1F6R0FhamxKMUVhc0laNFoydFB6cWNHb1NFTG1xQUNZU1ZGbk9QcEw2czFOQkMwdjl6TUJrQ2lSeHBGSnQtemZGVDZjandjWExOeHR0aVktM2Fyc1JpR003a01QUnV2QUVCRGgxZk93?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-24 18:29:27",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대법원장",
+      "score": 42.8,
+      "article_count": 11,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "출구 못 찾는 與…대학생엔 거듭 대화 손짓·曺 공세수위는 높여(종합)",
+        "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
+        "장동혁, '조희대 탄핵 반대' 이틀째 도보투쟁…평택서 시국선언"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
+        "link": "https://www.yna.co.kr/view/AKR20261224174200004",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-25 05:00:00",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
+          "link": "https://www.yna.co.kr/view/AKR20261224174200004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-25 05:00:00",
+          "match_score": 38.67
+        },
+        {
+          "title": "대법원장 탄핵 관련 연세대 미래캠퍼스 비상 학생총회 소집 의결",
+          "link": "https://www.yna.co.kr/view/AKR20261224152600062",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-24 17:19:53",
+          "match_score": 37.67
+        },
+        {
+          "title": "대구·경북 대학가 대법원장 탄핵 반대 총회 추진 속 찬성 집회",
+          "link": "https://www.yna.co.kr/view/AKR20261224143600053",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-24 17:18:52",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "score": 46.2,
+      "article_count": 9,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "서울 공급 속도전 … 뉴타운 부활에 올 3만가구 첫삽",
+        "군포시, 노후계획도시 재건축 4개 구역 특별정비구역 심의 통과 > 뉴스 - 더코리아",
+        "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로 - 매일일보"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "군포시, 노후계획도시 재건축 4개 구역 특별정비구역 심의 통과 > 뉴스 - 더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91YWo5c09rUk5TSmNDTVE0U2tmWlQ1TDJnOEJPcEttdGUxMFdmUGluVXdNdUFQMjNtTzNONzZSUUhZTG9hYmZEZ1JhRQ?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-24 21:02:54",
+        "match_score": 38.01
+      },
+      "related_articles": [
+        {
+          "title": "군포시, 노후계획도시 재건축 4개 구역 특별정비구역 심의 통과 > 뉴스 - 더코리아",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91YWo5c09rUk5TSmNDTVE0U2tmWlQ1TDJnOEJPcEttdGUxMFdmUGluVXdNdUFQMjNtTzNONzZSUUhZTG9hYmZEZ1JhRQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-24 21:02:54",
+          "match_score": 38.01
+        },
+        {
+          "title": "서울 재개발·재건축 3만1188가구 착공…1년 새 2배로 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QMXpHT0s2eTlsV0k2UG1senQ1TWJ5bVFfb0xsdHBkOVR6Smp4clFscmUydWZGY1R1VzZfVXpiTU9Xamh0bEtUaVliemstYUxKR3lQb2trLXlCWnpnTHNCOFFwQmc?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-24 17:35:45",
+          "match_score": 38.01
+        },
+        {
+          "title": "경남도, 24일부터 재개발·재건축 표준정관 제정·시행 - 한국주택경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMjJVUlkzRVQ1UjZQZnJRVlo4VEY3RHdHVGNBTWRIdzNGUWJadkhGRGlKN1RfZUpyOHVSVGZKQVRxbmF3NnNrSjJrMkJ0N2RPU0YxVVhwd1cyakx5YlVWaWRFSjlKZVNz?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-24 12:17:55",
+          "match_score": 38.01
+        },
+        {
+          "title": "'재건축 찬바람'에 은마 30억선 깨졌다...서울 집값 4주째 하락 - ABC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85U2kxWmhyMGZhbFVQOHJzeDluMUhyTnhaZGFIYzB3WjhfSU4tOXJ1bjQwQWkwQ0tlTjlucmdmWmxCWnA3Nmg0Qi1rM0NqSXB3UzNaYnBCUkJzZGdnX2oxTkNoUdIBZ0FVX3lxTFBvcWhITF9RWFBGWVJ3YUFXamFtWkM5UmRtMVJ4R2FuNXJRYXcwaXJ6UkwxdElpSndNVjd0TWszTVNsQllNeWUyYzVWeW5VRXVjNy10YVRlVTF2U080c3ZWYmNCeHpEY2s?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 05:48:03",
+          "match_score": 37.71
+        },
+        {
+          "title": "압구정3구역 재건축 5,229세대 통합심의 통과, 현대아파트 조합원이 분양신청 전에 꼭 알아야 할 5가지 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HV0tMR0JuNDgtblNkUUtobThIdVlVSGpBMEQzV2h3OGVRQmNSeWxRZXNZWjUzSDgycmpUYWpRMVFkU0ROQk9yTHBYNjFFLS1wTEE0emd5YmtuRWhya0VTUG1wR2VOSjRWcURSQ2UtdmNvZ1JPLVBrbW9uTV8?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-24 17:04:00",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "민주당",
+      "score": 41.0,
+      "article_count": 8,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "민주당 전남광주시당, 초광역 통합의료체계 구축 제안",
+        "86세대 내부서도 “민주주의 파괴 눈감는 민주당, 부끄럽다”",
+        "정점식, 민주당에 \"여야 합의로 '曺 탄핵안' 철회하자\" 제안"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "민주당 전남광주시당, 초광역 통합의료체계 구축 제안",
+        "link": "https://www.yna.co.kr/view/AKR20261224129000054",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-24 16:18:28",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "민주당 전남광주시당, 초광역 통합의료체계 구축 제안",
+          "link": "https://www.yna.co.kr/view/AKR20261224129000054",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-24 16:18:28",
+          "match_score": 37.67
+        },
+        {
+          "title": "정점식, 민주당에 \"여야 합의로 '曺 탄핵안' 철회하자\" 제안",
+          "link": "https://www.yna.co.kr/view/AKR20261224075500001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-24 13:54:24",
+          "match_score": 37.67
+        },
+        {
+          "title": "트럼프 코인 사업서 발 뺀 UAE 왕족…美 민주당 조사 앞두고 지분 기부",
+          "link": "https://www.etnews.com/20261224000151",
+          "source": "전자신문",
+          "published_dt": "2026-12-24 13:52:23",
+          "match_score": 37.49
+        },
+        {
+          "title": "카드 금리 10%로 묶자…트럼프·워런 뜻 같은데 민주당 중도파가 망설인다",
+          "link": "https://www.donga.com/news/Inter/article/all/20261224/135260806/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-24 10:35:35",
+          "match_score": 37.3
+        },
+        {
+          "title": "86세대 내부서도 “민주주의 파괴 눈감는 민주당, 부끄럽다”",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/25/PDB4MZVIUVEUFGD3SMEK6JFHOU/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-25 00:38:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "score": 48.6,
+      "article_count": 8,
+      "source_count": 2,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수",
+        "반도체 투자심리 개선…코스피, 5,246에 장마감 - 연합뉴스TV",
+        "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 - 연합뉴스TV"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수",
+        "link": "https://www.etnews.com/20261224000191",
+        "source": "전자신문",
+        "published_dt": "2026-12-24 16:27:31",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수",
+          "link": "https://www.etnews.com/20261224000191",
+          "source": "전자신문",
+          "published_dt": "2026-12-24 16:27:31",
+          "match_score": 37.49
+        },
+        {
+          "title": "반도체 투자심리 개선…코스피, 5,246에 장마감 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-24 19:02:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-24 23:26:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "[마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락 - 한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-24 17:04:33",
+          "match_score": 36.96
+        },
+        {
+          "title": "반도체주 회복에도 외국인 매도…코스피 소폭 상승 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mS2ZvVkdKVDRUdXU2Qm1hOGlqMFNOUkRGMTh4T3RCVnNjcFczSXlJTUFfdTNMa2ZqenRHUFNiUUkzdUJLMTJLQ3ZoSkNpbmNLZ2N3U05WUThHWjRwZktEUEhHTXItUnM?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-24 16:59:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
