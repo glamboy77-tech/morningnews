@@ -1,0 +1,590 @@
+{
+  "timestamp": "2026-12-26T06:03:31.746095",
+  "date": "20261226",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "삼성전자·SK하이닉스와 AI 반도체, 미중 반도체 경쟁 관련 제목이 이어졌습니다.",
+      "score": 45.36,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은 - 데일리25",
+        "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+        "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승 - 글로벌이코노믹"
+      ],
+      "representative_article": {
+        "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은 - 데일리25",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-26 01:20:00",
+        "match_score": 45.36
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-26 01:20:00",
+          "match_score": 45.36
+        },
+        {
+          "title": "[반도체 산업분석] 삼성전자·SK하이닉스, 미국 없이도 살아남을 수 있을까? HBM 패권의 불편한 진실 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2pfSDBxd0QyaldqdktuMkZYd09iNUJoU1MtWnVBVDNsd04wSmQ1Z3JJdjQyS3p3SnQ0ZFBhc0sxV0lXMm1pRk5iWG5kVWZKckgyaDZ5WENKMVVYeTNoTTgzMUVaS1U3cXVnS3ZTVkxOY05EOWRsR182cjIwakdKdkdnQm5nYmdjcU9PSHBpelBLZw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-25 21:06:00",
+          "match_score": 45.36
+        },
+        {
+          "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDdocmJNYV9pT2kyYmswVGtWNDZxa1JZVGlpdTZSSHM3R0dINnJMY2NfNXJyU0FBalNLMHhTTm1SaG1GNzNwaGpLNmpIek1wOUV5cjhUeG5pRHVNaVZZVWkzMkpGMlJCT0dxLWt6SmM2emt0ZXBnNldfMXphZVowTjJn?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-26 03:25:00",
+          "match_score": 42.51
+        },
+        {
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자 - 와우넷 오늘장전략 - 한국경제TV",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hbjN4bVI3OGtJTFJWcWxsYURxMWRUYzRfOUlJTHNvVXlzYjVzTmE1S09jdllCTXFhSWJGMnlXNk5naG05Y0RkbnY0dEhRaHE2M0prdmpublVRZmdCMnJuU3BpcXlyMDdoOGZBcDg1eDhNbXhhdllB?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-25 23:20:26",
+          "match_score": 42.36
+        },
+        {
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자 - 서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1udVVDMlBaTk1tU0V0SU91bzAzSTNIZ2dMRjBpTTZFRXpraldCM3F1cDdvdDl2LWVaOWlTQ01UN253T1hWRmFTa1FzQkNsUVZiUVHSAVNBVV95cUxOWFVkVGxDYWZIdXAxb1Bmdi1xRGJ5Ni1LWmlHVk9PYkRJbFJQem1MTFcwMC10MU5raHEyZU5Mekw4YTlGak9uaXladThaa0tQVFhZOA?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-25 11:00:00",
+          "match_score": 42.36
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전기요금",
+      "reason": "가정용·산업용·농사용 요금과 한전 부채 등 전기요금 관련 이슈가 이어졌습니다.",
+      "score": 39.36,
+      "article_count": 3,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "산업용 전기요금 차등제 도입...지역은 '실망' - 부산경남대표방송 KNN 뉴스",
+        "농사용 전기요금 4년 새 2배 육박…\"전력제도 새로 짜야\" - M이코노미뉴스",
+        "‘209조 부채’에 짓눌린 한전…전기요금 동결에 ‘전전긍긍’ - 문화일보"
+      ],
+      "representative_article": {
+        "title": "‘209조 부채’에 짓눌린 한전…전기요금 동결에 ‘전전긍긍’ - 문화일보",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03TEV3bXpVVG5HVzlaQ3RZbDB0Q2JaNkdVS3pMM2dzS2FWTG10T3VIWjNqWkVjSmRqUDhFczBDa1ZHdlBaSmNMaWF5djVmS2do?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-25 13:20:59",
+        "match_score": 39.36
+      },
+      "related_articles": [
+        {
+          "title": "‘209조 부채’에 짓눌린 한전…전기요금 동결에 ‘전전긍긍’ - 문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03TEV3bXpVVG5HVzlaQ3RZbDB0Q2JaNkdVS3pMM2dzS2FWTG10T3VIWjNqWkVjSmRqUDhFczBDa1ZHdlBaSmNMaWF5djVmS2do?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-25 13:20:59",
+          "match_score": 39.36
+        },
+        {
+          "title": "산업용 전기요금 차등제 도입...지역은 '실망' - 부산경남대표방송 KNN 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzSlJBQVZyTW5CQXhyS0pldl9XVzctdDhGSklIa01aaTZpLU5tajRQU1lVUDVfemZEZW9ZNGZyRUZmZHI5MjBSNHhyRkZjdHh5NExvNw?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-25 21:34:00",
+          "match_score": 38.16
+        },
+        {
+          "title": "농사용 전기요금 4년 새 2배 육박…\"전력제도 새로 짜야\" - M이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FSEc1ai1zYkI0enQxUEF2dzNzNXI4RmhaNXVqMy1jc2w0RGFYZ0JaZVZPSlBDRG9QYnpyYmtxd3ZFLXB2dWtIdE0wMmV2UjhUZVdod29MTWlNZlVlVGJ2WjliY1Q5R00?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-25 18:34:48",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "서울과 수도권의 재건축·재개발 추진 및 정비구역 관련 제목이 반복됐습니다.",
+      "score": 41.01,
+      "article_count": 5,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "고양 일산 재건축에 ‘숨통’…특별정비구역 지정 규모 3만여 가구로 6배 확대 - 쿠키뉴스",
+        "의정부시, 재개발‧재건축 속도 높인다…`맞춤형 드림 케어` 추진 - 경기평화신문",
+        "서울시, 올해 재개발·재건축 3만 1,188호 착공… 주택공급 목표 104% 달성 - 고령자주택신문"
+      ],
+      "representative_article": {
+        "title": "고양 일산 재건축에 ‘숨통’…특별정비구역 지정 규모 3만여 가구로 6배 확대 - 쿠키뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sc1l6b2lZblF5eHUzeU5qQlFfZ2p2NXBBWjg3RU1zcVo0ZDRJYk43QUphazl5M1JJVDZRQTNOazd0bnVrUmcxeG9aSXVVMUF4UDEyR2t2LVJZRUZ1ME1ZZVhUcw?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-26 01:56:05",
+        "match_score": 41.01
+      },
+      "related_articles": [
+        {
+          "title": "고양 일산 재건축에 ‘숨통’…특별정비구역 지정 규모 3만여 가구로 6배 확대 - 쿠키뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sc1l6b2lZblF5eHUzeU5qQlFfZ2p2NXBBWjg3RU1zcVo0ZDRJYk43QUphazl5M1JJVDZRQTNOazd0bnVrUmcxeG9aSXVVMUF4UDEyR2t2LVJZRUZ1ME1ZZVhUcw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 01:56:05",
+          "match_score": 41.01
+        },
+        {
+          "title": "의정부시, 재개발‧재건축 속도 높인다…`맞춤형 드림 케어` 추진 - 경기평화신문",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2MkZyYzNiTTQ0cTVTRWNoNmw2UUFtcFJTbGJqT3FQbzhPdDkySXg2M2V3RnNCZlVhM1JiTzlydW90bTI4ZnVzQ2Vn?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 01:24:31",
+          "match_score": 39.21
+        },
+        {
+          "title": "서울시, 올해 재개발·재건축 3만 1,188호 착공… 주택공급 목표 104% 달성 - 고령자주택신문",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBva1pvem9KOFpneG56ZXBWbzVxYmdJdHVyNVg0T19xblNuV0U0Z3ZlNG5BeDhkR1ZqV3B2N2cxZC1sNUNzNFpBa1NvM0g5TUw4Tnh0MUpfWUNUV2w3LV9IN3lsNEpyaklLeXhpM3kyelExQQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 22:46:51",
+          "match_score": 39.21
+        },
+        {
+          "title": "[시장추적] 12월 GS건설의 폭풍 재건축·재개발 수주...반등 승부수인가, 독인가? - https://www.moneystorm.kr/",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oS0ROa1FKQ1E0R3FMV28zdUI4X0tUUnpyWWNBMndubi0tZGM5UXdSQW5iREVyak9uUDBMbFk5MWlFNnFTVWRMVEpLcmtWUmQ3VzYzai01RTJ6MXBwUkpndFgteVF0NlRTS1Qw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 17:57:40",
+          "match_score": 39.21
+        },
+        {
+          "title": "재개발·재건축 갈등 예방 나선 부천시...정비사업 전문가지원단 확대 - 경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4VGVCUWljV3BIcU1wRkxTZF91UTZWVzRTZlIxZ01wNS1ZUTRFUUJLZGNxaGMwR1p2alNlQ2pJRmVuY01VTndMakxBVDlBak9DWk9PRlFuRDNkQTA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 14:09:37",
+          "match_score": 39.21
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전셋값",
+      "reason": "세종과 수도권 등의 전셋값·전세 공급 관련 보도가 이어졌습니다.",
+      "score": 37.79,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위",
+        "1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고"
+      ],
+      "representative_article": {
+        "title": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위",
+        "link": "https://www.mk.co.kr/news/realestate/12242754",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-25 11:33:12",
+        "match_score": 37.79
+      },
+      "related_articles": [
+        {
+          "title": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위",
+          "link": "https://www.mk.co.kr/news/realestate/12242754",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:33:12",
+          "match_score": 37.79
+        },
+        {
+          "title": "1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고",
+          "link": "https://www.etnews.com/20261225000014",
+          "source": "전자신문",
+          "published_dt": "2026-12-25 09:38:13",
+          "match_score": 37.79
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 62.9,
+      "article_count": 11,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "부동산"
+      ],
+      "sample_titles": [
+        "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+        "손님 구함",
+        "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+        "link": "https://www.mk.co.kr/news/realestate/12242785",
+        "source": "매일경제-경제",
+        "published_dt": "2026-12-25 13:46:32",
+        "match_score": 37.96
+      },
+      "related_articles": [
+        {
+          "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
+          "link": "https://www.mk.co.kr/news/realestate/12242785",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-25 13:46:32",
+          "match_score": 37.96
+        },
+        {
+          "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242765",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:32",
+          "match_score": 37.49
+        },
+        {
+          "title": "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242759",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "강북구 미아동부센트레빌 59.96㎡ 10억 2500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242760",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 도봉동 서울가든 75.33㎡ 5억 3200만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242761",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "성탄절",
+      "score": 45.8,
+      "article_count": 9,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
+        "張 도보투쟁·당은 시민문화제…국힘, '曺탄핵반대' 연휴 여론전",
+        "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\""
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
+        "link": "https://www.yna.co.kr/view/AKR20261225028100001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-25 11:29:18",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
+          "link": "https://www.yna.co.kr/view/AKR20261225028100001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-25 11:29:18",
+          "match_score": 37.67
+        },
+        {
+          "title": "이스라엘, 성탄절 전야 가자 공습…“하마스 무기 생산시설 파괴”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261226/135268645/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-26 02:30:56",
+          "match_score": 37.3
+        },
+        {
+          "title": "트럼프, 성탄절에도 불법 이민자 비난…중간선거 참패 책임 부인",
+          "link": "https://www.donga.com/news/Inter/article/all/20261226/135268637/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-26 02:29:00",
+          "match_score": 37.3
+        },
+        {
+          "title": "러·우크라, 성탄절 휴전 위반 책임 공방…“전선 인근서 교전 계속”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261225/135266511/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-25 14:56:27",
+          "match_score": 37.3
+        },
+        {
+          "title": "성탄절 새벽 소아과, 북새통…독감 유행 여파",
+          "link": "https://www.etnews.com/20261225000049",
+          "source": "전자신문",
+          "published_dt": "2026-12-25 14:48:26",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 48.5,
+      "article_count": 8,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+        "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]",
+        "강북구 미아동부센트레빌 59.96㎡ 10억 2500만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12242765",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-25 11:50:32",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242765",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:32",
+          "match_score": 37.49
+        },
+        {
+          "title": "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242759",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "강북구 미아동부센트레빌 59.96㎡ 10억 2500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242760",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "도봉구 도봉동 서울가든 75.33㎡ 5억 3200만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242761",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "서대문구 연희동 대우푸르지오 59.584㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242762",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신고가",
+      "score": 43.1,
+      "article_count": 8,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+        "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+        "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12242765",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-25 11:50:32",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242765",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:32",
+          "match_score": 37.49
+        },
+        {
+          "title": "서대문구 연희동 대우푸르지오 59.584㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242762",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "양천구 신월동 롯데캐슬 84.966㎡ 12억 9200만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242763",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 고척동 양우 59.94㎡ 5억 5500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242764",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 37.49
+        },
+        {
+          "title": "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12242759",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:50:22",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 39.4,
+      "article_count": 7,
+      "source_count": 4,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "서울시, 강남 일원동·마포 성산동 1,587세대 공급…강남 단독주택지에 26층 아파트 허용 > 보도자료 | 서울특별시 - 서울특별시",
+        "높여 지은 게 족쇄로…30년 노후 아파트 5.4만가구 난항[재건축의 역설②] - 뉴시스",
+        "강동구 둔촌동 올림픽파크포레온 144.96㎡ 50억5천만원 거래 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "서울시, 강남 일원동·마포 성산동 1,587세대 공급…강남 단독주택지에 26층 아파트 허용 > 보도자료 | 서울특별시 - 서울특별시",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBWElrLXZFcXhVRHkyTG84bUF2bk9RZzBrQ3g4Y0ZTd3F3VG9MMWFGNzNCbkhsaUVsUE5xaGhaYklvX1BwMkxWSkxlTWF2c3lwTVN0bmFTdXc2Q0x1dkkwWXM2aUNkTm45YlFGWWRmYU53bHowSmFNck53?oc=5",
+        "source": "공식-서울시",
+        "published_dt": "2026-12-25 19:50:57",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "서울시, 강남 일원동·마포 성산동 1,587세대 공급…강남 단독주택지에 26층 아파트 허용 > 보도자료 | 서울특별시 - 서울특별시",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBWElrLXZFcXhVRHkyTG84bUF2bk9RZzBrQ3g4Y0ZTd3F3VG9MMWFGNzNCbkhsaUVsUE5xaGhaYklvX1BwMkxWSkxlTWF2c3lwTVN0bmFTdXc2Q0x1dkkwWXM2aUNkTm45YlFGWWRmYU53bHowSmFNck53?oc=5",
+          "source": "공식-서울시",
+          "published_dt": "2026-12-25 19:50:57",
+          "match_score": 38.2
+        },
+        {
+          "title": "높여 지은 게 족쇄로…30년 노후 아파트 5.4만가구 난항[재건축의 역설②] - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qQjd5dzZDQVlVTnJYb0F4c3AzR2VKSTBmMTNabjZYX1RVSHpiUjlxdlRWRFlwMjF0cHVVeWRmV3dfRHJCUkxYOUk2LXExWXlKLUZWRUxtT1hlYnZBejJCONIBeEFVX3lxTFB0SVhscWN1QmtDN1dXakFVM1Q5LVU4LTVyUzJOZEFIbDVEY2o1bi1OemVna0VFUm9yZ0hqT2pPWEphVlZIYVk3QUJMM0xXcGVYVGkyd2tNb0ZZOWl5Z29ydjQ3QmxnN19xcTc5Y1RkY0FMc2Y4S3VjSA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 05:30:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "“1만7000명 이사 온다”…세종 아파트 전셋값 0.23% 올라 전국 1위",
+          "link": "https://www.mk.co.kr/news/realestate/12242754",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-25 11:33:12",
+          "match_score": 37.49
+        },
+        {
+          "title": "울산 아파트 전세가격 160주 만에 상승 멈춰 - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PNV9kT05MbHlETmRJYTNfUG1qZkk4STVEdmg2MVVpMHY5SjlnaUJTNllfQndJRklEbng1b0kweWl3b2FSbzl3WmJSZGlmMkxZVldzZUZrczYtdGpzMHhPT3RINUVQLXM1cWRleXZR?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 21:58:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "서울 아파트 매매수급 균형 근접…전세는 공급 부족 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qM0ZncW9aOTV1MHJoUmNWcjh5VU02OTNyYWtreG5xNHR6cENmYmJzZjJMNkNGdTYzZDJ3SndJVEFoRm9mZnMwcF95Vkt5cy14Rk1aQktFODFYcXNsbXhJMdIBYEFVX3lxTE1qM0ZncW9aOTV1MHJoUmNWcjh5VU02OTNyYWtreG5xNHR6cENmYmJzZjJMNkNGdTYzZDJ3SndJVEFoRm9mZnMwcF95Vkt5cy14Rk1aQktFODFYcXNsbXhJMQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-25 11:50:50",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "score": 44.0,
+      "article_count": 7,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+        "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
+        "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승 - 글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDdocmJNYV9pT2kyYmswVGtWNDZxa1JZVGlpdTZSSHM3R0dINnJMY2NfNXJyU0FBalNLMHhTTm1SaG1GNzNwaGpLNmpIek1wOUV5cjhUeG5pRHVNaVZZVWkzMkpGMlJCT0dxLWt6SmM2emt0ZXBnNldfMXphZVowTjJn?oc=5",
+        "source": "키워드-금리환율코스피",
+        "published_dt": "2026-12-26 03:25:00",
+        "match_score": 37.11
+      },
+      "related_articles": [
+        {
+          "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDdocmJNYV9pT2kyYmswVGtWNDZxa1JZVGlpdTZSSHM3R0dINnJMY2NfNXJyU0FBalNLMHhTTm1SaG1GNzNwaGpLNmpIek1wOUV5cjhUeG5pRHVNaVZZVWkzMkpGMlJCT0dxLWt6SmM2emt0ZXBnNldfMXphZVowTjJn?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-26 03:25:00",
+          "match_score": 37.11
+        },
+        {
+          "title": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까? - 강릉뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VHFOeW1ZeW12RGFuWkhDNlhTbzFjMmVxN2g0MVg1Tl9IRzc4T2J5eXJ2eUNfYWdzQnF5djNxSmYxVGZwX2lvTXpvUnZvTllHd0I4cmpJX0xWTlB6Mjh2WnhjWkMwYUx1OVhaYXFCcw?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-26 01:56:52",
+          "match_score": 36.96
+        },
+        {
+          "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYUpyS2dRUnhaNlRPb3dRU25WMlFIbkYyY0tFbjZhRDI2MGVmeHp3WmZ4OFc1ZEpwV0pWS3UzdnZrMW1yQTZNUWRGMVh6QlNfT0xzZm8yUEt6RFgyNUE?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-26 00:00:44",
+          "match_score": 36.96
+        },
+        {
+          "title": "\"내년 코스피 5000~7000선 전망\"…연초 증시 주요 변수는 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fR0VpTDFibFcteGowRmRSMnR6dWI1N1RBZjVnZWczQ2ZnWVQzS2NmRzFwN3EzTVBBcExkV1BFelhIbXQ3MEpfWGhXc2lDb1V0bk1fN2VUdHE5amlkM1g3Y1ZUZUNNQmJjc1haQmI1WHl4MU1PQkU1aNIBeEFVX3lxTE5fR0VpTDFibFcteGowRmRSMnR6dWI1N1RBZjVnZWczQ2ZnWVQzS2NmRzFwN3EzTVBBcExkV1BFelhIbXQ3MEpfWGhXc2lDb1V0bk1fN2VUdHE5amlkM1g3Y1ZUZUNNQmJjc1haQmI1WHl4MU1PQkU1aA?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-25 21:23:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CbV9KeUx1NWs4dWZZMGhUR3RQUnlYcmkyajk3RW5HcDl6U3pWZ1lITFlRdnpmR0docE1IQ1Rqek9TYXBwS0N0NndTUWllaGktYjk3QTgxeEYwdw?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-25 16:58:10",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
