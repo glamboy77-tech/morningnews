@@ -1,0 +1,483 @@
+{
+  "timestamp": "2026-12-27T06:02:45.115354",
+  "date": "20261227",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "호황 전망과 생산거점·AI 반도체 투자 관련 보도가 나옴",
+      "score": 40.49,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+        "[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길",
+        "호남 반도체 클러스터 내년 첫 삽…'제2의 반도체 생산거점' 도약"
+      ],
+      "representative_article": {
+        "title": "호남 반도체 클러스터 내년 첫 삽…'제2의 반도체 생산거점' 도약",
+        "link": "https://www.etnews.com/20261223000012",
+        "source": "전자신문",
+        "published_dt": "2026-12-26 09:30:00",
+        "match_score": 40.49
+      },
+      "related_articles": [
+        {
+          "title": "호남 반도체 클러스터 내년 첫 삽…'제2의 반도체 생산거점' 도약",
+          "link": "https://www.etnews.com/20261223000012",
+          "source": "전자신문",
+          "published_dt": "2026-12-26 09:30:00",
+          "match_score": 40.49
+        },
+        {
+          "title": "[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길",
+          "link": "https://www.yna.co.kr/view/AKR20261226035000002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:47:03",
+          "match_score": 39.33
+        },
+        {
+          "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+          "link": "https://www.yna.co.kr/view/AKR20261226038900002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:47:03",
+          "match_score": 39.03
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "정비구역 지정과 분담금·재초환 관련 보도가 이어짐",
+      "score": 41.01,
+      "article_count": 3,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "일산 재건축 '날개'…특별정비구역 지정 물량 6.2배 확대 - 건설이코노미뉴스",
+        "\"재건축하면 돈 번다더니\"…분담금·재초환에 달라진 셈법[재건축의 역설③] - 뉴시스",
+        "군포시, 재건축 4개 구역 조건부 의결… 8364호 특별정비구역 지정 추진 - 천지일보"
+      ],
+      "representative_article": {
+        "title": "일산 재건축 '날개'…특별정비구역 지정 물량 6.2배 확대 - 건설이코노미뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RZ3VnVVhoMmptaExPZWU3U1Y0aXpjV1A5TU02OUc3Y29vT0duRElORVJyREFpSVppZ09nNDBZOTlzOHBoM2gxUzk0TUY3Vk5JT2tvTmNLY2xVY296dVV0VVllTWlJQQ?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-26 09:34:19",
+        "match_score": 41.01
+      },
+      "related_articles": [
+        {
+          "title": "일산 재건축 '날개'…특별정비구역 지정 물량 6.2배 확대 - 건설이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RZ3VnVVhoMmptaExPZWU3U1Y0aXpjV1A5TU02OUc3Y29vT0duRElORVJyREFpSVppZ09nNDBZOTlzOHBoM2gxUzk0TUY3Vk5JT2tvTmNLY2xVY296dVV0VVllTWlJQQ?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 09:34:19",
+          "match_score": 41.01
+        },
+        {
+          "title": "군포시, 재건축 4개 구역 조건부 의결… 8364호 특별정비구역 지정 추진 - 천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oYjQ1SDJIbE82dlUzVzdfZFY0NHo2bXh3S1lnZTNxYThYRU5fR2ZIUHdKeG53TTFmcU5qdUdRVEFRbE9ZeER0X3E3dTZhTTdIWFk2TnN6ODVWXy1SdWU5c3NxMzBaUmROYmc?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 21:25:49",
+          "match_score": 40.71
+        },
+        {
+          "title": "\"재건축하면 돈 번다더니\"…분담금·재초환에 달라진 셈법[재건축의 역설③] - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lRmZvWENZMHhSS0YzaHprbTVOOElGQVlxckNRWXRNc3FEeW9uZU1ib0QzNFZRUUs5Q1pyWElleHo1WTQ5RHFUc1JPQWhoQ0duNXNrTU1YWU90dER1S2x2b181a0hlUlZhZHNQMU1lc3RsOEx6X2J6ZNIBeEFVX3lxTE1lRmZvWENZMHhSS0YzaHprbTVOOElGQVlxckNRWXRNc3FEeW9uZU1ib0QzNFZRUUs5Q1pyWElleHo1WTQ5RHFUc1JPQWhoQ0duNXNrTU1YWU90dER1S2x2b181a0hlUlZhZHNQMU1lc3RsOEx6X2J6ZA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-27 05:00:00",
+          "match_score": 40.11
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "공공기관 이전",
+      "reason": "지방 이전의 공개토론 요청과 부동산 영향이 언급됨",
+      "score": 41.16,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" - 아시아경제"
+      ],
+      "representative_article": {
+        "title": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" - 아시아경제",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HNFlSckNncWFEdGhtZnhkTmh3UlplMEphQmtTdnBvOHNnZVU3SzFweUo3NlVrRkQwLThMcFhVaDJfc3NBeG92TDl5YnBtWDNQZ3N0SVYxVC12VTV3blpNeg?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-26 11:30:00",
+        "match_score": 41.16
+      },
+      "related_articles": [
+        {
+          "title": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HNFlSckNncWFEdGhtZnhkTmh3UlplMEphQmtTdnBvOHNnZVU3SzFweUo3NlVrRkQwLThMcFhVaDJfc3NBeG92TDl5YnBtWDNQZ3N0SVYxVC12VTV3blpNeg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 11:30:00",
+          "match_score": 41.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 43.6,
+      "article_count": 7,
+      "source_count": 4,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조",
+        "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+        "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+        "link": "https://www.yna.co.kr/view/AKR20261225000200002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-27 05:51:00",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+          "link": "https://www.yna.co.kr/view/AKR20261225000200002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:51:00",
+          "match_score": 37.67
+        },
+        {
+          "title": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243186",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:21",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243185",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:21",
+          "match_score": 37.49
+        },
+        {
+          "title": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243183",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:20",
+          "match_score": 37.49
+        },
+        {
+          "title": "강북구 미아1차래미안 84.58㎡ 9억 9천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243184",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:20",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 23.0,
+      "article_count": 5,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
+        "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "[단독]이태원 청화아파트 재건축, ‘92.2% 압도적 신임’ 초대 조합장에 정수연 후보 당선 - 하우징타임즈",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHbDk4NGQ5Ui00RVpnVkR1dWZ4WmhDN3VHWTZNaUlieFNtRHZqMXpfSU9nbTRuaGJMdUVLWXcyZ0VKTVdLVmtXM05Kc0VyYVlaOUlpZHlzME9HaU5Rb3lfNG00QWU5OEhIZ3ZCWkxWZmo?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-26 21:39:27",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "[단독]이태원 청화아파트 재건축, ‘92.2% 압도적 신임’ 초대 조합장에 정수연 후보 당선 - 하우징타임즈",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHbDk4NGQ5Ui00RVpnVkR1dWZ4WmhDN3VHWTZNaUlieFNtRHZqMXpfSU9nbTRuaGJMdUVLWXcyZ0VKTVdLVmtXM05Kc0VyYVlaOUlpZHlzME9HaU5Rb3lfNG00QWU5OEhIZ3ZCWkxWZmo?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 21:39:27",
+          "match_score": 37.71
+        },
+        {
+          "title": "서울 아파트 임대차시장 지각변동…전세 밀리고 월세 대세로 > 뉴스 - 지데일리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3LXIySERGbzlOTVl2QnNCVmVPOUZCNVprZEVraFQ2WHpybmlDN3lYMGxHRTJDbUxDYVlKd0NsZGpjdVNVcVk2VVE5MWJ3SkhvYWdZaXYtWmo4WnY0U0Y2WFJoSk41N1BId2JBbA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 21:17:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "수도권 아파트 두고 전세 살면 대출 중단, 하루라도 살았어야 연장 - 센머니",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWZXM4Q2k0QU9rRFJoQTVZWndMMTdKX3VUSWxDOVFZa0ZscFR3c0FPT2h4X21BLTNLNDBwSXJXUW1maHBvSTNXYXo3cWV6eXJMWnRJZ0tsUzZJMEc2T2dJOXhFTEM1UWxzZmpyeg?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-26 16:19:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대법원장",
+      "score": 17.2,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "디지스트 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+        "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+        "\"불법탄핵\"vs\"탄핵촉구\"…주말 도심 영하 한파속 찬반집회 맞서"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "디지스트 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+        "link": "https://www.yna.co.kr/view/AKR20261227002600053",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-27 03:42:13",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "디지스트 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "link": "https://www.yna.co.kr/view/AKR20261227002600053",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 03:42:13",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "경제전망",
+      "score": 23.3,
+      "article_count": 4,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+        "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+        "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+        "link": "https://www.yna.co.kr/view/AKR20261226045500002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-27 05:47:05",
+        "match_score": 29.12
+      },
+      "related_articles": [
+        {
+          "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+          "link": "https://www.yna.co.kr/view/AKR20261226045500002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:47:05",
+          "match_score": 29.12
+        },
+        {
+          "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
+          "link": "https://www.yna.co.kr/view/AKR20261226045300002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:47:01",
+          "match_score": 28.82
+        },
+        {
+          "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
+          "link": "https://www.yna.co.kr/view/AKR20261226038900002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:47:03",
+          "match_score": 28.82
+        },
+        {
+          "title": "[2027 경제전망] ② 반도체 호황 내년까지 간다…2028년은 갈림길",
+          "link": "https://www.yna.co.kr/view/AKR20261226035000002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 05:47:03",
+          "match_score": 28.82
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 25.3,
+      "article_count": 4,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12243186",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-26 14:51:21",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243186",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:21",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243185",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:21",
+          "match_score": 37.49
+        },
+        {
+          "title": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243183",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:20",
+          "match_score": 37.49
+        },
+        {
+          "title": "강북구 미아1차래미안 84.58㎡ 9억 9천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243184",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:20",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신고가",
+      "score": 22.9,
+      "article_count": 4,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "강북구 미아1차래미안 84.58㎡ 9억 9천만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12243184",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-26 14:51:20",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "강북구 미아1차래미안 84.58㎡ 9억 9천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243184",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:20",
+          "match_score": 37.49
+        },
+        {
+          "title": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243186",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:21",
+          "match_score": 28.49
+        },
+        {
+          "title": "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243185",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:21",
+          "match_score": 28.49
+        },
+        {
+          "title": "성동구 송정동 건영 59.21㎡ 10억 7천만원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12243183",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-26 14:51:20",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "성탄절",
+      "score": 20.7,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "張 도보투쟁·韓 만민공동회·吳는 1인시위…연휴 탄핵반대 여론전(종합)",
+        "외환｜성탄절 달러 거래 1400만달러뿐…환율 1340원 육박 - OBC 뉴스",
+        "러, 성탄절 휴전 끝나자 우크라 공습…키이우서 15명 사상"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "러, 성탄절 휴전 끝나자 우크라 공습…키이우서 15명 사상",
+        "link": "https://www.donga.com/news/Inter/article/all/20261226/135269301/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-26 19:41:41",
+        "match_score": 37.3
+      },
+      "related_articles": [
+        {
+          "title": "러, 성탄절 휴전 끝나자 우크라 공습…키이우서 15명 사상",
+          "link": "https://www.donga.com/news/Inter/article/all/20261226/135269301/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-26 19:41:41",
+          "match_score": 37.3
+        },
+        {
+          "title": "외환｜성탄절 달러 거래 1400만달러뿐…환율 1340원 육박 - OBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQ0pxdjZsa3dvQmJuOU96SnRFM3ptOEVpYUoyWXAtSk1UamNiTHRpZlNUQzZZX1FMSG5hbUttbzlVam9KcWdzdl90WGwtbXRRRHRpTEVobVVtVTdBalZ3c2Vicm9nSzVfc3c?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-26 23:09:28",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
