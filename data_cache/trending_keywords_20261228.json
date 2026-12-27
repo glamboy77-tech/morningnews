@@ -1,0 +1,482 @@
+{
+  "timestamp": "2026-12-28T06:02:58.074567",
+  "date": "20261228",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "HBM4E 양산과 반도체 수출 통제, 수출 경기 전망이 언급됐습니다.",
+      "score": 30.7,
+      "article_count": 2,
+      "source_count": 1,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어",
+        "새해 수출 경기 전망보니… 반도체 1위, 자동차는 꼴찌",
+        "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어"
+      ],
+      "representative_article": {
+        "title": "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어",
+        "link": "https://www.chosun.com/economy/tech_it/2026/12/28/UDMFBR2CONEKVKYGD5C4G5YROA/",
+        "source": "조선일보-경제",
+        "published_dt": "2026-12-28 00:34:00",
+        "match_score": 30.7
+      },
+      "related_articles": [
+        {
+          "title": "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/28/UDMFBR2CONEKVKYGD5C4G5YROA/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-28 00:34:00",
+          "match_score": 30.7
+        },
+        {
+          "title": "새해 수출 경기 전망보니… 반도체 1위, 자동차는 꼴찌",
+          "link": "https://www.chosun.com/economy/industry-company/2026/12/28/62J6LZ4QYRH45C62Y7RJTN3CLQ/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-28 00:32:00",
+          "match_score": 30.7
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "기준금리",
+      "reason": "한국은행의 통화정책 방향과 금리 인상 가능성이 다뤄졌습니다.",
+      "score": 38.91,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "2027년에도 긴축 무게…기준금리 얼마나 오를까 - 비즈워치",
+        "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가” - 동아일보",
+        "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\""
+      ],
+      "representative_article": {
+        "title": "2027년에도 긴축 무게…기준금리 얼마나 오를까 - 비즈워치",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41LXlldnBVaTBKczA3ekVzcFd4S3l0MXRRbTBDZGhPVERBMl9BbkROdGtUSkVKMHVuYWMtdzVyVVpjclhjWUQxbGZFN3E3VVhidldvMENJUHI3Vm44MC1uRkVyUGFNTUwtX09B?oc=5",
+        "source": "키워드-금리환율코스피",
+        "published_dt": "2026-12-27 12:00:02",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "2027년에도 긴축 무게…기준금리 얼마나 오를까 - 비즈워치",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41LXlldnBVaTBKczA3ekVzcFd4S3l0MXRRbTBDZGhPVERBMl9BbkROdGtUSkVKMHVuYWMtdzVyVVpjclhjWUQxbGZFN3E3VVhidldvMENJUHI3Vm44MC1uRkVyUGFNTUwtX09B?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-27 12:00:02",
+          "match_score": 38.91
+        },
+        {
+          "title": "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가” - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuYy1JbUloaVVsMWlHZjdkUnpCWWJVX3FtVVpyME9ZMW5XLUtnY192Wnl1YzdHUVdKZ0Ric3ppSlo3aGVYdHduOGdIRWRlUkJiV2N4MEhROHd3empXOFhTRXk5ZHBmTmIxV0hrN1RtbjRKUGU2UmfSAWZBVV95cUxNUXVNdEllNDZpWkoxT1VkakljSDMteFlUQ0pBWExsMVBMY0hYdGd6MjMxWkw5VnhGcTVGQmZ4MFptMjV0d1A2MXBRT3B6OWZnR2NNYlZIOTNhZ1F0Z1prc1J1aFRELWc?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-28 04:30:00",
+          "match_score": 38.91
+        },
+        {
+          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+          "link": "https://www.yna.co.kr/view/AKR20261226048700002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-27 12:00:01",
+          "match_score": 31.43
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "데이터센터",
+      "reason": "전용 데이터센터 구축과 냉각시장 진출, 건설 중단 소송이 다뤄졌습니다.",
+      "score": 40.49,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "中가전, 韓 데이터센터 냉각시장 침투",
+        "AI가 경쟁력… 전용 데이터센터 짓는 방산 기업들",
+        "GPU보다 얻기 힘든 주민 동의… 데이터센터 건설에 ‘연봉 4억원 설득 전문가’"
+      ],
+      "representative_article": {
+        "title": "中가전, 韓 데이터센터 냉각시장 침투",
+        "link": "https://www.etnews.com/20261224000111",
+        "source": "전자신문",
+        "published_dt": "2026-12-27 17:00:00",
+        "match_score": 40.49
+      },
+      "related_articles": [
+        {
+          "title": "中가전, 韓 데이터센터 냉각시장 침투",
+          "link": "https://www.etnews.com/20261224000111",
+          "source": "전자신문",
+          "published_dt": "2026-12-27 17:00:00",
+          "match_score": 40.49
+        },
+        {
+          "title": "“데이터센터 건설 중단”… 日서 첫 주민 소송",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/28/BCMK7GS6FJCRBGUQXKZ5JQIDZM/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-28 00:34:00",
+          "match_score": 30.7
+        },
+        {
+          "title": "AI가 경쟁력… 전용 데이터센터 짓는 방산 기업들",
+          "link": "https://www.chosun.com/economy/industry-company/2026/12/28/6W3KBYPGYRCOTAR6SQFGTNF7OQ/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-28 00:33:00",
+          "match_score": 29.5
+        },
+        {
+          "title": "GPU보다 얻기 힘든 주민 동의… 데이터센터 건설에 ‘연봉 4억원 설득 전문가’",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/27/DFBEHHQHJJD7LJYKXTU26P6ACI/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-27 13:52:15",
+          "match_score": 29.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "인공지능",
+      "score": 61.5,
+      "article_count": 17,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "정부, 재난안전 CCTV 학습데이터 9만4천장 무료 공개",
+        "강원도, 공무원 임용시험서 AI 부정행위 대응…전파탐지기 도입",
+        "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "일손 부족한 일본, 인공지능 도입 박차…\"K기업에 진출 기회\"",
+        "link": "https://www.yna.co.kr/view/AKR20261227024100003",
+        "source": "연합뉴스-산업",
+        "published_dt": "2026-12-27 11:02:29",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "일손 부족한 일본, 인공지능 도입 박차…\"K기업에 진출 기회\"",
+          "link": "https://www.yna.co.kr/view/AKR20261227024100003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-27 11:02:29",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대법원장",
+      "score": 32.5,
+      "article_count": 9,
+      "source_count": 1,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "張, 닷새째 '조희대 탄핵반대' 도보투쟁…국회 복귀해 보고대회",
+        "한동대·동아대·고대 세종캠 학생총회, 대법원장 탄핵소추 규탄 결의",
+        "정점식 \"與, 曺탄핵 취소 결의안 상정하면 필리버스터 철회\""
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "오세훈 \"대법원장 탄핵에 대통령 침묵은 무책임…국민께 답해야\"",
+        "link": "https://www.yna.co.kr/view/AKR20261227032000004",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-27 13:39:42",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "오세훈 \"대법원장 탄핵에 대통령 침묵은 무책임…국민께 답해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261227032000004",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 13:39:42",
+          "match_score": 37.67
+        },
+        {
+          "title": "한동대·동아대·고대 세종캠 학생총회, 대법원장 탄핵소추 규탄 결의",
+          "link": "https://www.yna.co.kr/view/AKR20261227063300063",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 22:50:45",
+          "match_score": 28.68
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 44.4,
+      "article_count": 7,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
+        "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까 - 매일경제",
+        "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+        "link": "https://zdnet.co.kr/view/?no=20261227220133",
+        "source": "ZDNetKorea",
+        "published_dt": "2026-12-27 22:04:51",
+        "match_score": 38.09
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+          "link": "https://zdnet.co.kr/view/?no=20261227220133",
+          "source": "ZDNetKorea",
+          "published_dt": "2026-12-27 22:04:51",
+          "match_score": 38.09
+        },
+        {
+          "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+          "link": "https://www.yna.co.kr/view/AKR20261227015300003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-27 10:00:02",
+          "match_score": 37.67
+        },
+        {
+          "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-28 04:30:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "HBM 큰손 엔비디아 몫 내년 43%…삼성전자 고객 넓힌다 - 자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeGxqbG5xZ3dmN3JsWVpYUEU3RnlPSnJ1dWpmNnQ3S24wckNpUnhMS2oyOEtENlRXQ29sUzJzSDNGLU5GTFl2SlFmXzRqMmt2TVZFampzRGY5U0JwcDg1YklVNFdUZjQy?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-27 15:45:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "칩보다 사람이 흔든 반도체 1년…젠슨황부터 삼성전자 노조까지 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjZTbk5VNHhST3FmUEU5UmVraUhpQUt5cDYxVVRRd21NNjZ0M3JPNkpqUllEMEw0Tm1CSGNyOUh2d2w1RmYyTHk2WUQ3VWwyc1lleTVrRUg5SU1hOGY3bm9KbkZiQ2x5a0VFcUQxb3hsdUFuUE5YcHRkcW0tMUJOLWJhWDQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-27 14:30:00",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "한국은행",
+      "score": 27.9,
+      "article_count": 6,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
+        "이언주 “한은 이전, 바람직해도 강제할 수 없어…시기·방식은 자율 결정해야”",
+        "조국 \"한은, '서울'은행 아냐…정부와 이전계획 적극 협의해야\""
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261227045800062",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-27 16:47:36",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261227045800062",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 16:47:36",
+          "match_score": 37.67
+        },
+        {
+          "title": "국힘 강원도당 \"김진태의 '한국은행 춘천 이전' 공식 공약 아냐\"",
+          "link": "https://www.yna.co.kr/view/AKR20261227025400062",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 11:19:54",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 32.3,
+      "article_count": 5,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+        "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+        "[부동산 손자병법] 강남은 지금 '증여의 시간'… 집값 20억 빠졌다면 세금 10억 줄어"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "中부동산 위기에 세계 집값 최장기 하락세",
+        "link": "https://www.donga.com/news/Inter/article/all/20261228/135273280/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-28 04:30:00",
+        "match_score": 38.05
+      },
+      "related_articles": [
+        {
+          "title": "中부동산 위기에 세계 집값 최장기 하락세",
+          "link": "https://www.donga.com/news/Inter/article/all/20261228/135273280/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-28 04:30:00",
+          "match_score": 38.05
+        },
+        {
+          "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+          "link": "https://www.mk.co.kr/news/economy/12243809",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-27 22:17:55",
+          "match_score": 37.96
+        },
+        {
+          "title": "李대통령 “집값 경착륙해도 정부 개입 안 할 것…망국적 부동산투기 반드시 청산”",
+          "link": "https://www.mk.co.kr/news/realestate/12243770",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-27 18:16:21",
+          "match_score": 37.49
+        },
+        {
+          "title": "[부동산 손자병법] 강남은 지금 '증여의 시간'… 집값 20억 빠졌다면 세금 10억 줄어",
+          "link": "https://www.mk.co.kr/news/realestate/12243635",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-27 16:41:36",
+          "match_score": 28.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "하이닉스",
+      "score": 32.3,
+      "article_count": 5,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
+        "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
+        "[증시 PICK] 100조원 주주환원에 13조원 AI 투자까지…SK하이닉스 주주들 주목할 2027년 - 데일리25"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "[증시 PICK] 100조원 주주환원에 13조원 AI 투자까지…SK하이닉스 주주들 주목할 2027년 - 데일리25",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIMkVQeUM1Q0FzZkhwYTBOblZJQ2lTYWk2OXA0VldQZ1l2eVo3dGJrZFFkSXlrd214VU9JY0VxczF1SGFzV051SzZzbTZBdGJWY3pwUnVWakNHdU43aUhFdDBiWFlxRDJRYkxoYTBB?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-28 02:00:00",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "[증시 PICK] 100조원 주주환원에 13조원 AI 투자까지…SK하이닉스 주주들 주목할 2027년 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIMkVQeUM1Q0FzZkhwYTBOblZJQ2lTYWk2OXA0VldQZ1l2eVo3dGJrZFFkSXlrd214VU9JY0VxczF1SGFzV051SzZzbTZBdGJWY3pwUnVWakNHdU43aUhFdDBiWFlxRDJRYkxoYTBB?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 02:00:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "SK하이닉스, 8단 HBM4E 조기 양산…삼성과 AI 메모리 선점 경쟁 - 데일리환경",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxZVB6QzNtVlJrN3V3alRfeWFRNXpYVzAxcVBaY2Y2UVc0RkllRllmTDhiNDJJR1lVZTNMc01LRWY3M1BxMHk2NUkyNkcxUENzNjlwOW5Tc081MGtBaXhvbVAyaw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-27 13:20:44",
+          "match_score": 36.96
+        },
+        {
+          "title": "SK하이닉스에 엔비디아까지…반도체 허브된 멕시코 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83cGwyeDFxaTBqenFMeGFWUjQ2RlpuVUZQWlRCRGhUcmdPMjRCLWJVNjJzY2ZqWncxaXdmdDlXWTctMm9qSkxrTk5CcUctYnNkRmlCN3c4OFV0UQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-27 14:00:02",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/",
+          "source": "조선일보-경제",
+          "published_dt": "2026-12-28 00:31:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "새로운",
+      "score": 23.3,
+      "article_count": 5,
+      "source_count": 3,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "테크"
+      ],
+      "sample_titles": [
+        "알리, 비브랜드 상품 '실물 검증' 의무화…C커머스 '저가 공식' 벗을까",
+        "삼성화재 이어 KB손보도 英 로이즈 공략 확대…해외로 눈 돌리는 보험업계",
+        "美 새 사이버전략 “中 견제 역량 집중, 동맹 분담 확대”"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhBS3NuLUVQNkNoY0t1QUNJN1pWMmFkbGQ5YVlKa3V1WTNrZ2lSb0tPT3FncldCNzRPdTUyTUlmS3JVY2k4N3hVWHN0MHBpQllmeVItTlVpcUpYV2I3b1ZVeW01blpYS0ZaaTBQem9obzNSZnozTHFUY09DYnpFdTFvRW1SNFY1d1pIWTdjcw?oc=5",
+        "source": "사이언스타임즈",
+        "published_dt": "2026-01-23 17:00:00",
+        "match_score": 37.34
+      },
+      "related_articles": [
+        {
+          "title": "오젬픽, 체중감량 뒤에 숨겨진 새로운 위험들 - 사이언스타임즈",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhBS3NuLUVQNkNoY0t1QUNJN1pWMmFkbGQ5YVlKa3V1WTNrZ2lSb0tPT3FncldCNzRPdTUyTUlmS3JVY2k4N3hVWHN0MHBpQllmeVItTlVpcUpYV2I3b1ZVeW01blpYS0ZaaTBQem9obzNSZnozTHFUY09DYnpFdTFvRW1SNFY1d1pIWTdjcw?oc=5",
+          "source": "사이언스타임즈",
+          "published_dt": "2026-01-23 17:00:00",
+          "match_score": 37.34
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}

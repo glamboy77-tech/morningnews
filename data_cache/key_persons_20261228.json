@@ -1,0 +1,208 @@
+{
+  "timestamp": "2026-12-28T06:02:46.787210",
+  "date": "20261228",
+  "data": {
+    "이재명": {
+      "articles": [
+        {
+          "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261227055000001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 19:03:13",
+          "description": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 27일 &quot;집값이 연착륙해 안정되길 바라지만, 경착륙을 하는 경우라도 실질가치 이하로 떨어질 때...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227055000001_01_i_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "deduped_sources": [
+            {
+              "source": "연합뉴스-경제",
+              "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+              "link": "https://www.yna.co.kr/view/AKR20261227055000001"
+            }
+          ],
+          "priority_score": 3,
+          "pol_subcategory": "입법/정책",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "장동혁·한동훈, 李·민주당에 빗대 서로 공격",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/28/JMLQCIB7TVHYHBG6ACNAGY4XSI/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-28 00:42:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "당내 정국",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "美협상 불투명한데  李 “원잠 건조 절차 시작”… 中은 견제",
+          "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/28/VGTIPN6M7JATFFJAXCF25PRMZ4/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-28 00:41:00",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "정상/외교",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "李 “권한은 강제할 수 있는 힘”... 野 “그게 독재, 계엄이라도 할건가”",
+          "link": "https://www.chosun.com/politics/assembly/2026/12/27/UQD2HAQ7PBCGVLCGITANUDKYKQ/",
+          "source": "조선일보-정치",
+          "published_dt": "2026-12-27 20:08:41",
+          "description": "",
+          "category": "domestic",
+          "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
+          "image_url": "https://www.chosun.com/resizer/v2/VLR7B3SIL5B3VFTO444BDOKKKM.jpg?auth=74c3652e6d927bd586dcedbfbe9a620129e77a45053fef043c1285997ebda5de&smart=true&width=1270&height=715",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "당내 정국",
+          "is_representative": false,
+          "related_full_sources": [
+            {
+              "source": "조선일보-정치",
+              "title": "李 “권한은 강제할 수 있는 힘” 파장 野 “독재 선언이냐”",
+              "link": "https://www.chosun.com/politics/assembly/2026/12/27/KUJMN2R5ZFAZRBK3HYFTED6WOU/"
+            }
+          ]
+        },
+        {
+          "title": "‘6명 입사포기’ 예보에 李 “소수 아닌가”…노조, 지방이전토론회 제안",
+          "link": "https://www.mk.co.kr/news/economy/12243476",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-27 10:38:22",
+          "description": "예보 노조, 지방이전 관련 입장문 “취지 공감…절차적 정당성 필요” 대상선정 기준·실효성 논의 요구 李 “35명중 29명이 대거출근한것”정부의 제2차 공공기관 지방이전 계획에 따라..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/30100041/",
+          "image_url": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.9662458e0e324137858f7422ce6b653f_R.png",
+          "source_type": "economy",
+          "source_weight": 1.2,
+          "source_badge": "경제",
+          "priority_score": 2,
+          "related_full_sources": []
+        },
+        {
+          "title": "李대통령 “집값 경착륙해도 정부 개입 안 할 것…망국적 부동산투기 반드시 청산”",
+          "link": "https://www.mk.co.kr/news/realestate/12243770",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-27 18:16:21",
+          "description": "이재명 대통령이 집값이 급락하더라도 일정 수준까지는 정부가 시장에 개입하지 않겠다는 입장을 밝혔다. 부동산 가격을 떠받치기 위한 인위적인 시장 개입은 거품을 유지하는 결과를 낳을 ..",
+          "category": "domestic",
+          "feed_url": "https://www.mk.co.kr/rss/50300009/",
+          "image_url": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261224.9e12b7942cce42998aa2def64b986682_R.jpg",
+          "source_type": "realestate",
+          "source_weight": 1.15,
+          "source_badge": "부동산",
+          "priority_score": 1,
+          "related_full_sources": []
+        }
+      ],
+      "count": 6,
+      "role": "한국 대통령"
+    },
+    "조희대": {
+      "articles": [
+        {
+          "title": "張, 닷새째 '조희대 탄핵반대' 도보투쟁…국회 복귀해 보고대회",
+          "link": "https://www.yna.co.kr/view/AKR20261227061000001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-28 05:00:04",
+          "description": "(서울=연합뉴스) 노선웅 기자 = 국민의힘 장동혁 대표는 &apos;조희대 대법원장 탄핵 반대&apos; 도보투쟁 닷새째인 28일 철산역에서 국회까지 마지막 행진...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705610006100_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "당내 정국",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "한동대·동아대·고대 세종캠 학생총회, 대법원장 탄핵소추 규탄 결의",
+          "link": "https://www.yna.co.kr/view/AKR20261227063300063",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 22:50:45",
+          "description": "(세종·부산·대구=연합뉴스) 오수희 김선형 김소연 기자 = 고려대 세종캠퍼스와 동아대, 한동대 학생들이 휴일인 27일 각각 학생총회를 열고 국회...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227063300063_01_i_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "당내 정국",
+          "is_representative": false,
+          "related_full_sources": [
+            {
+              "source": "연합뉴스-정치",
+              "title": "동아대, 학생총회서 대법원장 탄핵소추 규탄 결의안 채택",
+              "link": "https://www.yna.co.kr/view/AKR20261227063000051"
+            },
+            {
+              "source": "연합뉴스-정치",
+              "title": "한동대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+              "link": "https://www.yna.co.kr/view/AKR20261227061800053"
+            }
+          ]
+        },
+        {
+          "title": "정점식 \"與, 曺탄핵 취소 결의안 상정하면 필리버스터 철회\"",
+          "link": "https://www.yna.co.kr/view/AKR20261227036100001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 14:27:41",
+          "description": "(서울=연합뉴스) 이정현 노선웅 기자 = 국민의힘 정점식 원내대표는 27일 더불어민주당을 향해 &quot;조희대 대법원장 탄핵 취소 결의안을 상정한다면 ...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704530001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "당내 정국",
+          "is_representative": false,
+          "related_full_sources": []
+        },
+        {
+          "title": "국회 탄핵 대리인단 \"조희대 파면 확신…3월 선고 충분히 가능\"",
+          "link": "https://www.yna.co.kr/view/AKR20261227041500001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-27 15:27:40",
+          "description": "(서울=연합뉴스) 김정진 오규진 기자 = 국회 조희대 대법원장 탄핵소추단과 법률대리인단은 탄핵심판 첫 변론준비기일을 이틀 앞둔 27일 국회에서 ...",
+          "category": "domestic",
+          "feed_url": "https://www.yna.co.kr/rss/politics.xml",
+          "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706320001300_P2.jpg",
+          "source_type": "wire",
+          "source_weight": 1.25,
+          "source_badge": "통신",
+          "priority_score": 2,
+          "pol_subcategory": "사법/의혹",
+          "is_representative": true,
+          "related_full_sources": []
+        }
+      ],
+      "count": 4,
+      "role": "대한민국 대법원장"
+    }
+  }
+}
