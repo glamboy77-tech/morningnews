@@ -323,772 +323,302 @@ ${shareText}`);
                 setInterval(updateWeather, 1800000);
             </script>
             
-        <style>
-            @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@100;300;400;600;900&family=Russo+One&display=swap');
-            
-            :root {
-                --bg-color: #050505;
-                --surface: rgba(255, 255, 255, 0.03);
-                --surface-hover: rgba(255, 255, 255, 0.08);
-                --primary: #4facfe;
-                --text: #ffffff;
-                --text-secondary: #a0a0a0;
-                --border: rgba(255, 255, 255, 0.1);
-                --nav-bg: rgba(5, 5, 5, 0.8);
-                --card-priority-bg: rgba(79, 172, 254, 0.05);
-                --card-priority-border: #4facfe;
-                --related-bg: rgba(255, 255, 255, 0.02);
-                --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            }
+        <style>@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&display=swap');
+:root {
+  --paper:#faf7ed; --ink:#1c2826; --faint:#59635b; --line:#c9c6b8; --red:#983921;
+  --reading:1.125rem; --book:'Noto Serif KR','Noto Serif CJK KR','AppleMyungjo','Batang',serif;
+  --ui:system-ui,'Noto Sans CJK KR',sans-serif;
+}
+:root.night {color-scheme:dark; --paper:#19201f; --ink:#eee9da; --faint:#bcbfb4; --line:#47514b; --red:#f4a285}
+* {box-sizing:border-box}
+body {margin:0; background:var(--paper); color:var(--ink); font:1rem/1.6 var(--ui); word-break:keep-all; overflow-wrap:anywhere}
+.container {width:min(1080px,92%); margin:auto; padding:12px 0 48px}
+a,button {color:inherit; text-decoration:none}
+button,summary {cursor:pointer}
+button {background:none; border:0; font:inherit; padding:0 8px; min-height:44px}
+button:disabled {opacity:.4;cursor:default}
+a:hover,summary:hover,button:enabled:hover {color:var(--red);text-decoration:underline;text-underline-offset:.24em}
+:focus-visible {outline:2px solid var(--red);outline-offset:2px}
+header {display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:12px; padding:16px 0 20px; border-top:2px solid}
+header h1 {font:900 clamp(3rem,6vw,4.8rem)/1.22 var(--book);margin:0;text-align:center;letter-spacing:.06em;text-indent:.06em}
+header h1 small {display:block;font:bold .78rem Georgia,serif;letter-spacing:.39em;margin-top:7px}
+.header-meta,.weather-container {font-size:.86rem; color:var(--faint)}
+.header-date {display:block;font:bold 1.1rem/1.9 var(--book);color:var(--ink)}
+.weather-container {justify-self:end;display:flex;align-items:center;text-align:right;gap:10px}
+.weather-svg {width:44px;vertical-align:middle}
+#temp-val {font-weight:bold;color:var(--ink);font-size:1.12rem}
+.weather-extra {display:inline}
+.reader-bar {position:sticky;top:0;z-index:5;background:var(--paper);border-top:4px double;border-bottom:1px solid;display:flex;align-items:center;gap:18px;font:600 .88rem var(--ui)}
+.reader-tools,.sticky-nav {display:flex;align-items:center}
+.contents {display:none}
+@media(max-width:1080px) {
+ .reader-bar {justify-content:space-between}
+ .contents {display:block;white-space:nowrap}
+ .contents+.sticky-nav {display:none}
+ .contents+.sticky-nav.expanded {display:grid;grid-template-columns:repeat(2,1fr);position:absolute;top:100%;left:0;width:100%;background:var(--paper);gap:0 12px;padding:8px 12px;border-block:1px solid;mask-image:none;max-height:65vh;overflow:auto}
+ .expanded .nav-pill {border-bottom:1px solid var(--line)}
+}
+.reader-tools {flex:none;gap:2px}
+.reader-tools button {min-width:38px}
+.reader-tools output {font-variant-numeric:tabular-nums;color:var(--red)}
+.sticky-nav {flex:1;overflow:auto;white-space:nowrap;gap:22px;scrollbar-width:thin}
+.nav-pill {line-height:46px}
+.reader-tools button+button {border-left:1px solid var(--line)}
+.briefing-card {display:grid;grid-template-columns:1.1fr 1fr;column-gap:4%; margin:28px 0 46px;counter-reset:brief}
+.briefing-title,.front-page-heading {grid-column:1/-1;display:flex;align-items:center;gap:16px;font:900 1.55rem/1.5 var(--book);margin:0 0 12px;letter-spacing:-.04em}
+.briefing-title:after,.front-page-heading:after {content:'';flex:1;height:1px;background:var(--ink)}
+.briefing-item {grid-column:2; border-top:1px solid var(--line);padding:14px 0;counter-increment:brief}
+.briefing-item:nth-child(3) {border:0}
+.briefing-label,.front-page-section h3,.section-title {display:block;color:var(--red);font:700 .92rem/1.6 var(--ui);margin:0 0 6px}
+.briefing-label:before {content:counter(brief,decimal-leading-zero) '  /  ';white-space:pre;font:italic bold 1em Georgia,serif}
+.briefing-content,.briefing-more p,.card-preview {font:400 var(--reading)/1.86 var(--book);letter-spacing:-.025em}
+.briefing-item:nth-child(2) {grid-column:1;grid-row:2/span 4;padding-right:7%;border:0;border-right:1px solid var(--line)}
+.briefing-item:nth-child(2) .briefing-content {display:block;font-size:calc(var(--reading)*1.9);font-weight:900;line-height:1.55;letter-spacing:-.055em;text-wrap:pretty}
+.briefing-item:only-of-type,.briefing-item:nth-child(2):last-child {grid-column:1/-1;border:0}
+.engraving {display:block;width:100%;margin:24px auto 0;max-width:520px;color:var(--ink)}
+summary,.front-page-more,.related-link {color:var(--red);font:600 .94rem/1.6 var(--ui);padding:10px 0}
+.briefing-more p {margin:0}
+.front-page-intro,.weekly-bridge,footer,.card-meta {color:var(--faint);font-size:.91rem}
+.front-page-intro {margin:0 0 28px}
+.front-page-section {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:32px;border-top:2px solid}
+.front-page-section h3,.front-page-more {grid-column:1/-1}
+.front-page-section h3,.section-title {font-size:1.15rem;padding:10px 0}
+.front-page-more {justify-self:end}
+.card {display:flow-root; min-width:0;font-size:var(--reading)}
+.front-page .card {padding:0 20px;border-left:1px solid var(--line)}
+.front-page .card:first-of-type {padding-left:0;border:0}
+.front-page .card:last-of-type {padding-right:0}
+.front-page .card:only-of-type {grid-column:1/-1;max-width:42em}
+.card-title {display:block;font:700 1.25em/1.5 var(--book);letter-spacing:-.045em;text-wrap:pretty}
+.card-title:hover {text-decoration:underline}
+.card-preview {margin:.7em 0;word-break:normal}
+.card-meta,footer {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.card-meta {font-size:.83rem;margin-top:10px}
+.related-link {display:block;border-top:1px dotted var(--line)}
+.article-photo {float:right;width:30%;max-width:132px;aspect-ratio:1.18;object-fit:cover;filter:saturate(.7);margin:5px 0 8px 14px}
+.card-art {display:none}
+.article-photo-credit {display:block;font:.76rem/1.5 var(--ui);color:var(--faint)}
+[hidden] {display:none!important}
+.all-articles {max-width:740px;margin:24px auto}
+.all-articles>summary {font:700 1.3rem/1.6 var(--book);border-block:1px solid;padding:15px 0}
+.section-title {scroll-margin-top:68px;margin-top:30px;border-top:3px double var(--ink)}
+.sector-subheading {padding:12px 0;font-weight:bold}
+.all-articles .card {border-top:1px solid var(--line);padding:22px 0}
+.weekly-bridge {text-align:center;margin:36px 0}
+.weekly-bridge a {color:var(--red);text-decoration:underline}
+footer {border-top:4px double;padding:15px 0}
+@media(max-width:900px) {
+ .container {max-width:680px}
+ .briefing-card,.front-page-section {display:block}
+ .briefing-item:nth-child(2),.front-page .card {padding:20px 0;border:0}
+ .briefing-item:nth-child(3),.front-page .card+.card {border-top:1px solid var(--line)}
+ .front-page-section h3 {margin:0;padding-bottom:0}
+ .front-page-more {display:block;text-align:right}
+ .engraving {max-width:400px}
+ header {grid-template-columns:1fr 1fr;gap:4px}
+ header h1 {grid-row:1;grid-column:1/-1}
+ .header-meta,.weather-container {font-size:.79rem}
+ .header-date {font-size:.9rem}
+ .weather-svg {width:30px}
+ .reader-bar {gap:8px}
+ .sticky-nav {gap:16px}
+}
+@media(max-width:600px) {
+ .container {width:90%;padding-top:8px}
+ header {display:flex;flex-direction:column;gap:8px;padding:10px 0}
+ .header-meta {display:flex;align-items:center;gap:12px}
+ .header-date {font:600 .8rem var(--ui)}
+ .weather-container {font-size:.75rem;gap:4px}
+ .weather-details {display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center}
+ #temp-val {font-size:.85rem}
+ #weather-diff-box {display:none}
+ .reader-bar {font-size:.82rem;gap:4px}
+ .reader-tools {gap:0}
+ .reader-tools button {padding:0 5px;min-width:33px}
+ .sticky-nav {border-right:1px solid var(--line);mask-image:linear-gradient(to left,transparent,#000 16px);padding-right:18px}
+ .briefing-card {margin:22px 0 32px}
+ .briefing-title,.front-page-heading {font-size:1.28rem;margin-bottom:0}
+ .briefing-item:nth-child(2) .briefing-content {font-size:calc(var(--reading)*1.42)}
+ .briefing-item {padding:18px 0}
+ .front-page-intro {margin:10px 0 18px}
+ .card-title {font-size:1.22em}
+}
+/* --- Gemini Navigator Overlay (PWA in-app) --- */
+body.no-scroll {
+    overflow: hidden;
+}
 
-            * {
-                box-sizing: border-box;
-                -webkit-tap-highlight-color: transparent;
-            }
+.gemini-overlay {
+    --text:#fff; --surface:#252b2f; --surface-hover:#384349; --text-secondary:#ddd; --transition:background .2s;
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(18px);
+    display: none;
+}
+.gemini-overlay.open {
+    display: flex;
+    flex-direction: column;
+}
+.gemini-overlay-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+    background: rgba(5, 5, 5, 0.85);
+}
+.gemini-overlay-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+.gemini-overlay-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.gemini-icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    text-decoration: none;
+    user-select: none;
+}
+.gemini-icon-btn:hover {
+    background: var(--surface-hover);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.gemini-overlay-body {
+    flex: 1;
+    position: relative;
+}
+.gemini-overlay-loading {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    padding: 20px;
+    text-align: center;
+}
+.gemini-overlay-iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #000;
+}
 
-            body {
-                font-family: 'Outfit', 'Noto Sans KR', sans-serif;
-                background-color: var(--bg-color);
-                background: radial-gradient(circle at 50% 0%, #1a1a1a 0%, #050505 100%);
-                color: var(--text);
-                margin: 0;
-                padding: 0;
-                line-height: 1.6;
-                word-break: keep-all;
-            }
+.share-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%) translateY(20px);
+    background: rgba(10, 10, 10, 0.9);
+    color: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+    z-index: 4000;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s ease;
+}
 
-            .container {
-                max-width: 600px;
-                margin: 0 auto;
-                padding: 20px;
-                padding-bottom: 100px;
-            }
+.share-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
 
-            header {
-                text-align: center;
-                margin-bottom: 50px;
-                padding: 60px 20px;
-                background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
-                backdrop-filter: blur(30px);
-                border-radius: 40px;
-                border: 1px solid var(--border);
-                position: relative;
-                overflow: hidden;
-                box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-            }
-
-            header::before {
-                content: '';
-                position: absolute;
-                top: -50%;
-                left: -50%;
-                width: 200%;
-                height: 200%;
-                background: radial-gradient(circle, rgba(79,172,254,0.15) 0%, transparent 60%);
-                z-index: 0;
-                animation: pulse 8s ease-in-out infinite alternate;
-            }
-
-            @keyframes pulse {
-                from { transform: scale(1); opacity: 0.5; }
-                to { transform: scale(1.1); opacity: 0.8; }
-            }
-
-            .header-meta {
-                position: relative;
-                z-index: 1;
-                display: flex;
-                flex-direction: column;
-                gap: 5px;
-                margin-bottom: 15px;
-            }
-
-            .header-date {
-                font-size: 0.85rem;
-                font-weight: 300;
-                letter-spacing: 2px;
-                color: var(--primary);
-                text-transform: uppercase;
-            }
-
-            .header-time {
-                font-size: 0.7rem;
-                color: var(--text-secondary);
-                letter-spacing: 1px;
-            }
-
-            header h1 {
-                position: relative;
-                z-index: 1;
-                margin: 20px 0;
-                font-size: 3.5rem;
-                font-family: 'Russo One', sans-serif;
-                font-weight: 400;
-                text-transform: none;
-                letter-spacing: 1px;
-                line-height: 1;
-                color: #eeeeee;
-                /* 은은하고 차분한 글로우로 변경 */
-                text-shadow: 0 0 10px rgba(255, 255, 255, 0.2), 
-                             0 0 20px rgba(79, 172, 254, 0.1);
-                display: block;
-            }
-
-            .header-date {
-                font-size: 0.9rem;
-                font-weight: 600;
-                letter-spacing: 1px;
-                color: #4facfe;
-                margin-bottom: 4px;
-            }
-
-            .header-time {
-                font-size: 0.8rem;
-                color: var(--text-secondary);
-                font-weight: 300;
-            }
-
-            .section-title {
-                scroll-margin-top: 150px;
-                font-size: 1.1rem;
-                font-weight: 600;
-                margin: 40px 0 20px;
-                color: var(--text);
-                display: flex;
-                align-items: center;
-                gap: 12px;
-                letter-spacing: 0.5px;
-            }
-            
-            .section-title::after {
-                content: '';
-                flex: 1;
-                height: 1px;
-                background: linear-gradient(90deg, var(--border), transparent);
-            }
-
-            .card {
-                background: var(--surface);
-                border-radius: 20px;
-                padding: 20px;
-                margin-bottom: 16px;
-                border: 1px solid var(--border);
-                transition: var(--transition);
-                text-decoration: none;
-                display: block;
-                color: inherit;
-                backdrop-filter: blur(10px);
-            }
-            
-            .card:hover {
-                transform: translateY(-4px);
-                background: var(--surface-hover);
-                border-color: rgba(255, 255, 255, 0.2);
-                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-            }
-
-            .card-title {
-                font-weight: 400;
-                font-size: 1.1rem;
-                line-height: 1.4;
-                margin-bottom: 12px;
-                display: -webkit-box;
-                -webkit-line-clamp: 2;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-                color: #efefef;
-            }
-
-            .card-meta {
-                font-size: 0.8rem;
-                color: var(--text-secondary);
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                font-weight: 300;
-            }
-
-            .tag {
-                color: var(--primary);
-                font-size: 0.75rem;
-                font-weight: 600;
-                text-transform: uppercase;
-                letter-spacing: 1px;
-            }
-
-            /* Briefing Card */
-            .briefing-card {
-                background: var(--surface);
-                padding: 20px;
-                border-radius: 24px;
-                margin-bottom: 40px;
-                border: 1px solid var(--border);
-                backdrop-filter: blur(10px);
-            }
-            .briefing-title {
-                font-weight: 600;
-                font-size: 1rem;
-                margin-bottom: 12px;
-                color: var(--primary);
-                display: flex;
-                align-items: center;
-                gap: 8px;
-                text-transform: uppercase;
-                letter-spacing: 1.5px;
-            }
-            .briefing-item {
-                padding: 15px 0;
-                border-top: 1px solid var(--border);
-            }
-            .briefing-label {
-                display: block;
-                font-weight: 600;
-                color: var(--primary);
-                font-size: 0.82rem;
-                margin-bottom: 6px;
-            }
-            .briefing-content {
-                display: block;
-                color: var(--text);
-                font-size: .96rem;
-                font-weight: 500;
-                line-height: 1.65;
-            }
-            .briefing-more { margin-top: 7px; color: var(--text-secondary); font-size: .87rem; line-height: 1.7; }
-            .briefing-more > summary { width: fit-content; color: var(--primary); cursor: pointer; font-weight: 600; }
-            .briefing-more > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
-            .briefing-more p { margin: 9px 0 0; }
-
-            .weekly-bridge { margin: 18px 0; color: var(--text-secondary); font-size: .88rem; }
-            .weekly-bridge a { color: var(--primary); }
-            .all-articles { margin-top: 28px; border-top: 1px solid var(--border); padding-top: 16px; }
-            .all-articles > summary { cursor: pointer; font-weight: 600; color: var(--primary); padding: 12px 0; }
-            .all-articles > summary:focus-visible { outline: 2px solid var(--primary); }
-
-            .front-page { margin: 28px 0 36px; }
-            .front-page-heading { font-size: 1.1rem; margin-bottom: 6px; }
-            .front-page-intro { color: var(--text-secondary); font-size: .85rem; margin: 0 0 22px; }
-            .front-page-section { margin: 22px 0 32px; }
-            .front-page-section h3 { font-size: 1rem; margin: 0 0 12px; }
-            .front-page .card { margin-bottom: 10px; padding: 16px; }
-            .front-page .card-illustrated { display: flex; align-items: flex-start; gap: 14px; }
-            .front-page .card-illustrated .card-copy { min-width: 0; flex: 1; }
-            .front-page .card-illustrated .card-art { width: 68px; height: 68px; flex: none; border-radius: 10px; }
-            .front-page .card-illustrated .card-art[hidden] { display: none; }
-            .front-page .card-illustrated .card-title { display: -webkit-box; line-height: 1.45; margin-bottom: 0; }
-            .card-preview { margin: 7px 0 10px; color: var(--text-secondary); font-size: .86rem; line-height: 1.55; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-            .front-page .card-preview { margin: 7px 0 8px; -webkit-line-clamp: 3; }
-            /* Keep the full list scannable even when many RSS items contain photos. */
-            .all-articles .article-photo { display: block; float: right; width: 88px; height: 88px; object-fit: cover; border-radius: 10px; margin: 0 0 8px 14px; }
-            .front-page .article-photo { display: block; width: 68px; height: 68px; object-fit: cover; border-radius: 10px; flex: none; }
-            .article-photo-credit { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-            .all-articles .article-photo[hidden], .front-page .article-photo[hidden] { display: none; }
-            .all-articles .card::after { content: ''; display: block; clear: both; }
-            .all-articles .card-meta { gap: 12px; flex-wrap: wrap; }
-            .all-articles .card-meta span:last-child { white-space: nowrap; }
-            @media (max-width: 400px) {
-                .front-page .article-photo, .front-page .card-illustrated .card-art { width: 60px; height: 60px; }
-                .all-articles .article-photo { width: 72px; height: 72px; }
-            }
-            .front-page-more { display: inline-block; color: var(--primary); font-size: .85rem; padding: 6px 0; }
-            .related-sources > summary { cursor: pointer; color: var(--primary); font-size: .82rem; margin-top: 10px; }
-            .related-link { display: block; color: var(--text-secondary); font-size: .84rem; padding: 6px 0; }
-
-            .sentiment-box {
-                margin-top: 24px;
-                padding-top: 20px;
-                border-top: 1px solid var(--border);
-            }
-            .sentiment-row {
-                display: flex;
-                margin-bottom: 12px;
-                font-size: 0.85rem;
-            }
-            .sentiment-type {
-                font-weight: 600;
-                margin-right: 15px;
-                min-width: 50px;
-            }
-            .sentiment-items {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 8px;
-            }
-            .sentiment-item {
-                background: var(--related-bg);
-                padding: 4px 10px;
-                border-radius: 8px;
-                border: 1px solid var(--border);
-                font-weight: 300;
-            }
-            .hojae { color: #ff4b4b; } 
-            .akjae { color: #4facfe; } 
-
-            .keyword-card {
-                background: linear-gradient(135deg, rgba(79, 172, 254, 0.08), rgba(255, 255, 255, 0.025));
-                border: 1px solid var(--border);
-                border-radius: 24px;
-                padding: 22px;
-                margin-bottom: 40px;
-                backdrop-filter: blur(10px);
-            }
-            .keyword-list {
-                display: flex;
-                flex-direction: column;
-                gap: 0;
-            }
-            .keyword-row {
-                border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-            }
-            .keyword-row:last-child {
-                border-bottom: 0;
-            }
-            .keyword-row[open] {
-                padding-bottom: 12px;
-            }
-            .keyword-summary {
-                display: grid;
-                grid-template-columns: 42px 1fr auto 18px;
-                gap: 12px;
-                align-items: center;
-                padding: 12px 0;
-                cursor: pointer;
-                list-style: none;
-            }
-            .keyword-summary::-webkit-details-marker {
-                display: none;
-            }
-            .keyword-summary:hover .keyword-word {
-                color: #d7ecff;
-            }
-            .keyword-rank {
-                color: var(--primary);
-                font-size: 0.85rem;
-                font-weight: 700;
-                letter-spacing: 0.5px;
-            }
-            .keyword-main {
-                min-width: 0;
-            }
-            .keyword-word {
-                color: var(--text);
-                font-size: 1.02rem;
-                font-weight: 600;
-                line-height: 1.25;
-                white-space: nowrap;
-                overflow: hidden;
-                text-overflow: ellipsis;
-            }
-            .keyword-reason {
-                color: #c9d7e6;
-                font-size: 0.82rem;
-                line-height: 1.45;
-                margin: 2px 0 10px 54px;
-                font-weight: 300;
-            }
-            .keyword-expand-icon {
-                color: var(--text-secondary);
-                font-size: 0.75rem;
-                transition: transform 0.2s ease;
-            }
-            .keyword-row[open] .keyword-expand-icon {
-                transform: rotate(180deg);
-                color: var(--primary);
-            }
-            .keyword-details {
-                margin-left: 54px;
-                padding: 0 0 2px;
-            }
-            .keyword-articles {
-                display: flex;
-                flex-direction: column;
-                gap: 7px;
-            }
-            .keyword-article {
-                display: block;
-                color: #d7ecff;
-                text-decoration: none;
-                font-size: 0.86rem;
-                line-height: 1.4;
-                padding: 9px 11px;
-                border-radius: 12px;
-                background: rgba(79, 172, 254, 0.07);
-                border: 1px solid rgba(79, 172, 254, 0.18);
-                transition: var(--transition);
-            }
-            .keyword-article:hover {
-                background: rgba(79, 172, 254, 0.13);
-                border-color: rgba(79, 172, 254, 0.32);
-            }
-            .keyword-article-source {
-                display: block;
-                color: var(--text-secondary);
-                font-size: 0.72rem;
-                margin-top: 3px;
-            }
-            .keyword-meta {
-                color: var(--text-secondary);
-                font-size: 0.74rem;
-                margin-top: 4px;
-                white-space: nowrap;
-                overflow: hidden;
-                text-overflow: ellipsis;
-            }
-            .keyword-count {
-                color: #d7ecff;
-                border: 1px solid rgba(79, 172, 254, 0.25);
-                border-radius: 999px;
-                padding: 4px 9px;
-                font-size: 0.75rem;
-                background: rgba(79, 172, 254, 0.08);
-                white-space: nowrap;
-            }
-
-            @media (max-width: 430px) {
-                .keyword-summary {
-                    grid-template-columns: 34px 1fr auto 14px;
-                    gap: 8px;
-                }
-                .keyword-details, .keyword-reason {
-                    margin-left: 42px;
-                }
-            }
-
-            /* Sticky Nav */
-            .sticky-nav {
-                position: sticky;
-                top: 0;
-                background: var(--nav-bg);
-                backdrop-filter: blur(20px);
-                z-index: 1000;
-                padding: 12px 20px;
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: flex-start;
-                gap: 8px;
-                border-bottom: 1px solid var(--border);
-            }
-            
-            .nav-pill {
-                padding: 8px 16px;
-                border-radius: 100px;
-                font-size: 0.8rem;
-                color: var(--text-secondary);
-                text-decoration: none;
-                white-space: nowrap;
-                transition: var(--transition);
-                font-weight: 400;
-                border: 1px solid transparent;
-            }
-            .nav-pill:active, .nav-pill.active {
-                background: var(--surface-hover);
-                color: var(--text);
-                border-color: var(--border);
-            }
-
-            /* --- Gemini Navigator Overlay (PWA in-app) --- */
-            body.no-scroll {
-                overflow: hidden;
-            }
-
-            .gemini-overlay {
-                position: fixed;
-                inset: 0;
-                z-index: 3000;
-                background: rgba(0, 0, 0, 0.85);
-                backdrop-filter: blur(18px);
-                display: none;
-            }
-            .gemini-overlay.open {
-                display: flex;
-                flex-direction: column;
-            }
-            .gemini-overlay-header {
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                gap: 12px;
-                padding: 12px 14px;
-                border-bottom: 1px solid var(--border);
-                background: rgba(5, 5, 5, 0.85);
-            }
-            .gemini-overlay-title {
-                font-size: 0.9rem;
-                font-weight: 600;
-                color: var(--text);
-                letter-spacing: 0.2px;
-                display: flex;
-                align-items: center;
-                gap: 8px;
-                min-width: 0;
-            }
-            .gemini-overlay-actions {
-                display: flex;
-                align-items: center;
-                gap: 8px;
-            }
-            .gemini-icon-btn {
-                width: 40px;
-                height: 40px;
-                border-radius: 12px;
-                border: 1px solid var(--border);
-                background: var(--surface);
-                color: var(--text);
-                cursor: pointer;
-                font-size: 1rem;
-                line-height: 1;
-                display: inline-flex;
-                align-items: center;
-                justify-content: center;
-                transition: var(--transition);
-                text-decoration: none;
-                user-select: none;
-            }
-            .gemini-icon-btn:hover {
-                background: var(--surface-hover);
-                border-color: rgba(255, 255, 255, 0.2);
-            }
-            .gemini-overlay-body {
-                flex: 1;
-                position: relative;
-            }
-            .gemini-overlay-loading {
-                position: absolute;
-                inset: 0;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: center;
-                gap: 10px;
-                color: var(--text-secondary);
-                font-size: 0.9rem;
-                padding: 20px;
-                text-align: center;
-            }
-            .gemini-overlay-iframe {
-                width: 100%;
-                height: 100%;
-                border: 0;
-                background: #000;
-            }
-
-            .card.priority {
-                border-left: 3px solid var(--card-priority-border);
-                background: var(--card-priority-bg);
-            }
-            
-            .card.representative {
-                border-left: 3px solid rgba(79, 172, 254, 0.6);
-                background: rgba(79, 172, 254, 0.03);
-            }
-            
-            .sector-subheading {
-                font-weight: 600;
-                font-size: 0.95rem;
-                color: var(--primary);
-                margin-top: 24px;
-                margin-bottom: 12px;
-                padding-left: 8px;
-                border-left: 3px solid var(--primary);
-            }
-
-            details.related-sources {
-                font-size: 0.8rem;
-                margin-top: 15px;
-                border-top: 1px solid var(--border);
-                padding-top: 12px;
-            }
-            details.related-sources summary {
-                color: var(--text-secondary);
-                cursor: pointer;
-                outline: none;
-                list-style: none;
-                font-weight: 300;
-                display: flex;
-                align-items: center;
-                gap: 5px;
-            }
-            .related-link {
-                display: block;
-                color: var(--primary);
-                text-decoration: none;
-                padding: 10px 14px;
-                margin-top: 8px;
-                background: var(--related-bg);
-                border-radius: 12px;
-                border: 1px solid var(--border);
-                white-space: nowrap;
-                overflow: hidden;
-                text-overflow: ellipsis;
-                font-weight: 300;
-            }
-
-            .weather-container {
-                display: flex;
-                align-items: center;
-                gap: 20px;
-                padding: 15px 35px;
-                background: rgba(255, 255, 255, 0.05);
-                backdrop-filter: blur(15px);
-                border-radius: 40px;
-                border: 1px solid rgba(255, 255, 255, 0.1);
-                width: fit-content;
-                margin: 25px auto 0;
-                position: relative;
-                z-index: 1;
-            }
-
-            #weather-icon-wrapper {
-                width: 50px;
-                height: 50px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-
-            #weather-temp-main {
-                font-size: 1.4rem;
-                font-weight: 700;
-                display: flex;
-                align-items: center;
-                gap: 12px;
-                color: #ffffff;
-            }
-
-            #weather-range {
-                font-size: 0.95rem;
-                color: #888;
-                font-weight: 400;
-            }
-
-            .weather-extra {
-                font-size: 0.85rem;
-                color: #4facfe;
-                margin-top: 4px;
-                font-weight: 500;
-            }
-
-            #weather-diff-box {
-                font-size: 0.85rem;
-                color: #ffb74d;
-                margin-top: 4px;
-                font-weight: 500;
-            }
-
-            /* Weather Icons SVGs */
-            .weather-svg {
-                width: 36px;
-                height: 36px;
-            }
-
-            .sun {
-                fill: #FFD60A;
-                animation: rotate 20s linear infinite;
-            }
-
-            .cloud {
-                fill: #8E8E93;
-            }
-
-            .rain-drop {
-                fill: #007AFF;
-                animation: rain 1s linear infinite;
-            }
-
-            .snow-flake {
-                fill: #FFFFFF;
-                animation: snow 2s linear infinite;
-            }
-
-            @keyframes rotate {
-                from { transform: rotate(0deg); }
-                to { transform: rotate(360deg); }
-            }
-
-            @keyframes rain {
-                0% { transform: translateY(-5px); opacity: 0; }
-                50% { opacity: 1; }
-                100% { transform: translateY(10px); opacity: 0; }
-            }
-
-            @keyframes snow {
-                0% { transform: translateY(-5px) rotate(0deg); opacity: 0; }
-                50% { opacity: 1; }
-                100% { transform: translateY(10px) rotate(360deg); opacity: 0; }
-            }
-
-            footer {
-                text-align: center;
-                margin-top: 60px;
-                color: #333;
-                font-size: 0.7rem;
-                letter-spacing: 2px;
-                text-transform: uppercase;
-            }
-
-            .header-actions {
-                position: relative;
-                z-index: 1;
-                margin: 20px auto 0;
-                display: flex;
-                justify-content: center;
-            }
-
-            .action-btn {
-                background: transparent;
-                color: var(--text-secondary);
-                border: 1px solid var(--border);
-                padding: 10px 20px;
-                border-radius: 100px;
-                font-size: 0.75rem;
-                font-weight: 500;
-                cursor: pointer;
-                transition: var(--transition);
-                text-transform: uppercase;
-                letter-spacing: 1px;
-            }
-            .action-btn:hover {
-                border-color: var(--primary);
-                color: var(--text);
-                background: var(--surface);
-            }
-
-            .briefing-cta {
-                margin-top: 16px;
-                padding-top: 14px;
-                border-top: 1px solid var(--border);
-                font-size: 0.85rem;
-            }
-
-            .briefing-cta a {
-                color: var(--primary);
-                text-decoration: none;
-                font-weight: 400;
-            }
-
-            .share-toast {
-                position: fixed;
-                left: 50%;
-                bottom: 24px;
-                transform: translateX(-50%) translateY(20px);
-                background: rgba(10, 10, 10, 0.9);
-                color: #fff;
-                border: 1px solid var(--border);
-                border-radius: 12px;
-                padding: 10px 14px;
-                font-size: 0.82rem;
-                z-index: 4000;
-                opacity: 0;
-                pointer-events: none;
-                transition: all 0.25s ease;
-            }
-
-            .share-toast.show {
-                opacity: 1;
-                transform: translateX(-50%) translateY(0);
-            }
-
-        </style>
+.weather-container:not(:has(svg)) {display:none}
+.weather-svg .cloud {fill:#83949a}
+.weather-svg .sun {fill:#d89729}
+.weather-svg circle:not(.sun) {fill:#628ca8}
+.weather-svg polygon {fill:#eda01c}
+.reader-tools button:last-child {white-space:nowrap}
+.briefing-item:nth-child(2):last-child {max-width:42em}
+</style><script>(() => {
+  const root = document.documentElement;
+  const key = 'morningnews.reader.v1';
+  let size = 18, night = false;
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if ([16,18,20,22,24].includes(saved?.size)) size = saved.size;
+    night = saved?.night === true;
+  } catch {} // Private browsers may deny storage.
+  function apply() {
+    root.style.setProperty('--reading', `${size / 16}rem`);
+    root.classList.toggle('night', night);
+    const tools = document.querySelector('.reader-tools');
+    if (!tools) return;
+    tools.querySelector('output').textContent = size;
+    tools.querySelector('[data-read="less"]').disabled = size <= 16;
+    tools.querySelector('[data-read="more"]').disabled = size >= 24;
+    const mode = tools.querySelector('[data-read="night"]');
+    mode.setAttribute('aria-pressed', night);
+    mode.textContent = night ? '☀ 낮' : '☾ 밤';
+  }
+  apply();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply();
+    const nav = document.querySelector('.sticky-nav');
+    const toggle = document.createElement('button');
+    toggle.className = 'contents';
+    toggle.textContent = '☰ 목차';
+    nav.id = 'sections';
+    toggle.setAttribute('aria-controls', nav.id);
+    function expand(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('expanded', open);
+    }
+    expand(false);
+    nav.before(toggle);
+    toggle.onclick = () => expand(!nav.classList.contains('expanded'));
+    document.addEventListener('click', e => {
+      if (e.target !== toggle) expand(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && nav.classList.contains('expanded')) {
+        expand(false);
+        toggle.focus();
+      }
+    });
+    document.querySelector('.reader-tools').addEventListener('click', e => {
+      const command = e.target.dataset.read;
+      if (!command) return;
+      const anchor = document.elementFromPoint(innerWidth/2, innerHeight/3)?.closest('.card,.briefing-item');
+      const before = anchor?.getBoundingClientRect().top;
+      if (command === 'night') night = !night;
+      else size = Math.max(16, Math.min(24, size + (command === 'more' ? 2 : -2)));
+      apply();
+      if (anchor) scrollBy(0, anchor.getBoundingClientRect().top - before);
+      try { localStorage.setItem(key, JSON.stringify({size,night})); } catch {}
+    });
+  });
+})();
+</script>
         
         </head>
         <body>
@@ -1096,9 +626,9 @@ ${shareText}`);
                 <header>
                     <div class="header-meta">
                         <span class="header-date">2026.12.27</span>
-                        <span class="header-time">Generated at 06:02:45</span>
+                        <span class="header-time">06:02 발행</span>
                     </div>
-                    <h1>Morning News</h1>
+                    <h1>모닝뉴스<small>MORNING NEWS</small></h1>
                     
         <div class="weather-container">
             <div id="weather-icon-wrapper">
@@ -1115,11 +645,31 @@ ${shareText}`);
             </div>
         </div>
         
-                    <div class="header-actions">
-                        <button class="action-btn" onclick="shareMorningBriefing()">📤 오늘 브리핑 공유</button>
-                    </div>
+
                 </header>
-        <div class="sticky-nav"><a href="archive.html" class="nav-pill">🗓️ 아카이브</a><a href="#경제/거시" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">경제/거시 (13)</a><a href="#부동산" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">부동산 (21)</a><a href="#국제" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">국제 (8)</a><a href="#기업/산업" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">기업/산업 (26)</a><a href="#정치" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">정치 (13)</a><a href="#science" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">테크 (10)</a><a href="#인물별" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">👤 인물별 (13)</a></div><p class="weekly-bridge">한 주의 뉴스가 생활과 시장에 미치는 영향은 <a href="https://glamboy77-tech.github.io/sunday-radar/" rel="noopener noreferrer">Sunday Radar 주간 브리핑</a>에서 이어 읽으세요.</p><div class="briefing-card"><div class="briefing-title">⚡ Morning Briefing</div><div class="briefing-item"><span class="briefing-label">경제/거시</span><span class="briefing-content">2027년 한국 경제 성장률은 3.4~4.0%로 전망됐으며, AI와 금리가 변수로 꼽혔다.</span></div><div class="briefing-item"><span class="briefing-label">부동산</span><span class="briefing-content">일산 재건축 특별정비구역 지정 물량이 6.2배 확대됐다.</span></div><div class="briefing-item"><span class="briefing-label">국제</span><span class="briefing-content">러시아가 성탄절 휴전 종료 후 우크라이나를 공습해 키이우에서 15명이 사상했다.</span></div><div class="briefing-item"><span class="briefing-label">기업/산업</span><span class="briefing-content">삼성전자가 엑시노스 2700을 양산해 퀄컴 의존을 낮추겠다는 승부수를 띄웠다.</span></div><div class="briefing-item"><span class="briefing-label">정치</span><span class="briefing-content">이 대통령은 핵잠수함 건조 절차가 이미 시작됐다고 밝혔다.</span></div></div><section class="front-page" aria-label="오늘의 읽을거리"><h2 class="front-page-heading">오늘 먼저 읽을 뉴스</h2><p class="front-page-intro">관심 분야에서 최대 세 꼭지씩 골랐습니다. 전체 기사는 아래에서 볼 수 있어요.</p><div class="front-page-section"><h3>경제/거시</h3><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502220001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226045500002" class="card-title" target="_blank" rel="noopener noreferrer">[2027 경제전망] ④ &quot;한미 금리 더 오른다…환율은 1,300원대 초반&quot;</a><p class="card-preview">정책팀 = 국내 주요 경제연구기관장들은 내년 미국과 한국의 기준금리가 추가로 오르는 반면 원/달러 환율은 1,300원대 초반으...</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div><details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5" class="related-link" target="_blank" rel="noopener noreferrer">[2027 경제전망] ④ &quot;한미 금리 더 오른다…환율은 1,300원대 초반&quot; - 연합뉴스 · 키워드-금리환율코스피</a></details></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612770001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226038900002" class="card-title" target="_blank" rel="noopener noreferrer">[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담</a><p class="card-preview">정책팀 = 내년에도 반도체 호황에 힘입어 한국 경제가 성장세를 이어가겠지만 청년층의 고용 한파는 지속될 것으로 전망됐다.</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226045300002" class="card-title" target="_blank" rel="noopener noreferrer">[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수</a><p class="card-preview">정책팀 = 국내 주요 경제 연구기관장들은 내년 한국 경제가 인공지능(AI)·반도체 호황에 힘입어 3.4∼4.0% 성장할 것으로...</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div><details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlV253Vk1MT1paRWYtX0E5VE9DT3cycmpPTzdGTnRYbXVQbGFrRkliNEpuOUFEVjBaTzJpZGhSOFVJTE9ELUh2cjBMTWM1UHRvWHc?oc=5" class="related-link" target="_blank" rel="noopener noreferrer">[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 매일경제 마켓 · 키워드-금리환율코스피</a></details></div></div><a class="front-page-more" href="#경제/거시" onclick="document.querySelector('.all-articles').open = true">경제/거시 기사 전체 보기 →</a></div><div class="front-page-section"><h3>부동산</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5oYjQ1SDJIbE82dlUzVzdfZFY0NHo2bXh3S1lnZTNxYThYRU5fR2ZIUHdKeG53TTFmcU5qdUdRVEFRbE9ZeER0X3E3dTZhTTdIWFk2TnN6ODVWXy1SdWU5c3NxMzBaUmROYmc?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">군포시, 재건축 4개 구역 조건부 의결… 8364호 특별정비구역 지정 추진 - 천지일보</a><p class="card-preview">군포시, 재건축 4개 구역 조건부 의결… 8364호 특별정비구역 지정 추진 천지일보</p><div class="card-meta">키워드-부동산정책</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RZ3VnVVhoMmptaExPZWU3U1Y0aXpjV1A5TU02OUc3Y29vT0duRElORVJyREFpSVppZ09nNDBZOTlzOHBoM2gxUzk0TUY3Vk5JT2tvTmNLY2xVY296dVV0VVllTWlJQQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">일산 재건축 &#x27;날개&#x27;…특별정비구역 지정 물량 6.2배 확대 - 건설이코노미뉴스</a><p class="card-preview">일산 재건축 &#x27;날개&#x27;…특별정비구역 지정 물량 6.2배 확대 건설이코노미뉴스</p><div class="card-meta">키워드-부동산정책</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/03/17/PYH2026031714170001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261225000200002" class="card-title" target="_blank" rel="noopener noreferrer">부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져</a><p class="card-preview">김수현 기자 = 지난해 부동산 자산 상위 1% 가구에 진입하기 위한 기준선이 34억원으로 1년 새 4억원 높아졌다.</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div></div></div><a class="front-page-more" href="#부동산" onclick="document.querySelector('.all-articles').open = true">부동산 기사 전체 보기 →</a></div><div class="front-page-section"><h3>국제</h3><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269325.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261226/135269324/1" class="card-title" target="_blank" rel="noopener noreferrer">이란 외무장관 “美와 휴전 협상 진전 없어…경제 제재도 실패할 것”</a><p class="card-preview">아바스 아라그치 이란 외무장관이 미국과 진지한 휴전 협상이 이뤄지지 않고 있다고 밝혔다. 미국이 군사 행동과 대(對)이란 정책에서 난관에 부딪히자 다시 경제적 압박과 제재에 의존하고 있다고 비판했다.아라그치 장관은 26일(현지 시간) 공개된 러시아 관영…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269356.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261226/135269355/1" class="card-title" target="_blank" rel="noopener noreferrer">이란군 “호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생”</a><p class="card-preview">이란군이 호르무즈 해협 인근에서 유조선 4척이 기뢰와 충돌해 화재가 발생했다고 밝혔다. 이란 측이 허가하지 않은 항로로 해협을 통과하려다 사고가 발생했다는 주장이다.26일(현지 시간) 이란 타스님통신과 이란 국영 TV 등에 따르면 이란군은 유조선 4척이…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269334.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261226/135269333/1" class="card-title" target="_blank" rel="noopener noreferrer">美 법무부, 엡스타인 문건 추가 제출 거부…민주당 반발</a><p class="card-preview">미국 법무부와 민주당이 미성년자 성착취범 제프리 엡스타인 관련 수사 문건 공개를 놓고 정면충돌했다. 민주당은 도널드 트럼프 행정부가 핵심 증거를 은폐하고 있다고 주장했으나 법무부는 정치적 공세라고 반박했다.25일(현지 시간) 미국 폭스뉴스와 정치전문매체…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><a class="front-page-more" href="#국제" onclick="document.querySelector('.all-articles').open = true">국제 기사 전체 보기 →</a></div><div class="front-page-section"><h3>기업/산업</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261226000046" class="card-title" target="_blank" rel="noopener noreferrer">“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”</a><p class="card-preview">미국 의회를 통과한 대(對)중국 반도체 수출통제 강화법이 미중 간 인공지능(AI) 기술 격차를 최소 2개월 더 벌리는 효과를 낼 것이라는 분석이 나왔다. 미국 뉴욕타임스는 25일(현지시간) 전직 국가안보 당국자와 전문가 의견, 자체 분석을 종합해 이같이…</p><div class="card-meta">전자신문</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261226000021" class="card-title" target="_blank" rel="noopener noreferrer">“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”</a><p class="card-preview">삼성전자가 자체 애플리케이션(앱) 장터 &#x27;갤럭시 스토어&#x27;에 인공지능(AI) 기반 앱 요약 기능을 도입한다. 이용자가 앱의 주요 기능과 특징을 한눈에 파악할 수 있도록 지원하는 서비스다. 26일 샘모바일 등 외신에 따르면 삼성전자는 갤럭시S26 시리즈 대상…</p><div class="card-meta">전자신문</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261223000446" class="card-title" target="_blank" rel="noopener noreferrer">출시 두 달 아이폰 듀오…수급 안정·앱 최적화 확대</a><p class="card-preview">애플의 첫 폴더블 스마트폰 &#x27;아이폰 듀오&#x27;가 국내 출시 두 달 만에 공급 부족과 앱 최적화 등 초기 문제를 상당 부분 해소했다. 출시 당시 3개월에 달했던 배송 대기 기간이 바로 구매로 바뀐데다 폴더블 디스플레이에 최적화된 애플리케이션(앱)도 50만개를…</p><div class="card-meta">전자신문</div></div></div><a class="front-page-more" href="#기업/산업" onclick="document.querySelector('.all-articles').open = true">기업/산업 기사 전체 보기 →</a></div><div class="front-page-section"><h3>정치</h3><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404920006300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226045700001" class="card-title" target="_blank" rel="noopener noreferrer">非친한계서도 조기전대론…국힘 일각서 고개 드는 長체제 비토론</a><p class="card-preview">박수윤 박형빈 노선웅 기자 = 국민의힘 친한(친한동훈)계 배현진 의원이 징계 무효 소송에서 승소한 것을 계기로 당내에서 장동혁...</p><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span><div class="card-meta">연합뉴스-정치</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.chosun.com/politics/diplomacy-defense/2026/12/27/H2C62SOLRFFNZDOWPQ6TCJB7DQ/" class="card-title" target="_blank" rel="noopener noreferrer">전작권 급물살에 “줏대 있는 군인” 강조한 정승조</a><div class="card-meta">조선일보-정치</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTFpoU3Fmekx2dkdfVVNObUJiSTRMckJuUDBGWGxZN1o4SGUzWUE0NkZMenMySm90Qy1obzlXV2pmQXBmTHQ3U0ExNkJHSmZrbzVzSEszLWczdlJfUHlMQmdfLTlpTGRMVTVN?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">염태영 의원, 미성년 집주인 전세보증금 반환 책임 회피 막는 ‘주택도시기금법’ 일부개정법률안 대표발의 - 뉴스데일리</a><p class="card-preview">염태영 의원, 미성년 집주인 전세보증금 반환 책임 회피 막는 ‘주택도시기금법’ 일부개정법률안 대표발의 뉴스데일리</p><div class="card-meta">키워드-부동산정책</div></div></div><a class="front-page-more" href="#정치" onclick="document.querySelector('.all-articles').open = true">정치 기사 전체 보기 →</a></div><div class="front-page-section"><h3>테크</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVNqVDAyZ3FfbGRsUS0tRnc0ZUJ4UlNWM0pGVWlERnRCbG1McU1KNjJJLU9LbEhuajJtQnFEb1MwRS1QUGRwTGNnVFJ1cDJFa0JRQ3ZBY25wYjlSNUh6NEVNUVpSd000emNycnZiSnVmLTV4LWhGa1h2eFdLZC1tc2VxYUdGYmxfZUZ0TFBaUQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">“너는 전문가야” 시켜도 AI는 똑똑해지지 않는다? - 사이언스타임즈</a><p class="card-preview">“너는 전문가야” 시켜도 AI는 똑똑해지지 않는다? 사이언스타임즈</p><div class="card-meta">사이언스타임즈</div></div></div><a class="front-page-more" href="#science" onclick="document.querySelector('.all-articles').open = true">테크 기사 전체 보기 →</a></div></section><details class="all-articles"><summary>기사 원문 더 보기</summary><div id="경제/거시" class="section-title">경제/거시</div>
+        <div class="reader-bar"><div class="sticky-nav"><a href="archive.html" class="nav-pill">지난 신문</a><a href="#경제/거시" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">경제/거시 (13)</a><a href="#부동산" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">부동산 (21)</a><a href="#국제" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">국제 (8)</a><a href="#기업/산업" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">기업/산업 (26)</a><a href="#정치" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">정치 (13)</a><a href="#science" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">테크 (10)</a><a href="#인물별" class="nav-pill" onclick="document.querySelector('.all-articles').open = true">인물별 (13)</a></div><div class="reader-tools" role="group" aria-label="읽기 설정">
+        <button data-read="less" aria-label="글자 작게">가−</button>
+        <output aria-label="본문 글자 크기">18</output>
+        <button data-read="more" aria-label="글자 크게">가+</button>
+        <button data-read="night" aria-pressed="false" aria-label="야간 모드">☾ 밤</button>
+        <button onclick="shareMorningBriefing()" aria-label="브리핑 공유">공유</button>
+    </div></div><div class="briefing-card"><h2 class="briefing-title">아침 브리핑</h2><div class="briefing-item"><span class="briefing-label">경제/거시</span><span class="briefing-content">2027년 한국 경제 성장률은 3.4~4.0%로 전망됐으며, AI와 금리가 변수로 꼽혔다.</span><svg class="engraving" viewBox="0 0 480 134" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(34)"><path stroke="currentColor" d="M0 0V4" stroke-width="2"/></pattern>
+  <pattern id="water" width="16" height="5" patternUnits="userSpaceOnUse"><path stroke="currentColor" d="M0 1h12m-6 3h3" stroke-width=".7"/></pattern>
+ </defs>
+ <circle cx="324" cy="51" r="36" fill="var(--red)"/>
+ <path fill="var(--paper)" d="M255 36h123v1H255zm0 9h157v2H255zm0 10h100v2H255z"/>
+ <g stroke="currentColor" fill="var(--paper)" stroke-linejoin="round">
+  <path d="M1 84l61-24 22 6 45-27 29 12 42-14 23 12 8-2 31 17 18-3 55 16 56-33 20 6 34-14 34 6v54H1Z"/>
+  <path fill="url(#hatch)" d="M1 84l61-24 22 6 45-27-21 27 50-15 42-14-23 25 39-10 46 12 18-3 55 16 56-33-7 20 61-28-13 23 47-17v54H1Z"/>
+  <path d="M1 74l28 2 44 13 77-22 47 8 26 12 39-5 61 10 44-13 44-6 68-13v43H1Z"/>
+  <path fill="currentColor" d="M1 78l27 4 36 12 51-10 32-12 43 14 26 10 31-2 32 7H1zm298 23 67-14 41-6 72-16v36z"/>
+  <path d="M1 103h478m-353-68q7-3 12 2 4-8 12-8m-43-6q4-1 7 2 3-5 9-5m-34 18q4-1 7 2 3-5 9-5" fill="none"/>
+ </g>
+ <path fill="url(#water)" d="M1 106h478l-98 14-101-2-35 12-61-8-96 3z"/>
+</svg>
+</div><div class="briefing-item"><span class="briefing-label">부동산</span><span class="briefing-content">일산 재건축 특별정비구역 지정 물량이 6.2배 확대됐다.</span></div><div class="briefing-item"><span class="briefing-label">국제</span><span class="briefing-content">러시아가 성탄절 휴전 종료 후 우크라이나를 공습해 키이우에서 15명이 사상했다.</span></div><div class="briefing-item"><span class="briefing-label">기업/산업</span><span class="briefing-content">삼성전자가 엑시노스 2700을 양산해 퀄컴 의존을 낮추겠다는 승부수를 띄웠다.</span></div><div class="briefing-item"><span class="briefing-label">정치</span><span class="briefing-content">이 대통령은 핵잠수함 건조 절차가 이미 시작됐다고 밝혔다.</span></div></div><section class="front-page" aria-label="오늘의 읽을거리"><h2 class="front-page-heading">오늘 먼저 읽을 뉴스</h2><p class="front-page-intro">관심 분야에서 최대 세 꼭지씩 골랐습니다. 전체 기사는 아래에서 볼 수 있어요.</p><div class="front-page-section"><h3>경제/거시</h3><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502220001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226045500002" class="card-title" target="_blank" rel="noopener noreferrer">[2027 경제전망] ④ &quot;한미 금리 더 오른다…환율은 1,300원대 초반&quot;</a><p class="card-preview">정책팀 = 국내 주요 경제연구기관장들은 내년 미국과 한국의 기준금리가 추가로 오르는 반면 원/달러 환율은 1,300원대 초반으...</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div><details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5" class="related-link" target="_blank" rel="noopener noreferrer">[2027 경제전망] ④ &quot;한미 금리 더 오른다…환율은 1,300원대 초반&quot; - 연합뉴스 · 키워드-금리환율코스피</a></details></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612770001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226038900002" class="card-title" target="_blank" rel="noopener noreferrer">[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담</a><p class="card-preview">정책팀 = 내년에도 반도체 호황에 힘입어 한국 경제가 성장세를 이어가겠지만 청년층의 고용 한파는 지속될 것으로 전망됐다.</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#4facfe;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M18 60V43m15 17V33m15 27V20m15 40V39" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M17 33l17-10 15 7 14-13" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226045300002" class="card-title" target="_blank" rel="noopener noreferrer">[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수</a><p class="card-preview">정책팀 = 국내 주요 경제 연구기관장들은 내년 한국 경제가 인공지능(AI)·반도체 호황에 힘입어 3.4∼4.0% 성장할 것으로...</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div><details class="related-sources"><summary>관련 기사 1건 더 보기</summary><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlV253Vk1MT1paRWYtX0E5VE9DT3cycmpPTzdGTnRYbXVQbGFrRkliNEpuOUFEVjBaTzJpZGhSOFVJTE9ELUh2cjBMTWM1UHRvWHc?oc=5" class="related-link" target="_blank" rel="noopener noreferrer">[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 매일경제 마켓 · 키워드-금리환율코스피</a></details></div></div><a class="front-page-more" href="#경제/거시" onclick="document.querySelector('.all-articles').open = true">경제/거시 기사 전체 보기 →</a></div><div class="front-page-section"><h3>부동산</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5oYjQ1SDJIbE82dlUzVzdfZFY0NHo2bXh3S1lnZTNxYThYRU5fR2ZIUHdKeG53TTFmcU5qdUdRVEFRbE9ZeER0X3E3dTZhTTdIWFk2TnN6ODVWXy1SdWU5c3NxMzBaUmROYmc?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">군포시, 재건축 4개 구역 조건부 의결… 8364호 특별정비구역 지정 추진 - 천지일보</a><p class="card-preview">군포시, 재건축 4개 구역 조건부 의결… 8364호 특별정비구역 지정 추진 천지일보</p><div class="card-meta">키워드-부동산정책</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RZ3VnVVhoMmptaExPZWU3U1Y0aXpjV1A5TU02OUc3Y29vT0duRElORVJyREFpSVppZ09nNDBZOTlzOHBoM2gxUzk0TUY3Vk5JT2tvTmNLY2xVY296dVV0VVllTWlJQQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">일산 재건축 &#x27;날개&#x27;…특별정비구역 지정 물량 6.2배 확대 - 건설이코노미뉴스</a><p class="card-preview">일산 재건축 &#x27;날개&#x27;…특별정비구역 지정 물량 6.2배 확대 건설이코노미뉴스</p><div class="card-meta">키워드-부동산정책</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/03/17/PYH2026031714170001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#e6b368;background:#172028" xmlns="http://www.w3.org/2000/svg"><path d="M13 38l27-22 27 22v30H13z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 68V46h16v22M21 42h5m28 0h5" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261225000200002" class="card-title" target="_blank" rel="noopener noreferrer">부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져</a><p class="card-preview">김수현 기자 = 지난해 부동산 자산 상위 1% 가구에 진입하기 위한 기준선이 34억원으로 1년 새 4억원 높아졌다.</p><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span><div class="card-meta">연합뉴스-경제</div></div></div><a class="front-page-more" href="#부동산" onclick="document.querySelector('.all-articles').open = true">부동산 기사 전체 보기 →</a></div><div class="front-page-section"><h3>국제</h3><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269325.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261226/135269324/1" class="card-title" target="_blank" rel="noopener noreferrer">이란 외무장관 “美와 휴전 협상 진전 없어…경제 제재도 실패할 것”</a><p class="card-preview">아바스 아라그치 이란 외무장관이 미국과 진지한 휴전 협상이 이뤄지지 않고 있다고 밝혔다. 미국이 군사 행동과 대(對)이란 정책에서 난관에 부딪히자 다시 경제적 압박과 제재에 의존하고 있다고 비판했다.아라그치 장관은 26일(현지 시간) 공개된 러시아 관영…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269356.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261226/135269355/1" class="card-title" target="_blank" rel="noopener noreferrer">이란군 “호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생”</a><p class="card-preview">이란군이 호르무즈 해협 인근에서 유조선 4척이 기뢰와 충돌해 화재가 발생했다고 밝혔다. 이란 측이 허가하지 않은 항로로 해협을 통과하려다 사고가 발생했다는 주장이다.26일(현지 시간) 이란 타스님통신과 이란 국영 TV 등에 따르면 이란군은 유조선 4척이…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><div class="card card-illustrated"><img class="article-photo" src="https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269334.1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.donga.com/news/Inter/article/all/20261226/135269333/1" class="card-title" target="_blank" rel="noopener noreferrer">美 법무부, 엡스타인 문건 추가 제출 거부…민주당 반발</a><p class="card-preview">미국 법무부와 민주당이 미성년자 성착취범 제프리 엡스타인 관련 수사 문건 공개를 놓고 정면충돌했다. 민주당은 도널드 트럼프 행정부가 핵심 증거를 은폐하고 있다고 주장했으나 법무부는 정치적 공세라고 반박했다.25일(현지 시간) 미국 폭스뉴스와 정치전문매체…</p><span class="article-photo-credit">사진: 동아일보-국제 RSS</span><div class="card-meta">동아일보-국제</div></div></div><a class="front-page-more" href="#국제" onclick="document.querySelector('.all-articles').open = true">국제 기사 전체 보기 →</a></div><div class="front-page-section"><h3>기업/산업</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261226000046" class="card-title" target="_blank" rel="noopener noreferrer">“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”</a><p class="card-preview">미국 의회를 통과한 대(對)중국 반도체 수출통제 강화법이 미중 간 인공지능(AI) 기술 격차를 최소 2개월 더 벌리는 효과를 낼 것이라는 분석이 나왔다. 미국 뉴욕타임스는 25일(현지시간) 전직 국가안보 당국자와 전문가 의견, 자체 분석을 종합해 이같이…</p><div class="card-meta">전자신문</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261226000021" class="card-title" target="_blank" rel="noopener noreferrer">“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”</a><p class="card-preview">삼성전자가 자체 애플리케이션(앱) 장터 &#x27;갤럭시 스토어&#x27;에 인공지능(AI) 기반 앱 요약 기능을 도입한다. 이용자가 앱의 주요 기능과 특징을 한눈에 파악할 수 있도록 지원하는 서비스다. 26일 샘모바일 등 외신에 따르면 삼성전자는 갤럭시S26 시리즈 대상…</p><div class="card-meta">전자신문</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.etnews.com/20261223000446" class="card-title" target="_blank" rel="noopener noreferrer">출시 두 달 아이폰 듀오…수급 안정·앱 최적화 확대</a><p class="card-preview">애플의 첫 폴더블 스마트폰 &#x27;아이폰 듀오&#x27;가 국내 출시 두 달 만에 공급 부족과 앱 최적화 등 초기 문제를 상당 부분 해소했다. 출시 당시 3개월에 달했던 배송 대기 기간이 바로 구매로 바뀐데다 폴더블 디스플레이에 최적화된 애플리케이션(앱)도 50만개를…</p><div class="card-meta">전자신문</div></div></div><a class="front-page-more" href="#기업/산업" onclick="document.querySelector('.all-articles').open = true">기업/산업 기사 전체 보기 →</a></div><div class="front-page-section"><h3>정치</h3><div class="card card-illustrated"><img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404920006300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><svg class="card-art" hidden viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.yna.co.kr/view/AKR20261226045700001" class="card-title" target="_blank" rel="noopener noreferrer">非친한계서도 조기전대론…국힘 일각서 고개 드는 長체제 비토론</a><p class="card-preview">박수윤 박형빈 노선웅 기자 = 국민의힘 친한(친한동훈)계 배현진 의원이 징계 무효 소송에서 승소한 것을 계기로 당내에서 장동혁...</p><span class="article-photo-credit">사진: 연합뉴스-정치 RSS</span><div class="card-meta">연합뉴스-정치</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://www.chosun.com/politics/diplomacy-defense/2026/12/27/H2C62SOLRFFNZDOWPQ6TCJB7DQ/" class="card-title" target="_blank" rel="noopener noreferrer">전작권 급물살에 “줏대 있는 군인” 강조한 정승조</a><div class="card-meta">조선일보-정치</div></div></div><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTFpoU3Fmekx2dkdfVVNObUJiSTRMckJuUDBGWGxZN1o4SGUzWUE0NkZMenMySm90Qy1obzlXV2pmQXBmTHQ3U0ExNkJHSmZrbzVzSEszLWczdlJfUHlMQmdfLTlpTGRMVTVN?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">염태영 의원, 미성년 집주인 전세보증금 반환 책임 회피 막는 ‘주택도시기금법’ 일부개정법률안 대표발의 - 뉴스데일리</a><p class="card-preview">염태영 의원, 미성년 집주인 전세보증금 반환 책임 회피 막는 ‘주택도시기금법’ 일부개정법률안 대표발의 뉴스데일리</p><div class="card-meta">키워드-부동산정책</div></div></div><a class="front-page-more" href="#정치" onclick="document.querySelector('.all-articles').open = true">정치 기사 전체 보기 →</a></div><div class="front-page-section"><h3>테크</h3><div class="card card-illustrated"><svg class="card-art" viewBox="0 0 80 80" aria-hidden="true" focusable="false" style="color:#83c9ab;background:#172028" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 40h54M40 13c-14 14-14 40 0 54M40 13c14 14 14 40 0 54" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="card-copy"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVNqVDAyZ3FfbGRsUS0tRnc0ZUJ4UlNWM0pGVWlERnRCbG1McU1KNjJJLU9LbEhuajJtQnFEb1MwRS1QUGRwTGNnVFJ1cDJFa0JRQ3ZBY25wYjlSNUh6NEVNUVpSd000emNycnZiSnVmLTV4LWhGa1h2eFdLZC1tc2VxYUdGYmxfZUZ0TFBaUQ?oc=5" class="card-title" target="_blank" rel="noopener noreferrer">“너는 전문가야” 시켜도 AI는 똑똑해지지 않는다? - 사이언스타임즈</a><p class="card-preview">“너는 전문가야” 시켜도 AI는 똑똑해지지 않는다? 사이언스타임즈</p><div class="card-meta">사이언스타임즈</div></div></div><a class="front-page-more" href="#science" onclick="document.querySelector('.all-articles').open = true">테크 기사 전체 보기 →</a></div></section><details class="all-articles"><summary>기사 원문 더 보기</summary><div id="경제/거시" class="section-title">경제/거시</div>
                 <div class="card priority">
                     <img class="article-photo" src="https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502220001300_P2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.card').querySelector('.article-photo-credit').hidden=true"><span class="article-photo-credit">사진: 연합뉴스-경제 RSS</span>
                     <a href="https://www.yna.co.kr/view/AKR20261226045500002" class="card-title" target="_blank" style="text-decoration: none; color: inherit; display: block;">[2027 경제전망] ④ "한미 금리 더 오른다…환율은 1,300원대 초반"</a>
@@ -2264,7 +1814,7 @@ ${shareText}`);
                     
                 </div>
                 </details>
-                <footer>&copy; 2025 PREMIUM MORNING NEWS BOT</footer>
+                <p class="weekly-bridge">한 주의 뉴스가 생활과 시장에 미치는 영향은 <a href="https://glamboy77-tech.github.io/sunday-radar/" rel="noopener noreferrer">Sunday Radar 주간 브리핑</a>에서 이어 읽으세요.</p><footer>모닝뉴스　·　MORNING NEWS<a href="#">맨 위로 ↑</a></footer>
             </div>
             <div id="shareToast" class="share-toast" aria-live="polite"></div>
 
