@@ -5,6 +5,7 @@ import re
 from urllib.parse import urlsplit
 from article_preview import permitted_image, rss_preview
 from article_grouping import group_articles
+from weekly_bridge import weekly_bridge
 
 class HTMLGenerator:
     def __init__(self):
@@ -1366,9 +1367,7 @@ class HTMLGenerator:
                      f'👤 인물별 ({person_count})</a>')
         
         html += '</div>'
-        html += ('<p class="weekly-bridge">한 주의 뉴스가 생활과 시장에 미치는 영향은 '
-                 '<a href="https://glamboy77-tech.github.io/sunday-radar/" '
-                 'rel="noopener noreferrer">Sunday Radar 주간 브리핑</a>에서 이어 읽으세요.</p>')
+        html += weekly_bridge(date_str)
         
         # Render Briefing (항상 카드가 보이도록)
         html += '<div class="briefing-card">'

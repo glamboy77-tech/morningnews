@@ -44,7 +44,7 @@ class MorningPageTests(unittest.TestCase):
             )
             html = path.read_text(encoding="utf-8")
         self.assertIn("오늘의 경제 흐름입니다.", html)
-        self.assertIn("Sunday Radar 주간 브리핑", html)
+        self.assertIn("썬데이레이다", html)
         self.assertIn('<details class="all-articles">', html)
         self.assertIn('href="#경제/거시" class="nav-pill" onclick="document.querySelector(\'.all-articles\').open = true"', html)
         self.assertIn('id="경제/거시" class="section-title"', html)
