@@ -1,0 +1,484 @@
+{
+  "timestamp": "2026-12-29T06:02:35.251397",
+  "date": "20261229",
+  "data": [
+    {
+      "keyword": "쿠바 공습",
+      "reason": "쿠바 공습과 이에 따른 대응·시장 반응이 여러 분야에서 다뤄졌습니다.",
+      "score": 41.08,
+      "article_count": 7,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "혁신당·진보당, 美 쿠바 공습 규탄…\"군사행동 즉각 중단하라\"",
+        "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+        "뉴욕증시, ‘美 쿠바 공습’에 하락 출발…나스닥, 0.6%↓"
+      ],
+      "representative_article": {
+        "title": "혁신당·진보당, 美 쿠바 공습 규탄…\"군사행동 즉각 중단하라\"",
+        "link": "https://www.yna.co.kr/view/AKR20261228156800001",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-28 19:36:45",
+        "match_score": 41.08
+      },
+      "related_articles": [
+        {
+          "title": "혁신당·진보당, 美 쿠바 공습 규탄…\"군사행동 즉각 중단하라\"",
+          "link": "https://www.yna.co.kr/view/AKR20261228156800001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-28 19:36:45",
+          "match_score": 41.08
+        },
+        {
+          "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+          "link": "https://www.yna.co.kr/view/AKR20261228144600073",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-28 17:41:54",
+          "match_score": 40.08
+        },
+        {
+          "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파",
+          "link": "https://www.mk.co.kr/news/economy/12244321",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-28 17:07:07",
+          "match_score": 40.06
+        },
+        {
+          "title": "뉴욕증시, ‘美 쿠바 공습’에 하락 출발…나스닥, 0.6%↓",
+          "link": "https://www.donga.com/news/Inter/article/all/20261228/135280504/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-28 23:53:15",
+          "match_score": 39.7
+        },
+        {
+          "title": "“트럼프, 美의회 ‘8인 그룹’에 쿠바 공습 사전설명 안했다”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261228/135280362/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-28 22:40:00",
+          "match_score": 39.7
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체 수출통제",
+      "reason": "미국의 대중 반도체 수출통제와 중국의 대응 우려가 반복 언급됐습니다.",
+      "score": 42.59,
+      "article_count": 4,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세(종합)",
+        "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나",
+        "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락 - 뉴스핌"
+      ],
+      "representative_article": {
+        "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나",
+        "link": "https://www.etnews.com/20261228000279",
+        "source": "전자신문",
+        "published_dt": "2026-12-28 14:16:05",
+        "match_score": 42.59
+      },
+      "related_articles": [
+        {
+          "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나",
+          "link": "https://www.etnews.com/20261228000279",
+          "source": "전자신문",
+          "published_dt": "2026-12-28 14:16:05",
+          "match_score": 42.59
+        },
+        {
+          "title": "美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261228036251008",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-28 15:43:32",
+          "match_score": 42.47
+        },
+        {
+          "title": "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peFRFbTU5VGlyeEd6RVpWeDcyRnhVQTliNzd0Rnh6U3Y1TC1rMmtGUG1SZ1hlX3RSWHhxejdWbjBld191Y2R5Zl9odzRjUGxsRm9qTFRobVcwODQw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 09:40:00",
+          "match_score": 42.36
+        },
+        {
+          "title": "트럼프 “3차대전 날수도”… 반도체 中수출 통제법 서명 거부",
+          "link": "https://www.donga.com/news/Inter/article/all/20261229/135280146/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-29 04:30:00",
+          "match_score": 23.1
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "재건축 수주와 재건축 부담금·분담금 문제가 함께 언급됐습니다.",
+      "score": 38.91,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "[기획] 30억 아파트 재건축에 분담금 급증…은퇴자들은 고민 - 매일일보"
+      ],
+      "representative_article": {
+        "title": "[기획] 30억 아파트 재건축에 분담금 급증…은퇴자들은 고민 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tRk5RT1BQc1lrWVFCYzd1bnpGajlmVzd5UU1DOHMtZ0p6bGtCczJJSkl4bGVhckJuS1NrajY1SHU0Vmp1cXppOGxfbnZBbnZFckJuSXB4dWtSeml0eWdTZnJNZGw?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-28 16:01:36",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "[기획] 30억 아파트 재건축에 분담금 급증…은퇴자들은 고민 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tRk5RT1BQc1lrWVFCYzd1bnpGajlmVzd5UU1DOHMtZ0p6bGtCczJJSkl4bGVhckJuS1NrajY1SHU0Vmp1cXppOGxfbnZBbnZFckJuSXB4dWtSeml0eWdTZnJNZGw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-28 16:01:36",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 64.4,
+      "article_count": 13,
+      "source_count": 4,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "35평 새 아파트 받고도 5억 환급…강동 상일동 빌라 25억 호가 등장",
+        "수도권 아파트 월세 거래가 전세 앞질렀다 - 팩트공감",
+        "우리동네 아파트부터 오피스텔까지 공급·가격 한눈에… 서울시, 주택정보 7종 확대 > 보도자료 | 서울특별시 - 서울특별시"
+      ],
+      "llm_candidate": false,
+      "rank": 4,
+      "representative_article": {
+        "title": "우리동네 아파트부터 오피스텔까지 공급·가격 한눈에… 서울시, 주택정보 7종 확대 > 보도자료 | 서울특별시 - 서울특별시",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNUtXeWVvc0RMbFBPczh6N0ptMTdlSkdGRFBTQXRMSHZTNS1YdXh3OS0wNUZXendDWEJUR2tpMnBNZzRMdDVJR3BiaXdhTS1mcTFWRXQ5cnJkTEdHOXd0M2UwaTRxQWc?oc=5",
+        "source": "공식-서울시",
+        "published_dt": "2026-12-28 12:43:31",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "우리동네 아파트부터 오피스텔까지 공급·가격 한눈에… 서울시, 주택정보 7종 확대 > 보도자료 | 서울특별시 - 서울특별시",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNUtXeWVvc0RMbFBPczh6N0ptMTdlSkdGRFBTQXRMSHZTNS1YdXh3OS0wNUZXendDWEJUR2tpMnBNZzRMdDVJR3BiaXdhTS1mcTFWRXQ5cnJkTEdHOXd0M2UwaTRxQWc?oc=5",
+          "source": "공식-서울시",
+          "published_dt": "2026-12-28 12:43:31",
+          "match_score": 38.2
+        },
+        {
+          "title": "IPARK현대산업개발, 용산 강변강서아파트 공공재건축 수주",
+          "link": "https://www.yna.co.kr/view/AKR20261228123400003",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-28 16:05:08",
+          "match_score": 38.12
+        },
+        {
+          "title": "35평 새 아파트 받고도 5억 환급…강동 상일동 빌라 25억 호가 등장",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/28/2026122802424.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-28 17:57:57",
+          "match_score": 38.09
+        },
+        {
+          "title": "“늙지도 젊지도 않고 어중간하면 좀”…15~20년 서울 아파트값 6주 연속 뚝",
+          "link": "https://www.mk.co.kr/news/economy/12244138",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-28 14:54:38",
+          "match_score": 38.09
+        },
+        {
+          "title": "제주 세방·한양아파트 재건축 확대 ‘19층 추진’ - 제주의소리",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IY2UxZF9iUXdveENvLVlUbW95akRPRWx1aUdJQWx1RUlxU0hyWFVsUnc5eGwxaXN6eHgwcmRtYjVEbHJROVYtZlAxWEZCY3ZIN21wVWtHa2h2MU9ualVwTkQyNGdMaHg3WmZV?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-28 16:12:38",
+          "match_score": 37.71
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "지난해",
+      "score": 42.9,
+      "article_count": 10,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "지난해 발표한 「SAF 혼합의무 로드맵」 구체화… ’30년 혼합비율 3% 확정, 국토부·산업부·기후부 협력으로 원료 확보부터 생산·급유까지 지원 - 국토교통부",
+        "현판도 못 단 방미통위…통합미디어법·미디어발전위 '빈손'으로 해 넘긴다",
+        "'韓산업 주축' 제조인력 11만명 사라졌다"
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "지난해 발표한 「SAF 혼합의무 로드맵」 구체화… ’30년 혼합비율 3% 확정, 국토부·산업부·기후부 협력으로 원료 확보부터 생산·급유까지 지원 - 국토교통부",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZVN5VWd3cXlCcVpyYld4Q3k1clBGc3l2NURWNlJQamhQRVBjZ3BiX0pmQTFIWU9Va2tyRHFLWUFNbEtzaGZKTXdnbC1SLXVXN2ZpbGQxQkNBVzFzeFVXWGxZakNTWU9w?oc=5",
+        "source": "공식-국토교통부",
+        "published_dt": "2026-12-28 11:00:00",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "지난해 발표한 「SAF 혼합의무 로드맵」 구체화… ’30년 혼합비율 3% 확정, 국토부·산업부·기후부 협력으로 원료 확보부터 생산·급유까지 지원 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZVN5VWd3cXlCcVpyYld4Q3k1clBGc3l2NURWNlJQamhQRVBjZ3BiX0pmQTFIWU9Va2tyRHFLWUFNbEtzaGZKTXdnbC1SLXVXN2ZpbGQxQkNBVzFzeFVXWGxZakNTWU9w?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-28 11:00:00",
+          "match_score": 38.2
+        },
+        {
+          "title": "지난해 국내 우주항공산업 매출 13.4조…전년比 19.9%↑",
+          "link": "https://www.etnews.com/20261228000111",
+          "source": "전자신문",
+          "published_dt": "2026-12-28 12:00:00",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "하이닉스",
+      "score": 60.1,
+      "article_count": 10,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "[특징주] 삼전닉스, 미중 반도체 전운에 2∼3%대 급락마감(종합)",
+        "반도체 전쟁 카운트다운… 삼성·하이닉스의 운명은",
+        "SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…\"반도체업계 세계 최초 양산\" - 비즈월드"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…\"반도체업계 세계 최초 양산\" - 비즈월드",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhWEFFbEFQSGlmSmdhbm9aR2drbV9ybHBzTHFHYzhVbFpYOXlfSVlES3FQZ1hUZkFKTnpCQXRzZmxQWklGX29TVWhkY1d1RXZKU3dDZHNmSXdLSWQ4RTBwQWlfZlpHN1pJUUVZ?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-28 22:19:00",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "SK하이닉스, 7세대 고대역폭메모리 'HBM4E' 개발 완료…\"반도체업계 세계 최초 양산\" - 비즈월드",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhWEFFbEFQSGlmSmdhbm9aR2drbV9ybHBzTHFHYzhVbFpYOXlfSVlES3FQZ1hUZkFKTnpCQXRzZmxQWklGX29TVWhkY1d1RXZKU3dDZHNmSXdLSWQ4RTBwQWlfZlpHN1pJUUVZ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 22:19:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "[마케팅 브리프] SK하이닉스 HBM4E 조기 양산…AI 반도체·광고·클라우드 사업 확대 - 산업종합저널",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1teGFIbVZKZExYU3RvSnFxcGFVSW04QjBRODNCbVJFSTl1NTB0Z0VfTk1SekVqeFBPcDBmVkZLMmM4dWVfQUJLUDBaRElaYnFqbE93?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 17:34:42",
+          "match_score": 36.96
+        },
+        {
+          "title": "CFO 신설한 SK하이닉스, 자금 운용 힘 싣는다…펀드 투자로 신호탄 - 아시아투데이",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53Q3lZOWFSS1RkUVdTalNfQzRtR3A3TlZoRjE2SnIySHBqR2tCUGJNcEktaGgxb3U1WGlSdi1iR0RxWnJRUUhRc2FSSVpnQnFGdE9QV0xZSkRmZHN0QUI0WGpGQURGRFlESWE2eDln?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 17:17:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "[단독] SK하이닉스 차세대 메모리 상표 'sHBM', 중국 반도체 스타트업이 국내 선출원 - 이코노미트리뷴",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4ya2UtQUtHckFfRjlJaV9LbXJwbzJTUElJVE1pUWZydk9zdWU2UUVFR0pNY1pseldfNlo3dEFtZmtQLVlpcTBURjNhQmxtSjUxMnpjUWpLUGZlSTV5ay1jNUN4V1MxQVlsVWI2NVpiTTMyNEVzQmFn?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 16:32:32",
+          "match_score": 36.96
+        },
+        {
+          "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-28 15:01:43",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "공습에",
+      "score": 35.7,
+      "article_count": 8,
+      "source_count": 5,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "혁신당·진보당, 美 쿠바 공습 규탄…\"군사행동 즉각 중단하라\"",
+        "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+        "국제유가 1% 안팎 하락…美 쿠바 공습에도 원유 공급 영향 제한적 - 뉴스1"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "국제유가 1% 안팎 하락…美 쿠바 공습에도 원유 공급 영향 제한적 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hQlN5enpIZFh2ZEZYMWdKRTNPdGVGM1gwNHdCUHAwdEtVNmFlUmlSQ1BuMUc2RTY5RFJycjNqNnI5aUkyOUNZaFFrb3FkblFoZGstb0RYdWg?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-29 05:01:32",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "국제유가 1% 안팎 하락…美 쿠바 공습에도 원유 공급 영향 제한적 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hQlN5enpIZFh2ZEZYMWdKRTNPdGVGM1gwNHdCUHAwdEtVNmFlUmlSQ1BuMUc2RTY5RFJycjNqNnI5aUkyOUNZaFFrb3FkblFoZGstb0RYdWg?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-29 05:01:32",
+          "match_score": 36.96
+        },
+        {
+          "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+          "link": "https://www.yna.co.kr/view/AKR20261228144600073",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-28 17:41:54",
+          "match_score": 28.68
+        },
+        {
+          "title": "뉴욕증시, ‘美 쿠바 공습’에 하락 출발…나스닥, 0.6%↓",
+          "link": "https://www.donga.com/news/Inter/article/all/20261228/135280504/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-28 23:53:15",
+          "match_score": 14.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "군사시설",
+      "score": 29.8,
+      "article_count": 7,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "국제"
+      ],
+      "sample_titles": [
+        "쿠바 타격직후 원-달러 환율 1340원대로… 비트코인 3.2% 하락",
+        "美, 쿠바 정밀 타격…韓 금융·산업·안보 영향 촉각",
+        "새벽 2시 F35 띄운 美… 쿠바 드론-미사일 창고 4곳에 폭탄 32발"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "[속보] 트럼프 “쿠바 군사시설 정밀 타격…공격용 무기 제거”",
+        "link": "https://www.etnews.com/20261228000404",
+        "source": "전자신문",
+        "published_dt": "2026-12-28 16:41:09",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "[속보] 트럼프 “쿠바 군사시설 정밀 타격…공격용 무기 제거”",
+          "link": "https://www.etnews.com/20261228000404",
+          "source": "전자신문",
+          "published_dt": "2026-12-28 16:41:09",
+          "match_score": 37.49
+        },
+        {
+          "title": "헤그세스 “美 F-35, 아바나 군사시설 타격”…드론 창고 4곳 공습",
+          "link": "https://www.donga.com/news/Inter/article/all/20261228/135278222/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-28 17:20:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국민의힘",
+      "score": 31.8,
+      "article_count": 6,
+      "source_count": 2,
+      "categories": [
+        "정치"
+      ],
+      "sample_titles": [
+        "한동훈 \"계엄 때 이견 담아내지 못한 점 잘못…국힘 복귀할것\"",
+        "정점식, 의총서 \"위헌적 대법원장 탄핵 기각 위해 똘똘 뭉쳐야\"",
+        "민주당 부산시의원들, 국힘 이준호 시의원 징계요구서 제출"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "김해 국민의힘 \"공공기관 이전 '경남 홀대' 재검토해야\"",
+        "link": "https://www.yna.co.kr/view/AKR20261228138400052",
+        "source": "연합뉴스-정치",
+        "published_dt": "2026-12-28 17:08:49",
+        "match_score": 37.67
+      },
+      "related_articles": [
+        {
+          "title": "김해 국민의힘 \"공공기관 이전 '경남 홀대' 재검토해야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261228138400052",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-28 17:08:49",
+          "match_score": 37.67
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "발표한",
+      "score": 24.2,
+      "article_count": 5,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "지난해 발표한 「SAF 혼합의무 로드맵」 구체화… ’30년 혼합비율 3% 확정, 국토부·산업부·기후부 협력으로 원료 확보부터 생산·급유까지 지원 - 국토교통부",
+        "오픈AI, 밀레니엄 난제 'BSD 추측' 완전 증명 주장...검증 진행 중",
+        "양자클러스터 3곳, 내년 산업화 첫삽…2곳 추가 지정 추진"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "지난해 발표한 「SAF 혼합의무 로드맵」 구체화… ’30년 혼합비율 3% 확정, 국토부·산업부·기후부 협력으로 원료 확보부터 생산·급유까지 지원 - 국토교통부",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZVN5VWd3cXlCcVpyYld4Q3k1clBGc3l2NURWNlJQamhQRVBjZ3BiX0pmQTFIWU9Va2tyRHFLWUFNbEtzaGZKTXdnbC1SLXVXN2ZpbGQxQkNBVzFzeFVXWGxZakNTWU9w?oc=5",
+        "source": "공식-국토교통부",
+        "published_dt": "2026-12-28 11:00:00",
+        "match_score": 38.2
+      },
+      "related_articles": [
+        {
+          "title": "지난해 발표한 「SAF 혼합의무 로드맵」 구체화… ’30년 혼합비율 3% 확정, 국토부·산업부·기후부 협력으로 원료 확보부터 생산·급유까지 지원 - 국토교통부",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZVN5VWd3cXlCcVpyYld4Q3k1clBGc3l2NURWNlJQamhQRVBjZ3BiX0pmQTFIWU9Va2tyRHFLWUFNbEtzaGZKTXdnbC1SLXVXN2ZpbGQxQkNBVzFzeFVXWGxZakNTWU9w?oc=5",
+          "source": "공식-국토교통부",
+          "published_dt": "2026-12-28 11:00:00",
+          "match_score": 38.2
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
