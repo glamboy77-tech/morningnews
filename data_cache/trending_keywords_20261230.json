@@ -1,0 +1,458 @@
+{
+  "timestamp": "2026-12-30T06:03:13.475640",
+  "date": "20261230",
+  "data": [
+    {
+      "keyword": "재건축",
+      "reason": "재초환 부담과 사업 추진, 관련 법안 발의가 함께 언급됨",
+      "score": 38.91,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "황희, 재건축부담금 산정에 실거래가격지수 반영 법안 발의 - 서울경제TV"
+      ],
+      "representative_article": {
+        "title": "황희, 재건축부담금 산정에 실거래가격지수 반영 법안 발의 - 서울경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qUFMtVjREalV5VHZuUkpBY2hHUXd5d2R5eDJkVGY4elB3VU5tcXlUdjVjR1NzejNVbDc4VWdEWmZfY3M3eUJoU0I1MjYxZlFiRXV1NWxfc1ppa3Z1MTUzNmZWc18?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-29 23:38:38",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "황희, 재건축부담금 산정에 실거래가격지수 반영 법안 발의 - 서울경제TV",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qUFMtVjREalV5VHZuUkpBY2hHUXd5d2R5eDJkVGY4elB3VU5tcXlUdjVjR1NzejNVbDc4VWdEWmZfY3M3eUJoU0I1MjYxZlFiRXV1NWxfc1ppa3Z1MTUzNmZWc18?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-29 23:38:38",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "대만해협",
+      "reason": "대만 관련 발언과 해협의 평화·안보가 언급됨",
+      "score": 41.0,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "국제",
+        "정치"
+      ],
+      "sample_titles": [
+        "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”"
+      ],
+      "representative_article": {
+        "title": "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”",
+        "link": "https://www.donga.com/news/Inter/article/all/20261230/135287706/2",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-30 04:30:00",
+        "match_score": 41.0
+      },
+      "related_articles": [
+        {
+          "title": "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261230/135287706/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-30 04:30:00",
+          "match_score": 41.0
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "코스피",
+      "reason": "5,200선 회복과 상승 마감, 개인 투자 관련 보도가 나옴",
+      "score": 38.16,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "코스피 5,200선 회복 마감…코스닥 3%대 급등 - 연합뉴스TV"
+      ],
+      "representative_article": {
+        "title": "코스피 5,200선 회복 마감…코스닥 3%대 급등 - 연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0YWRjQzAySTNZeU55Wm5iNWtSVU5YM0pRcDA2TVk0VFpZN0lQZVVrazBTMGhxVno1OWtqZUtxZmcyQ3RfUkJLT0lhV1NkSDBqcVhXNFY3VTFLNFYxTFpTUGlGMVlJX28?oc=5",
+        "source": "키워드-금리환율코스피",
+        "published_dt": "2026-12-30 05:19:00",
+        "match_score": 38.16
+      },
+      "related_articles": [
+        {
+          "title": "코스피 5,200선 회복 마감…코스닥 3%대 급등 - 연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0YWRjQzAySTNZeU55Wm5iNWtSVU5YM0pRcDA2TVk0VFpZN0lQZVVrazBTMGhxVno1OWtqZUtxZmcyQ3RfUkJLT0lhV1NkSDBqcVhXNFY3VTFLNFYxTFpTUGlGMVlJX28?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2026-12-30 05:19:00",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "퇴직연금",
+      "reason": "퇴직연금 계좌의 국채 투자와 전담조직 신설이 언급됨",
+      "score": 40.67,
+      "article_count": 2,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "내년 2분기부터 퇴직연금 계좌로 국채 5년물 산다",
+        "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행"
+      ],
+      "representative_article": {
+        "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+        "link": "https://www.yna.co.kr/view/AKR20261229164200002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-29 17:48:13",
+        "match_score": 40.67
+      },
+      "related_articles": [
+        {
+          "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+          "link": "https://www.yna.co.kr/view/AKR20261229164200002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-29 17:48:13",
+          "match_score": 40.67
+        },
+        {
+          "title": "내년 2분기부터 퇴직연금 계좌로 국채 5년물 산다",
+          "link": "https://www.mk.co.kr/news/economy/12245329",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-29 17:38:06",
+          "match_score": 38.86
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "쿠바 공습",
+      "reason": "미국의 공습과 이에 대한 지지·반대 입장이 보도됨",
+      "score": 42.1,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "국제"
+      ],
+      "sample_titles": [
+        "美 쿠바 공습에 달러 강세…원화값은 1330원대 유지 ‘선방’",
+        "‘노벨평화상’ 마차도, 트럼프의 쿠바 공습 지지",
+        "우루과이대통령도 미국의 쿠바 공습 반대, “대화하라”"
+      ],
+      "representative_article": {
+        "title": "우루과이대통령도 미국의 쿠바 공습 반대, “대화하라”",
+        "link": "https://www.donga.com/news/Inter/article/all/20261229/135281121/1",
+        "source": "동아일보-국제",
+        "published_dt": "2026-12-29 08:40:52",
+        "match_score": 42.1
+      },
+      "related_articles": [
+        {
+          "title": "우루과이대통령도 미국의 쿠바 공습 반대, “대화하라”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261229/135281121/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-29 08:40:52",
+          "match_score": 42.1
+        },
+        {
+          "title": "‘노벨평화상’ 마차도, 트럼프의 쿠바 공습 지지",
+          "link": "https://www.donga.com/news/Inter/article/all/20261230/135287703/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-30 04:30:00",
+          "match_score": 41.2
+        },
+        {
+          "title": "美 쿠바 공습에 달러 강세…원화값은 1330원대 유지 ‘선방’",
+          "link": "https://www.mk.co.kr/news/economy/12244879",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-29 10:32:13",
+          "match_score": 38.36
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "인공지능",
+      "score": 74.8,
+      "article_count": 22,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”",
+        "보안 패치 배포와 현장 적용 간 시차…“공공 보안 패치 기준 개선해야”",
+        "“4개월이면 머리카락 빽빽”…식약처, AI 가짜 의사 등 부당광고 365건 적발"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "“인공지능 서비스 국제 공신력 확보”…LH, AI 경영시스템 국제표준 인증 획득",
+        "link": "https://www.mk.co.kr/news/realestate/12244812",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-29 09:47:56",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "“인공지능 서비스 국제 공신력 확보”…LH, AI 경영시스템 국제표준 인증 획득",
+          "link": "https://www.mk.co.kr/news/realestate/12244812",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-29 09:47:56",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 82.6,
+      "article_count": 13,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원 - 키즈맘",
+        "반도체 호황에 … 수도권 경제비중 53% 최대",
+        "반도체삼국지｜삼전·하닉, 내년 매출 1561조 전망…예상 PER은 2배대 - OBC 뉴스"
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원 - 키즈맘",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wa1hZSUM5UmNxSi1FLTJ3ODM2WFVicWgwSGd0VXNFaDVHd0g1Tkp5d1k5TFlkd0xVTmViOXg2b3dndjFkeVMydFhEbnpvSnZSOHBvT3Y0S0JYN0pNQTdUd0s4LTRkRlJr?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-29 08:49:53",
+        "match_score": 37.96
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원 - 키즈맘",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wa1hZSUM5UmNxSi1FLTJ3ODM2WFVicWgwSGd0VXNFaDVHd0g1Tkp5d1k5TFlkd0xVTmViOXg2b3dndjFkeVMydFhEbnpvSnZSOHBvT3Y0S0JYN0pNQTdUd0s4LTRkRlJr?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-29 08:49:53",
+          "match_score": 37.96
+        },
+        {
+          "title": "이천시, '반도체 연구단지' 조성 본격화…경기대·융기원과 협약",
+          "link": "https://www.yna.co.kr/view/AKR20261229143300061",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-29 16:24:17",
+          "match_score": 37.67
+        },
+        {
+          "title": "반도체 호황에 … 수도권 경제비중 53% 최대",
+          "link": "https://www.mk.co.kr/news/economy/12245330",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-29 17:38:06",
+          "match_score": 37.66
+        },
+        {
+          "title": "반도체 소부장 '아메리카 드림' 흔들…비용 부담에 수요 지연 '이중고'",
+          "link": "https://www.etnews.com/20261229000334",
+          "source": "전자신문",
+          "published_dt": "2026-12-29 16:29:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "반도체삼국지｜삼전·하닉, 내년 매출 1561조 전망…예상 PER은 2배대 - OBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52RlE4dW5NWmpyeHI0STNVZkg5X0NiMkdFZm1rTWcyQ0V6UEVFUllCRk5TcF9pNUJ2eEJTRFIxSFZPbnJjdzZnSHJkeHJLdmpWb0dSUFIybWxJYXZmLUxYb0N5dUFwWC1TYXc?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-29 19:14:26",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 59.2,
+      "article_count": 13,
+      "source_count": 4,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "AI가 청약홈 열고 '서초 로또' 신청 … 당첨 확인까지",
+        "\"로봇주차 시대 지하 5층 주차장 필요할까\" 건축기준 진화해야",
+        "서울 아파트 관리비 월 31만원, 5년 새 30% 뛰어"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "한양1차아파트 재건축조합 정비기반시설(도로) 용역업체 선정 입찰공고 - 한국주택경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UXVZUGNITXNORVZvZ0REQzFxeUpNNmV2RXQ3cC1oZHpRWmVvZGhVdnNtN1VwN1ZtcnFWQ1N4WlVMYUEyVjJLRnBiWTBRa1dWV1NYUkFiRmEzM3V5ZmVPQ25CMDRQTFM0?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-29 16:06:44",
+        "match_score": 37.71
+      },
+      "related_articles": [
+        {
+          "title": "한양1차아파트 재건축조합 정비기반시설(도로) 용역업체 선정 입찰공고 - 한국주택경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UXVZUGNITXNORVZvZ0REQzFxeUpNNmV2RXQ3cC1oZHpRWmVvZGhVdnNtN1VwN1ZtcnFWQ1N4WlVMYUEyVjJLRnBiWTBRa1dWV1NYUkFiRmEzM3V5ZmVPQ25CMDRQTFM0?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-29 16:06:44",
+          "match_score": 37.71
+        },
+        {
+          "title": "서울 아파트값 34개월만 하락 전환에도…전국 평균은 첫 6억 돌파",
+          "link": "https://www.mk.co.kr/news/economy/12245051",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-29 15:09:10",
+          "match_score": 37.49
+        },
+        {
+          "title": "빌라는 주차난에 벌레, 아파트는 층간소음…서울 집 불만 순위는",
+          "link": "https://www.mk.co.kr/news/realestate/12244996",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-29 14:09:43",
+          "match_score": 37.49
+        },
+        {
+          "title": "종이팩 따로 버리고, 놀이터 안전점검 강화…새해 아파트 달라지는 것들",
+          "link": "https://www.mk.co.kr/news/economy/12244976",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-29 13:35:39",
+          "match_score": 37.49
+        },
+        {
+          "title": "아파트·상가 공공보행통로 상시 개방…도시계획 단계부터 관리",
+          "link": "https://www.mk.co.kr/news/realestate/12244904",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-29 10:49:13",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 38.1,
+      "article_count": 11,
+      "source_count": 3,
+      "categories": [
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "李대통령, 한준호에 ‘계곡 정비 일자리 창출’ 지시…韓 “적극적으로 할 것”",
+        "“5년 전에 판 사람은 아직도 후회” … 부동산, 이제 팔까 좀 더 버틸까",
+        "찬바람 맞던 물류센터에 美하인즈 4천억 베팅"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "“5년 전에 판 사람은 아직도 후회” … 부동산, 이제 팔까 좀 더 버틸까",
+        "link": "https://www.mk.co.kr/news/realestate/12245088",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-30 05:00:00",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "“5년 전에 판 사람은 아직도 후회” … 부동산, 이제 팔까 좀 더 버틸까",
+          "link": "https://www.mk.co.kr/news/realestate/12245088",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-30 05:00:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "'제주에 1조 투자' 중국 1위 부동산업체 퇴출 위기 \"정부 대출규제의 나비 효과\"",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122901958.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-29 16:01:09",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 55.5,
+      "article_count": 9,
+      "source_count": 3,
+      "categories": [
+        "경제/거시",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원 - 키즈맘",
+        "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
+        "삼성전자, 美 텍사스에서 TSMC와 ‘반도체 대전’ 벌인다 - 주간동아"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원 - 키즈맘",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wa1hZSUM5UmNxSi1FLTJ3ODM2WFVicWgwSGd0VXNFaDVHd0g1Tkp5d1k5TFlkd0xVTmViOXg2b3dndjFkeVMydFhEbnpvSnZSOHBvT3Y0S0JYN0pNQTdUd0s4LTRkRlJr?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-29 08:49:53",
+        "match_score": 37.96
+      },
+      "related_articles": [
+        {
+          "title": "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원 - 키즈맘",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wa1hZSUM5UmNxSi1FLTJ3ODM2WFVicWgwSGd0VXNFaDVHd0g1Tkp5d1k5TFlkd0xVTmViOXg2b3dndjFkeVMydFhEbnpvSnZSOHBvT3Y0S0JYN0pNQTdUd0s4LTRkRlJr?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-29 08:49:53",
+          "match_score": 37.96
+        },
+        {
+          "title": "삼성전자 첫 업무용 AI에이전트 '스피카' 도입…AI전환 박차",
+          "link": "https://www.yna.co.kr/view/AKR20261229151300003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-29 17:03:30",
+          "match_score": 37.67
+        },
+        {
+          "title": "삼성전자, 美 텍사스에서 TSMC와 ‘반도체 대전’ 벌인다 - 주간동아",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iQ3cyeTI3eHI2NlZEYTZsdFUwQVIzVTl6c3BlRW5oZHI3UGsxR3NFTFNZc29ubE1rLUhnSTdmUVN5UTY1SUZKdVZ5bVNkWHFfN1I0MlV3R2xsT21qSmhVcjNKR24?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-29 17:09:14",
+          "match_score": 36.96
+        },
+        {
+          "title": "인터엑스 주가 22% 급등…삼성전자·SK하이닉스·마이크론 AI 검사 승인 의미는 - 톱스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhSFhjVmhMT0V0V0s5aXpPVnpNZkd1ZjVHc09URVpuN2tmTmpEbmtQTDZGOXg4T1dBNEdCOVVrRGR3WTR2ZmJvMTFfM2I2cjNDWEZNeGU1SGJKSGd6aGV5VmNYUDZXQkZpQVNsdGxtZGdKUQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-29 14:08:42",
+          "match_score": 36.96
+        },
+        {
+          "title": "\"참 잘하네\" 칭찬일까 비꼼일까…삼성전자, 속뜻 읽는 AI 기술 특허출원 - www.ebn.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aOTBJbWE1Y0NqeHMzUEJXbHpTMzJBanJIdTVFeC1haVpWYmpndEdMV1N3ZV9tcm9jUGJFb1Baem1JVWZ3RTVRQktnUFJzU0NFSnNJakhEZjdhdjc5dUFkb0pQbGZuVHJL?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-29 11:29:16",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}

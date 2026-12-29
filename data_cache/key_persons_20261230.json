@@ -1,0 +1,288 @@
+{
+  "timestamp": "2026-12-30T06:02:58.462522",
+  "date": "20261230",
+  "data": {
+    "트럼프": {
+      "articles": [
+        {
+          "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218988",
+          "source": "AI타임스",
+          "published_dt": "2026-12-30 03:28:15",
+          "description": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 개발에 앞장서면서 규제를 통해 경쟁 업체의 성장을 막고 있다는 주장이다.색스는 27일(현지시간) X를 통해 \"어떤 객관적인 기준으로 봐도 앤트로픽은 가장 위험한 초지능 기업\"이라고 비판했다.실리콘밸리의 대표적인 벤처 투자자인 그는 트럼프 행정부의 AI·암호화폐 특별고문을 지냈으며, 현재는 대통령 과학기술자문위원회(PCAST) 공동위원장을",
+          "category": "domestic",
+          "feed_url": "https://www.aitimes.com/rss/allArticle.xml",
+          "image_url": "",
+          "source_type": "tech",
+          "source_weight": 1.15,
+          "source_badge": "테크",
+          "deduped_sources": [
+            {
+              "source": "AI타임스",
+              "title": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218953"
+            },
+            {
+              "source": "AI타임스",
+              "title": "리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218984"
+            },
+            {
+              "source": "AI타임스",
+              "title": "수년 걸려 만든 앱도 AI가 순식간에 복제...개발자들 '소프트웨어 종말론'",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218963"
+            },
+            {
+              "source": "AI타임스",
+              "title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218955"
+            },
+            {
+              "source": "AI타임스",
+              "title": "나델라 \"AI가 정말 사람들의 삶을 개선할지 의문\"...1년째 실질적 성과 강조",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218985"
+            },
+            {
+              "source": "AI타임스",
+              "title": "오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218981"
+            },
+            {
+              "source": "AI타임스",
+              "title": "샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218979"
+            },
+            {
+              "source": "AI타임스",
+              "title": "미국·유럽 시민들 AI 기업 불신...과반 \"개발 속도 늦춰야\"",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218986"
+            },
+            {
+              "source": "AI타임스",
+              "title": "소니, 플레이스테이션 개인정보 AI 학습에 활용 명시...별도 거부 설정 없어",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218987"
+            },
+            {
+              "source": "AI타임스",
+              "title": "미 법원, 오픈AI에 애플 영업비밀 소송 관련 문서 제출 명령",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218983"
+            },
+            {
+              "source": "AI타임스",
+              "title": "고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218982"
+            },
+            {
+              "source": "AI타임스",
+              "title": "GPU 메모리당 문서 저장 3배↑...노타, ICLR 논문 채택",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218975"
+            },
+            {
+              "source": "AI타임스",
+              "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218977"
+            },
+            {
+              "source": "AI타임스",
+              "title": "이 대통령 \"찾아가서 AI 가르치면 어떨까\"...'모두의 AI' 방문교육 제안",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218980"
+            },
+            {
+              "source": "AI타임스",
+              "title": "AI 해킹에 글로벌 은행들 비상...보안 예산 '무제한' 지원까지",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218978"
+            },
+            {
+              "source": "AI타임스",
+              "title": "텐센트, 중국산 AI 칩 구매 확대...엔플레임 거래액 2.6배로 증가",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218974"
+            },
+            {
+              "source": "AI타임스",
+              "title": "안랩, 연말연시 피싱 주의보…7가지 보안 수칙 제시",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218976"
+            },
+            {
+              "source": "AI타임스",
+              "title": "드래프타입, AI 옥외광고 솔루션으로 30억 투자 유치",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218971"
+            },
+            {
+              "source": "AI타임스",
+              "title": "엔비디아, AI 칩 노린 범죄조직의 '10만달러 뇌물' 의혹 조사",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218965"
+            },
+            {
+              "source": "AI타임스",
+              "title": "원익로보틱스, CES서 5지 로봇손 장착 자율이동형 로봇 공개",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218972"
+            },
+            {
+              "source": "AI타임스",
+              "title": "국내 연구진, 합금 강도·탄성 수식으로 설명하는 AI 개발…신소재 설계 활용",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218943"
+            },
+            {
+              "source": "AI타임스",
+              "title": "해수부, AI로 선박 충돌·좌초 위험 예측…2030년까지 490억원 투입",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218945"
+            },
+            {
+              "source": "AI타임스",
+              "title": "DGIST, 시선 추적 없이 사람의 다음 행동 예측…이동경로 오차 14.5% 감소",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218946"
+            },
+            {
+              "source": "AI타임스",
+              "title": "오픈그래프랩스, 로봇 손 촉각 데이터 기술로 45억 프리시드 유치",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218969"
+            },
+            {
+              "source": "AI타임스",
+              "title": "중국 AI 하루 토큰 사용량 1200조개 돌파...반년 만에 2.4배",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218962"
+            },
+            {
+              "source": "AI타임스",
+              "title": "AI가 쓰고 심사하는 논문...과학자들의 연구 방식도 닮아간다",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218966"
+            },
+            {
+              "source": "AI타임스",
+              "title": "오픈AI, 안전 문제 제기한 연구원에 승진 불이익 의혹...회사 측은 부인",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218960"
+            },
+            {
+              "source": "AI타임스",
+              "title": "국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218959"
+            },
+            {
+              "source": "AI타임스",
+              "title": "미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218958"
+            },
+            {
+              "source": "AI타임스",
+              "title": "하이퍼엑셀, 삼성 4나노 AI 추론칩 내년 3분기 본격 양산",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218954"
+            },
+            {
+              "source": "AI타임스",
+              "title": "개인정보위, AI 비서 개인정보 책임·수집 범위 가이드라인 제시",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218935"
+            },
+            {
+              "source": "AI타임스",
+              "title": "힌튼, 고성능 오픈 모델 금지 촉구...\"내년 AI판 체르노빌 위험\"",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218961"
+            },
+            {
+              "source": "AI타임스",
+              "title": "인삼밭에서 전기도 생산…경북, 인삼 맞춤형 영농형 태양광 개발한다",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218970"
+            },
+            {
+              "source": "AI타임스",
+              "title": "작물 생육환경 제어하는 영농형 태양광…EU, 기술개발에 250만유로 지원",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218967"
+            },
+            {
+              "source": "AI타임스",
+              "title": "오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218952"
+            },
+            {
+              "source": "AI타임스",
+              "title": "여주, 1.49MW 영농형 태양광 구축 추진…발전수익 주민 배당",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218947"
+            },
+            {
+              "source": "AI타임스",
+              "title": "함저협, AI 활용 음악 등록 기준 마련…“AI 기업도 학습에 사용한 음악 밝혀야”",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218942"
+            },
+            {
+              "source": "AI타임스",
+              "title": "[AI리더의 서가] AI를 어떻게 통제할 것인가",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218776"
+            },
+            {
+              "source": "AI타임스",
+              "title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유",
+              "link": "https://www.aitimes.com/news/articleView.html?idxno=218913"
+            }
+          ],
+          "priority_score": 6,
+          "pol_subcategory": "Science/Tech",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”",
+          "link": "https://www.donga.com/news/Inter/article/all/20261230/135287706/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-30 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135287705.3.jpg\" vspace=\"10\" />라이칭더(賴清德) 대만 총통(사진)이 최근 ‘대만은 중국의 일부’라는 취지의 발언을 거듭하는 도널드 트럼프 미국 대통령에게 “대만은 대만”이라며 정면으로 반박했다. 대만 중앙통신사, 롄허보 등에 따르면 라이 총통은 29일 타이베이를 찾은 한국계 영 김 미국 공화당 하원의원 겸 미국 하원 외교위원회 동아시아·태평양 소위원장에게 훈장을 수여하는 자리에서 이같이 말했다. 또 “대만의 민주주의와 자유는 세계 첨단기술 및 인공지능(AI) 산업의 안정적인 발전을 위한 중요한 전제조건”이라며 “대만해협의 평화와 안정은 세계의 번영과 안보에 직결된다”고 강조했다. 김 의원 또한 “대만과 미국의 관계는 어떠한 발언이나 주장으로도 바뀌지 않는다”고 동조했다. 이는 트럼프 대통령이 미 의회가 초당적으로 통과시킨 대중(對中) 반도체 수출 규제를 비판하면서 최근 열흘 사이 두 차례나 ‘대만은 중국의 일부’라는 취지의 발언을 한 데 대한 반박이다. 트럼프 대통령은 27일 트루스소셜에 미 상하원이 모두",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135287705.3.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "pol_subcategory": "정상/외교",
+          "is_representative": true,
+          "related_full_sources": []
+        },
+        {
+          "title": "‘노벨평화상’ 마차도, 트럼프의 쿠바 공습 지지",
+          "link": "https://www.donga.com/news/Inter/article/all/20261230/135287703/2",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-30 04:30:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135285279.4.jpg\" vspace=\"10\" />2025년 노벨 평화상을 수상한 베네수엘라의 야권 지도자 마리아 코리나 마차도(사진)가 미국의 쿠바 공습 당일인 28일 트럼프 행정부를 지지하는 메시지를 발표했다. 유엔과 국제사회, 미국 내에서도 쿠바 공습이 국제법 위반이란 비판이 이어지는 상황에서 노벨 평화상 수상자가 군사 개입을 지지하는 발언을 내놓은 것이다. 마차도는 이날 X에 “쿠바 국민에게 자유를 되돌려주기 위한 도널드 트럼프 미국 대통령의 조치를 지지한다”고 썼다. 또 쿠바의 독재 정권은 중남미의 평화, 안보, 민주주의의 주요 위협이었다며 “쿠바의 자유는 도덕적 당위이자 항구적인 평화의 필수 조건”이라고 강조했다. 마차도는 베네수엘라 야당 ‘벤테 베네수엘라’의 대표로 올 1월 트럼프 행정부가 축출한 니콜라스 마두로 대통령의 위협으로 대선에 출마하지 못했다. 이후 마두로 정권의 탄압에 앞장서서 저항했으며 투표를 통한 평화적 정권 교체를 일관되게 주장해 온 공로로 노벨 평화상을 받았다. 당시 노벨위원회는 “민주주의의 도구",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135285279.4.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        },
+        {
+          "title": "‘쿠바 수뇌부 암살’ 검토한 트럼프, 루비오 우려에 ‘공습’ 선택",
+          "link": "https://www.donga.com/news/Inter/article/all/20261229/135284180/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-29 16:15:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135284780.1.jpg\" vspace=\"10\" />28일(현지 시간) 쿠바 공산혁명 이후 67년 만에 처음 미군이 감행한 쿠바 본토 공습은 악천후 속에서 명령부터 타격까지 불과 32분 만에 끝났다고 댄 케인 미 합참의장이 밝혔다. 케인 의장은 이날 플로리다주 마러라고 리조트에서 열린 기자회견에서 공습 작전의 긴박했던 전말을 설명했다.케인 의장에 따르면 작전 명령이 떨어진 시각은 이날 오전 1시 25분. 도널드 트럼프 대통령이 프랜시스 도너번 남부사령부 사령관에게 직접 실행을 지시했다. 그로부터 32분 뒤인 오전 1시 57분 F-35A 라이트닝 전투기 4대가 쿠바 수도 아바나의 해군 조선소를 향해 소구경 폭탄(SDB)을 투하해 명중시켰다. SDB는 표적 주변의 피해를 줄이도록 설계된 정밀타격용 무기다. 케인 의장은 “민간인 피해를 줄이기 위해 의도적으로 한밤중 악천후 속에서 작전이 진행됐다”고 설명했다.월스트리트저널(WSJ), CNN 등에 따르면 성탄절인 25일부터 미군의 KC-135 공중급유기와 정보수집기들이 플로리다주 탬파의",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135284780.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        },
+        {
+          "title": "트럼프, ‘대만은 중국 일부’ 취지 발언 잇따라…‘전략적 모호성’ 흔들리나",
+          "link": "https://www.donga.com/news/Inter/article/all/20261229/135284286/1",
+          "source": "동아일보-국제",
+          "published_dt": "2026-12-29 16:16:00",
+          "description": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135284825.1.jpg\" vspace=\"10\" />라이칭더(賴清德) 대만 총통이 최근 ‘대만은 중국의 일부’라는 취지의 발언을 거듭하는 도널드 트럼프 미국 대통령에게 “대만은 대만”이라며 정면으로 반박했다.대만 중앙통신사, 연합보 등에 따르면 라이 총통은 29일 타이베이를 찾은 한국계 영 김 미국 공화당 하원의원 겸 미국 하원 외교위원회 동아시아·태평양 소위원장에게 훈장을 수여하는 자리에서 이 같이 말했다. 또 “대만의 민주주의와 자유는 세계 첨단기술 및 인공지능(AI) 산업의 안정적인 발전을 위한 중요한 전제조건”이라며 “대만해협의 평화와 안정은 세계의 번영과 안보에 직결된다”고 강조했다. 김 의원 또한 “대만과 미국의 관계는 어떠한 발언이나 주장으로도 바뀌지 않는다”고 동조했다.이는 트럼프 대통령이 미 의회가 초당적으로 통과시킨 대중(對中) 반도체 수출 규제를 비판하면서 최근 열흘 사이 두 차례나 ‘대만은 중국의 일부’라는 취지의 발언을 한 데 대한 반박이다.트럼프 대통령은 27일 트루스소셜에 미 상하원이 모두 만장일치로",
+          "category": "domestic",
+          "feed_url": "https://rss.donga.com/international.xml",
+          "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135284825.1.jpg",
+          "source_type": "rss",
+          "source_weight": 1.0,
+          "source_badge": "언론",
+          "priority_score": 0,
+          "related_full_sources": []
+        }
+      ],
+      "count": 5,
+      "role": "미국 대통령"
+    }
+  }
+}
