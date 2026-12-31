@@ -1,0 +1,519 @@
+{
+  "timestamp": "2027-01-01T06:03:21.264008",
+  "date": "20270101",
+  "data": [
+    {
+      "keyword": "국제유",
+      "reason": "유가 상승과 최고가격제 해제·재도입 가능성이 언급됩니다.",
+      "score": 42.36,
+      "article_count": 6,
+      "source_count": 1,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "[월가 레이더] 국제유가 7% 급등에 다우 500P 하락…S&P500 연간 상승률 5.9%로 축소 - 포커스온경제",
+        "국제유가, 5년 만에 최대 연간 상승…브렌트유 올해 48%↑ - 뉴스핌",
+        "내년 국제유가 배럴당 70불?..힘 실리는 최고가격제 해제론 - 머니투데이"
+      ],
+      "representative_article": {
+        "title": "내년 국제유가 배럴당 70불?..힘 실리는 최고가격제 해제론 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RRDBxS3UxblgyX1NJa1Rwa3dyUkktd3NDVDdQalVNZmtBdWhaMVZnYWFmWWNBS2VTZzNwSmtrZkF6QkVnc3lTX1h5Tm5mS2ZSbmg5d29QZ2loTUVKZ093UVRyM2MtbHlrYWw3WdIBckFVX3lxTE1RUVdLeU9hNW92WDdVdDBpbk9GSjhaWV9DZHVqaldhcDVvNEUxNDUtSmdWMm9vck5VOVg0YlRwNTVWOUlfaTRxUFdGY1lsOF8xejFHQW1NWE96cHdxdTU5Q2xpZUY4eGVyS0VmLVkxSWNZQQ?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2026-12-31 20:50:53",
+        "match_score": 42.36
+      },
+      "related_articles": [
+        {
+          "title": "내년 국제유가 배럴당 70불?..힘 실리는 최고가격제 해제론 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RRDBxS3UxblgyX1NJa1Rwa3dyUkktd3NDVDdQalVNZmtBdWhaMVZnYWFmWWNBS2VTZzNwSmtrZkF6QkVnc3lTX1h5Tm5mS2ZSbmg5d29QZ2loTUVKZ093UVRyM2MtbHlrYWw3WdIBckFVX3lxTE1RUVdLeU9hNW92WDdVdDBpbk9GSjhaWV9DZHVqaldhcDVvNEUxNDUtSmdWMm9vck5VOVg0YlRwNTVWOUlfaTRxUFdGY1lsOF8xejFHQW1NWE96cHdxdTU5Q2xpZUY4eGVyS0VmLVkxSWNZQQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-31 20:50:53",
+          "match_score": 42.36
+        },
+        {
+          "title": "이형일 부총리 “국제유가 급등 시 석유 최고가격제 재도입” - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TVUNndUV6VHIzY29EbFpjR2p4R2lTa2xmb0tpdFRxejJjUE04VWU1eU9kNU1jNHN3cWFTSEdyYXZ1R2YzNHJzd0RwQ0t0clY2ZnBPdDNfcFpRUQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-31 19:21:00",
+          "match_score": 42.36
+        },
+        {
+          "title": "[월가 레이더] 국제유가 7% 급등에 다우 500P 하락…S&P500 연간 상승률 5.9%로 축소 - 포커스온경제",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWN0tLdl9VVF9MRkg0X2RCSElsTl9pSF9Pdm5ZNkE3bEp1N1J4MmZTdk1YZXFGc0k2S0pFTENkYmJRWThuSFgtYmZFTHlaRXpEckNjTmRhcWtuaVZzbU1n?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2027-01-01 05:22:04",
+          "match_score": 38.16
+        },
+        {
+          "title": "국제유가, 5년 만에 최대 연간 상승…브렌트유 올해 48%↑ - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04TmNENHF3OTFwLWoxYm5sbDZVSTBzV1M1cEhwZG43aHc2Z09BWS1JWXM3TnBOaUVtamhuLTFaLUU3QU0tUzZaY1hoQUtVeFZlYmVrX2NQdGU1enNG?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2027-01-01 05:20:00",
+          "match_score": 38.16
+        },
+        {
+          "title": "[기획] 2027년 중동정세 · 국제유가 전망 - 투데이에너지",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yM3czZHFqb0ZWZEhkeU5ZaTI2TEJVdHROTEthNHBYSlRlX19nR1JtU2thU293NkRQV2wyUjZYc2ZZcWxMcnQ1MTJrUWhaQ2Z5ZEFoTWJORVlGTzdqVmFPMTJCQmV0cVNydTdOeU1B?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2026-12-31 19:38:39",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전월세",
+      "reason": "서울 월세 비중과 전세의 월세화, 전월세 계약 이슈가 반복됩니다.",
+      "score": 39.9,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”"
+      ],
+      "representative_article": {
+        "title": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
+        "link": "https://www.mk.co.kr/news/realestate/12247451",
+        "source": "매일경제-부동산",
+        "published_dt": "2026-12-31 20:13:19",
+        "match_score": 39.9
+      },
+      "related_articles": [
+        {
+          "title": "내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력”",
+          "link": "https://www.mk.co.kr/news/realestate/12247451",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 20:13:19",
+          "match_score": 39.9
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "서울과 수도권의 재건축 추진 및 관련 부담금이 다뤄집니다.",
+      "score": 38.91,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "반포현대 재건축부담금 174억8,000만원 부과 받았다 - 한국주택경제신문"
+      ],
+      "representative_article": {
+        "title": "반포현대 재건축부담금 174억8,000만원 부과 받았다 - 한국주택경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcjZoeEpSSUhvR0gzY19rMF90dUI4MnNTbTdoZkVQN2ppdHc2RjNRaS1EeFlzeHFzUzBzaGZkcGpFV2Z3clJmc2t0b29aUHVocVpXOExJcThxM09oaHZvLXlfalBacU4z?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-31 13:04:08",
+        "match_score": 38.91
+      },
+      "related_articles": [
+        {
+          "title": "반포현대 재건축부담금 174억8,000만원 부과 받았다 - 한국주택경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcjZoeEpSSUhvR0gzY19rMF90dUI4MnNTbTdoZkVQN2ppdHc2RjNRaS1EeFlzeHFzUzBzaGZkcGpFV2Z3clJmc2t0b29aUHVocVpXOExJcThxM09oaHZvLXlfalBacU4z?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-31 13:04:08",
+          "match_score": 38.91
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "양극화",
+      "reason": "정치권과 정부 인사들이 신년사에서 양극화 극복을 언급합니다.",
+      "score": 39.17,
+      "article_count": 3,
+      "source_count": 2,
+      "categories": [
+        "경제/거시",
+        "정치"
+      ],
+      "sample_titles": [
+        "[신년사] 李대통령 \"양극화 극복…'모두의 대통령' 통합·포용정치 앞장\"",
+        "[신년사] 韓총리 \"민생 개선과 양극화 완화에 역량 집중\"",
+        "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\""
+      ],
+      "representative_article": {
+        "title": "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\"",
+        "link": "https://www.yna.co.kr/view/AKR20261231134800002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2026-12-31 17:00:00",
+        "match_score": 39.17
+      },
+      "related_articles": [
+        {
+          "title": "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231134800002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-31 17:00:00",
+          "match_score": 39.17
+        },
+        {
+          "title": "[신년사] 韓총리 \"민생 개선과 양극화 완화에 역량 집중\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231123600001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2027-01-01 05:00:04",
+          "match_score": 38.88
+        },
+        {
+          "title": "[신년사] 李대통령 \"양극화 극복…'모두의 대통령' 통합·포용정치 앞장\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231130100001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2027-01-01 05:00:03",
+          "match_score": 30.88
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신년사",
+      "score": 92.2,
+      "article_count": 17,
+      "source_count": 8,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "오유경 식약처장 \"일상의 안심 채우고 성장의 길 넓힐 것\"",
+        "[신년사] 이병선 속초시장 \"민생경제 회복과 삶의 질 향상 집중\"",
+        "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\""
+      ],
+      "llm_candidate": false,
+      "rank": 5,
+      "representative_article": {
+        "title": "[신년사] 배경훈 \"한국, 세계적 AI 강국 확고히 자리매김하게 할 것\"",
+        "link": "https://www.yna.co.kr/view/AKR20261231132400017",
+        "source": "연합뉴스-산업",
+        "published_dt": "2027-01-01 00:00:01",
+        "match_score": 38.67
+      },
+      "related_articles": [
+        {
+          "title": "[신년사] 배경훈 \"한국, 세계적 AI 강국 확고히 자리매김하게 할 것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231132400017",
+          "source": "연합뉴스-산업",
+          "published_dt": "2027-01-01 00:00:01",
+          "match_score": 38.67
+        },
+        {
+          "title": "[신년사] 장동혁 \"무너진 법치 세우고 헌법·민주주의 수호할것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231132200001",
+          "source": "연합뉴스-정치",
+          "published_dt": "2026-12-31 16:31:44",
+          "match_score": 38.67
+        },
+        {
+          "title": "[신년사] 산업장관 \"수출 1조달러 성과, 이제 지속·상생·체감\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231136800003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-31 17:30:24",
+          "match_score": 37.67
+        },
+        {
+          "title": "[신년사] 이형일 부총리 \"양극화 극복 정조준…격차 줄이는 변곡점으로\"",
+          "link": "https://www.yna.co.kr/view/AKR20261231134800002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2026-12-31 17:00:00",
+          "match_score": 37.67
+        },
+        {
+          "title": "[2027 신년사] 산림청장 “임가 소득, 5년 내 3800만→5200만원으로 높일 것”",
+          "link": "https://www.chosun.com/economy/economy_general/2027/01/01/MVRTIZRSMQ4GCMZUGQZWGYJYMY/",
+          "source": "조선일보-경제",
+          "published_dt": "2027-01-01 00:00:00",
+          "match_score": 37.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "반도체",
+      "score": 67.0,
+      "article_count": 11,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+        "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
+        "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\" - 한국일보"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+        "link": "https://www.yna.co.kr/view/AKR20261231145500002",
+        "source": "연합뉴스-경제",
+        "published_dt": "2027-01-01 05:35:03",
+        "match_score": 37.83
+      },
+      "related_articles": [
+        {
+          "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
+          "link": "https://www.yna.co.kr/view/AKR20261231145500002",
+          "source": "연합뉴스-경제",
+          "published_dt": "2027-01-01 05:35:03",
+          "match_score": 37.83
+        },
+        {
+          "title": "전남공고, '반도체 마이스터고' 전환 추진…2029년 개교 목표",
+          "link": "https://www.yna.co.kr/view/AKR20261231116900054",
+          "source": "연합뉴스-산업",
+          "published_dt": "2026-12-31 15:42:42",
+          "match_score": 37.67
+        },
+        {
+          "title": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\" - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldkJtbVk0ZnZaTXJmX0ZsMUdtZmlyUW8yc2tEdDdqQll2SVhzS1hKQXZqYlZleUxndjBtYWl3dzlMQzFSVGxxeWxNU0hYWG1McnRFRE1aWG83d01DcE12TlNSYzFfemhPTHdUX3VB0gFzQVVfeXFMUHRaZ1dPby0zM2V4M25zYW9CcXBsUGtXQ1dYN2hYeExQRzdWOFdWZWU2UGRWOTJra2xLeG9FbWdkMERKLWtQUWdCZnh1NU5SbTZ2VGZ5dURlV3ctdkY2NGV3YzVYaWl6YkZnQnVyRWs3UWhsSQ?oc=5",
+          "source": "키워드-금리환율코스피",
+          "published_dt": "2027-01-01 04:30:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "AI 투자에 달라진 증시 판도…코스피 반도체 독주·코스닥 바이오 약화 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ia05LLWNPWWZzYTJCLVpxakxRNHBaSWpGOHpsMmp1dHgzUHcyZ1dRbjB6TUFYUGhFQW5ITWNiOU9Mcl9YQjRLQlpTSHVESHBSUDZlOXRhSXJSd3BN?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-31 14:31:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "용인엔 반도체, 새만금엔 AI센터···2027년 재계 투자 달력 보니 - 시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1U0FKWDU4dUtZYW11TW1Pb2lReEFoREVPY3hJTVNQS0dCUFRETWMycmRMcXpIbHNZUVhRRjQ5NnFoTTVJNlNDSnlTc2E4Z01IQmduWjJuM3NnT0FJeld1Q0hITjFUSjlldGVKMHppR1Q3UdIBdkFVX3lxTE5sX0lzNFc5aEtoYXhGZkdXU3g4bXVzbXc4Q0w1UDhrX0ZDTExVa25nYzhkci1aMXFoR29LUEc5Ml9QNFJFeHJ4cWR5WXVOYnRraEJZWlZHV2YyamVld0JzZHNZZU5tY0hSbVQtdURzWVpLbzd4VUE?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-31 16:23:07",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 54.8,
+      "article_count": 11,
+      "source_count": 2,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "수도권 매수 열기 식었다 … '경기 핵심지' 분당·광명·하남도 꺾여",
+        "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
+        "동탄역 롯데캐슬 실검 1위…\"동탄이 공공기관 이전과 무슨 관계길래\""
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "제주에 1조 투자한 중국 1위 부동산 회사, 어쩌다 퇴출 위기까지",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122901958.html",
+        "source": "땅집고-부동산",
+        "published_dt": "2026-12-31 10:33:15",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "제주에 1조 투자한 중국 1위 부동산 회사, 어쩌다 퇴출 위기까지",
+          "link": "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122901958.html",
+          "source": "땅집고-부동산",
+          "published_dt": "2026-12-31 10:33:15",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 천호동아하이빌 59.98㎡ 9억원 거래… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12246701",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 09:39:29",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 오류동 삼천리 59.73㎡ 7억 1천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12246700",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 09:39:19",
+          "match_score": 37.49
+        },
+        {
+          "title": "성북구 길음뉴타운경남아너스빌 59.59㎡ 9억 2500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12246698",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 09:39:19",
+          "match_score": 37.49
+        },
+        {
+          "title": "성동구 왕십리KCC스위첸 84.897㎡ 16억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12246697",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 09:39:19",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 49.9,
+      "article_count": 10,
+      "source_count": 3,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "일산 재건축 2027년 지정 물량 31,012가구, 구역별 유불리 총정리 — 아파트 22개 구역 대지 여유 순위와 지정이 1년 늦어질 때 분담금 차이 - 네이버 프리미엄콘텐츠",
+        "전국 아파트 매매가격 보합… 서울 0.08% 하락, 전세는 0.04% 상승 - 포인트데일리",
+        "2026년 대구 아파트 가격 하락 폭 축소...전세는 상승 전환 - Tbc.co.kr"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "일산 재건축 2027년 지정 물량 31,012가구, 구역별 유불리 총정리 — 아파트 22개 구역 대지 여유 순위와 지정이 1년 늦어질 때 분담금 차이 - 네이버 프리미엄콘텐츠",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lVGdwZDlhZnR6Z3l2bXhybFlFOFRkY2VZQkEyUFVkaHVGVGFvd2xuLUtpQjNNM3Y5SEpiTVBoS1hGNHhPSWthQnlteEdTWnppS2tyLXBLRzFBa0dTRlZTYTVTV0ZzWlRTVXR0clVMOC1OUW1oeE11WWVhaDI?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2026-12-31 22:11:19",
+        "match_score": 38.01
+      },
+      "related_articles": [
+        {
+          "title": "일산 재건축 2027년 지정 물량 31,012가구, 구역별 유불리 총정리 — 아파트 22개 구역 대지 여유 순위와 지정이 1년 늦어질 때 분담금 차이 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lVGdwZDlhZnR6Z3l2bXhybFlFOFRkY2VZQkEyUFVkaHVGVGFvd2xuLUtpQjNNM3Y5SEpiTVBoS1hGNHhPSWthQnlteEdTWnppS2tyLXBLRzFBa0dTRlZTYTVTV0ZzWlRTVXR0clVMOC1OUW1oeE11WWVhaDI?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-31 22:11:19",
+          "match_score": 38.01
+        },
+        {
+          "title": "[단독] 시세없는 ‘나홀로 아파트’…저축은행서도 주담대 쉬워진다",
+          "link": "https://www.mk.co.kr/news/economy/12246721",
+          "source": "매일경제-경제",
+          "published_dt": "2026-12-31 10:01:18",
+          "match_score": 37.66
+        },
+        {
+          "title": "하락세 서울 아파트 더 싸게 … 경매로 내 집 마련 기회 열렸다",
+          "link": "https://www.mk.co.kr/news/realestate/12246942",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 14:54:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "청담동 PH129 195억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12246696",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 09:39:18",
+          "match_score": 37.49
+        },
+        {
+          "title": "전국 아파트 매매가격 보합… 서울 0.08% 하락, 전세는 0.04% 상승 - 포인트데일리",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlQjNsMEtlTWR1b0tiQV9mVmJZMklySEVLTnFMSFhwa3Z3LTNTUGI3VkJ1dUVTME9vNHhpTHROaE5qcF9yS1FoeGpBdDN0SkdIMEItZlM0Nk0yVkdOamVXbWlKZ2ZNbG5ZZ2NjT0l0ME_SAXRBVV95cUxQblZLY1o4ei1UY1NNcHQ4RjZwNkVYdm1kQldlZm40T2pQVTJtNEN0RzI5M0lmNEtBVjBOMndnc0UzbkZLaGY5d2xYc1hGejRPbjhJSTE3Wmd4QVFCcWpYWFppV1YxWFI4LWlCM1IxSTY5NEduZw?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2026-12-31 22:56:06",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "수도권",
+      "score": 32.8,
+      "article_count": 7,
+      "source_count": 4,
+      "categories": [
+        "국제",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "[2027 신년기획] 차준택 인천 부평구청장, 굴포천 복원·GTX-B 연계로 수도권 중심도시 도약 - 에너지경제신문",
+        "공공기관 1차 지방이전 빚만 5천억 … 2차 땐 어쩌나",
+        "수도권 매수 열기 식었다 … '경기 핵심지' 분당·광명·하남도 꺾여"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "[2027 신년기획] 차준택 인천 부평구청장, 굴포천 복원·GTX-B 연계로 수도권 중심도시 도약 - 에너지경제신문",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TVZSc21tNVlQdWM0Y1dMYV9IR3AxelEzTlFXa3YwWk5EVUgtazBpbFVwbW5Nemt1T1FhZi1tbTEweTVxSjlPU21KckdpcTVOZF9rcll5Q28tWjA?oc=5",
+        "source": "키워드-부동산정책",
+        "published_dt": "2027-01-01 02:07:20",
+        "match_score": 38.71
+      },
+      "related_articles": [
+        {
+          "title": "[2027 신년기획] 차준택 인천 부평구청장, 굴포천 복원·GTX-B 연계로 수도권 중심도시 도약 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TVZSc21tNVlQdWM0Y1dMYV9IR3AxelEzTlFXa3YwWk5EVUgtazBpbFVwbW5Nemt1T1FhZi1tbTEweTVxSjlPU21KckdpcTVOZF9rcll5Q28tWjA?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2027-01-01 02:07:20",
+          "match_score": 38.71
+        },
+        {
+          "title": "수도권 매수 열기 식었다 … '경기 핵심지' 분당·광명·하남도 꺾여",
+          "link": "https://www.mk.co.kr/news/realestate/12247198",
+          "source": "매일경제-부동산",
+          "published_dt": "2026-12-31 17:09:55",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "삼성전자",
+      "score": 34.6,
+      "article_count": 7,
+      "source_count": 4,
+      "categories": [
+        "기업/산업",
+        "부동산"
+      ],
+      "sample_titles": [
+        "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
+        "[2027 증시 대전망④] 삼성전자·SK하이닉스 다음은?…2027년 증시에서 증권가가 주목하는 업종 - 데일리25",
+        "“대학 졸업장 없어도 모신다”…삼성이 연봉 1억2800만원 내건 '이 직업'"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "[2027 증시 대전망④] 삼성전자·SK하이닉스 다음은?…2027년 증시에서 증권가가 주목하는 업종 - 데일리25",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04YWhKRlktYUxtS0pCc2pGbkVxampuNGFQZENteDNBSnFraTBGb1RuSDR6M2gzNWNzNHh5MVdUTzZNNjk4SHgxOHF3SzMxckxfWHRhMW5CZGdZNmt4S3pKSVo5dUN1SHhwSEJxQ2Z3?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2026-12-31 17:10:00",
+        "match_score": 36.96
+      },
+      "related_articles": [
+        {
+          "title": "[2027 증시 대전망④] 삼성전자·SK하이닉스 다음은?…2027년 증시에서 증권가가 주목하는 업종 - 데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04YWhKRlktYUxtS0pCc2pGbkVxampuNGFQZENteDNBSnFraTBGb1RuSDR6M2gzNWNzNHh5MVdUTzZNNjk4SHgxOHF3SzMxckxfWHRhMW5CZGdZNmt4S3pKSVo5dUN1SHhwSEJxQ2Z3?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-31 17:10:00",
+          "match_score": 36.96
+        },
+        {
+          "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-31 16:39:54",
+          "match_score": 36.96
+        },
+        {
+          "title": "[2026 재계 결산①] 삼성전자, AI 반도체로 실적 신기록…로봇·공조로 미래 확장 - 더트래커",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4dTNzcXliNHMtYmU3a3ZtTVNpRC1NMXQ1OEpja184QlBYYkliNHZYTllMQjgwSTBua2RzTFZLc3JlNEhiNnFjcERzRUJvcnd5UFl5b1lzbV8?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2026-12-31 14:10:52",
+          "match_score": 36.96
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
