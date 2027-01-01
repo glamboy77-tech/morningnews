@@ -1,0 +1,520 @@
+{
+  "timestamp": "2027-01-02T06:02:45.861904",
+  "date": "20270102",
+  "data": [
+    {
+      "keyword": "반도체",
+      "reason": "수출 기록과 생산 준비, 가격·시장 이슈가 함께 언급됐습니다.",
+      "score": 39.36,
+      "article_count": 6,
+      "source_count": 4,
+      "categories": [
+        "경제/거시",
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
+        "12월 반도체 수출 사상 첫 700억 달러 돌파 - 부산일보",
+        "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파"
+      ],
+      "representative_article": {
+        "title": "SK하이닉스, HBM 생산 준비 '착착'…용인반도체클러스터 용수 공급 개시 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQXpMallEdllJSXFjQ1FESW5KNmg2RHNZUl9CYzZrd1Rka3ZZVEVmVWo0MmJFY0lRelRMbEd1WlF2UC1jd2h4X0lFRlFVMksxVWhrOC1B?oc=5",
+        "source": "키워드-반도체AI",
+        "published_dt": "2027-01-01 13:30:03",
+        "match_score": 39.36
+      },
+      "related_articles": [
+        {
+          "title": "SK하이닉스, HBM 생산 준비 '착착'…용인반도체클러스터 용수 공급 개시 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQXpMallEdllJSXFjQ1FESW5KNmg2RHNZUl9CYzZrd1Rka3ZZVEVmVWo0MmJFY0lRelRMbEd1WlF2UC1jd2h4X0lFRlFVMksxVWhrOC1B?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2027-01-01 13:30:03",
+          "match_score": 39.36
+        },
+        {
+          "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
+          "link": "https://www.mk.co.kr/news/economy/12247820",
+          "source": "매일경제-경제",
+          "published_dt": "2027-01-01 17:25:19",
+          "match_score": 38.86
+        },
+        {
+          "title": "12월 반도체 수출 사상 첫 700억 달러 돌파 - 부산일보",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GdENsR0w0SEVDcFZWYnM3bHEweDNXcWEzSXdYTGZ1M2FXVkFGWFJrelE1N1pXQXJkaWJHTWM5dk0yNkp2cXJ6NWxtdVh4UW94WXVUMm1XOXIxQkdYUEhoSmlnWDhxVF82RXNMN05TU3pwdURtbzVvRHJLSVY?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2027-01-01 15:06:11",
+          "match_score": 38.16
+        },
+        {
+          "title": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다 - 더트래커",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Hb1ctM1RSOXpiaU5rZFFuQ0Q1N2dYT1F4Nl9OVGw3N1NFMWJ2eTllOURSMGdLSDdmSHZaRE5xNVRKZlByYXZ0Tk5meWxZUDI0NU10YkNBOVc?oc=5",
+          "source": "키워드-반도체AI",
+          "published_dt": "2027-01-01 10:37:52",
+          "match_score": 38.16
+        },
+        {
+          "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+          "link": "https://www.etnews.com/20270101000055",
+          "source": "전자신문",
+          "published_dt": "2027-01-01 10:53:36",
+          "match_score": 37.79
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 1,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "국제유",
+      "reason": "유가 급등과 하락 전망, 가격 통제 완화가 보도됐습니다.",
+      "score": 40.56,
+      "article_count": 4,
+      "source_count": 2,
+      "categories": [
+        "경제/거시"
+      ],
+      "sample_titles": [
+        "[뉴욕증시 주간전망] 고용지표·금리 인상·국제유가 주목 - 더페어",
+        "올해 국제유가 하락 전망…브렌트유 80달러 초반대 예상 - www.ebn.co.kr",
+        "새해부터 휘발유 최고가격제 해제… 국제유가 안정에 가격 통제 완화 - 데일리중앙"
+      ],
+      "representative_article": {
+        "title": "새해부터 휘발유 최고가격제 해제… 국제유가 안정에 가격 통제 완화 - 데일리중앙",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MNmw4bU0tbU1ZTnhCNUdlcjdoYmVySjloXzBmLWFITEhIcmx0MWs0czc0SDBnYU91di15ZzgzbzJqRGpnQ0EwV2ViMjRJUHNEbmhLM2FZeDY2cEowampNOHBiVzhSTmRkNTNUWmpn?oc=5",
+        "source": "키워드-에너지물가",
+        "published_dt": "2027-01-01 17:14:00",
+        "match_score": 40.56
+      },
+      "related_articles": [
+        {
+          "title": "새해부터 휘발유 최고가격제 해제… 국제유가 안정에 가격 통제 완화 - 데일리중앙",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MNmw4bU0tbU1ZTnhCNUdlcjdoYmVySjloXzBmLWFITEhIcmx0MWs0czc0SDBnYU91di15ZzgzbzJqRGpnQ0EwV2ViMjRJUHNEbmhLM2FZeDY2cEowampNOHBiVzhSTmRkNTNUWmpn?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2027-01-01 17:14:00",
+          "match_score": 40.56
+        },
+        {
+          "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+          "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+          "source": "연합뉴스-경제",
+          "published_dt": "2027-01-01 09:48:07",
+          "match_score": 38.88
+        },
+        {
+          "title": "[뉴욕증시 주간전망] 고용지표·금리 인상·국제유가 주목 - 더페어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pOFJydTJrbVF6bnljTDBrb2M4RHJObnZyUXY5Ry1qNEd3Vmt3eEpHVF8zcUpzVWNHUU9UTk40SFF1TkpadE5rMERtZWIzODE4YmdPbi1ROWZGM3J1YV81ckxjYVktdjF0TmUtbzZKMlXSAXRBVV95cUxOMy1TTXo4a09MeGhJa000RmtIbTBacmdXbnBXOUhmcDJFSGNXMm9NeFdDTWhLUHZHdWZTaVdJM3ZFTkQxcHNDamNsVFV1c1lhdWc3R3dRUEVWd1MtLTBwenJRZEZqakhBNmd3LW1QZXVHNHFrLQ?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2027-01-02 00:00:00",
+          "match_score": 38.16
+        },
+        {
+          "title": "올해 국제유가 하락 전망…브렌트유 80달러 초반대 예상 - www.ebn.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80MWUtcTljNi1IcERQcUM5bGpQdFFBSWlsdFJrSXVzSHJScG5rdHJoNDFJc1BMR3NNeUxtR2NlMUJ6emZkQVloM0t6R3AwWXYyUmIzSWpRWkE1dXlxbkZSYjF1aUpXd2ZX?oc=5",
+          "source": "키워드-에너지물가",
+          "published_dt": "2027-01-01 18:03:20",
+          "match_score": 38.16
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 2,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "재건축",
+      "reason": "재건축 부담금과 비용, 사업 추진 관련 소식이 이어졌습니다.",
+      "score": 39.59,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요"
+      ],
+      "representative_article": {
+        "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+        "link": "https://www.mk.co.kr/news/realestate/12247843",
+        "source": "매일경제-부동산",
+        "published_dt": "2027-01-01 17:33:25",
+        "match_score": 39.59
+      },
+      "related_articles": [
+        {
+          "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+          "link": "https://www.mk.co.kr/news/realestate/12247843",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 17:33:25",
+          "match_score": 39.59
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 3,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "전세대출",
+      "reason": "실거주 요건 강화와 전세보증 위험 관련 기사가 나왔습니다.",
+      "score": 38.86,
+      "article_count": 1,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화"
+      ],
+      "representative_article": {
+        "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+        "link": "https://www.mk.co.kr/news/economy/12247626",
+        "source": "매일경제-경제",
+        "published_dt": "2027-01-01 09:00:45",
+        "match_score": 38.86
+      },
+      "related_articles": [
+        {
+          "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+          "link": "https://www.mk.co.kr/news/economy/12247626",
+          "source": "매일경제-경제",
+          "published_dt": "2027-01-01 09:00:45",
+          "match_score": 38.86
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 4,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "개인정보",
+      "reason": "기업과 대학 등에서 개인정보 유출·보호 이슈가 보도됐습니다.",
+      "score": 39.9,
+      "article_count": 3,
+      "source_count": 3,
+      "categories": [
+        "기업/산업"
+      ],
+      "sample_titles": [
+        "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
+        "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+        "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”"
+      ],
+      "representative_article": {
+        "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+        "link": "https://www.etnews.com/20270101000088",
+        "source": "전자신문",
+        "published_dt": "2027-01-01 14:38:34",
+        "match_score": 39.9
+      },
+      "related_articles": [
+        {
+          "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+          "link": "https://www.etnews.com/20270101000088",
+          "source": "전자신문",
+          "published_dt": "2027-01-01 14:38:34",
+          "match_score": 39.9
+        },
+        {
+          "title": "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
+          "link": "https://www.yna.co.kr/view/AKR20270101044700061",
+          "source": "연합뉴스-산업",
+          "published_dt": "2027-01-01 14:04:17",
+          "match_score": 38.88
+        },
+        {
+          "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
+          "link": "https://www.chosun.com/economy/industry-company/2027/01/01/GI4DQNRYME2TOZLBGI4GCNZUMQ/",
+          "source": "조선일보-경제",
+          "published_dt": "2027-01-01 20:41:37",
+          "match_score": 38.5
+        }
+      ],
+      "llm_candidate": true,
+      "rank": 5,
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "지난해",
+      "score": 65.6,
+      "article_count": 19,
+      "source_count": 6,
+      "categories": [
+        "경제/거시",
+        "국제",
+        "기업/산업",
+        "정치"
+      ],
+      "sample_titles": [
+        "北, 대규모 신년 행사 개최… 김정은 “국력 한층 높아졌다”",
+        "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
+        "전기차 稅혜택 193만원 줄어든다"
+      ],
+      "llm_candidate": false,
+      "rank": 6,
+      "representative_article": {
+        "title": "지난해 수출 1조1931억달러 신기록",
+        "link": "https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/",
+        "source": "조선일보-경제",
+        "published_dt": "2027-01-02 00:56:00",
+        "match_score": 28.3
+      },
+      "related_articles": [
+        {
+          "title": "지난해 수출 1조1931억달러 신기록",
+          "link": "https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/",
+          "source": "조선일보-경제",
+          "published_dt": "2027-01-02 00:56:00",
+          "match_score": 28.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "신년사",
+      "score": 79.0,
+      "article_count": 14,
+      "source_count": 6,
+      "categories": [
+        "국제",
+        "기업/산업",
+        "부동산",
+        "정치"
+      ],
+      "sample_titles": [
+        "[신년사] 진보당 김종훈 \"독자적 진보정치로 사회개혁 주도\"",
+        "[신년사] 개혁신당 이기인 \"탄핵정치 멈춰세워 국민 일상 지킬 것\"",
+        "[신년사] 방사청장 \"핵추진잠수함 빈틈없이 관리…K-방산 제2의 도약\""
+      ],
+      "llm_candidate": false,
+      "rank": 7,
+      "representative_article": {
+        "title": "[신년사] 방사청장 \"핵추진잠수함 빈틈없이 관리…K-방산 제2의 도약\"",
+        "link": "https://www.yna.co.kr/view/AKR20270101022100504",
+        "source": "연합뉴스-정치",
+        "published_dt": "2027-01-01 08:41:41",
+        "match_score": 37.83
+      },
+      "related_articles": [
+        {
+          "title": "[신년사] 방사청장 \"핵추진잠수함 빈틈없이 관리…K-방산 제2의 도약\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101022100504",
+          "source": "연합뉴스-정치",
+          "published_dt": "2027-01-01 08:41:41",
+          "match_score": 37.83
+        },
+        {
+          "title": "[이기재 양천구청장 신년사] 철도망·재건축 결실 모아 ‘양천 2.0’ 시대 열 것 - 시정일보",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZUZGY2FsX3FxclFkaTBNX0NOcXVhWnpwVGlINXc3M3V6anVUeXRUQjYtUGFNR05rUjRIUzFXSUE0bjVNTmg2US1WRmExZUUteldJZTZZOFAtdFZnbFJfdHNDYTh5QU8zUmlN?oc=5",
+          "source": "키워드-부동산정책",
+          "published_dt": "2027-01-01 12:20:00",
+          "match_score": 37.71
+        },
+        {
+          "title": "[신년사] 보훈장관 \"독립·호국·민주 아우르는 통합의 보훈 실현\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101031400504",
+          "source": "연합뉴스-정치",
+          "published_dt": "2027-01-01 10:10:37",
+          "match_score": 37.67
+        },
+        {
+          "title": "[신년사] 두산 박정원 \"적기 투자로 AI 시대 성장 기반 강화\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101031700003",
+          "source": "연합뉴스-산업",
+          "published_dt": "2027-01-01 10:13:56",
+          "match_score": 37.67
+        },
+        {
+          "title": "李, 신년사서 “함께 도약하는 K성장 시대로”",
+          "link": "https://www.chosun.com/politics/politics_general/2027/01/02/XVHD4DLGTNFEJMPB3F4NK5BGSE/",
+          "source": "조선일보-정치",
+          "published_dt": "2027-01-02 00:49:00",
+          "match_score": 29.3
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "아파트",
+      "score": 49.1,
+      "article_count": 10,
+      "source_count": 5,
+      "categories": [
+        "국제",
+        "부동산"
+      ],
+      "sample_titles": [
+        "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+        "노도강도 ‘평균월세 100만원’ 시대로…용산 286만원, 중랑 102만원",
+        "“그런 아파트를 왜 사요?” 196명 중 1명 청약 … 17년 뒤 290억 된 ‘성수 대장’"
+      ],
+      "llm_candidate": false,
+      "rank": 8,
+      "representative_article": {
+        "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+        "link": "https://www.mk.co.kr/news/economy/12247626",
+        "source": "매일경제-경제",
+        "published_dt": "2027-01-01 09:00:45",
+        "match_score": 37.66
+      },
+      "related_articles": [
+        {
+          "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+          "link": "https://www.mk.co.kr/news/economy/12247626",
+          "source": "매일경제-경제",
+          "published_dt": "2027-01-01 09:00:45",
+          "match_score": 37.66
+        },
+        {
+          "title": "“그런 아파트를 왜 사요?” 196명 중 1명 청약 … 17년 뒤 290억 된 ‘성수 대장’",
+          "link": "https://www.mk.co.kr/news/realestate/12247733",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-02 04:30:00",
+          "match_score": 37.49
+        },
+        {
+          "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247660",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "강남구 압구정동 현대7차 69억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247653",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:18",
+          "match_score": 37.49
+        },
+        {
+          "title": "노원구 삼익4단지아파트 39.6㎡ 4억 8천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247655",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:18",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "부동산",
+      "score": 53.5,
+      "article_count": 9,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "‘스타일난다 신화’ 김소희, 이번엔 성수동 빌딩 매입…부동산 자산만 무려",
+        "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+        "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 9,
+      "representative_article": {
+        "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12247660",
+        "source": "매일경제-부동산",
+        "published_dt": "2027-01-01 10:49:28",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247660",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247659",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247658",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 염창동 삼성한마음 84.87㎡ 12억 3천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247657",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "강남구 압구정동 현대7차 69억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247653",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:18",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    },
+    {
+      "keyword": "MAI",
+      "score": 48.5,
+      "article_count": 8,
+      "source_count": 1,
+      "categories": [
+        "부동산"
+      ],
+      "sample_titles": [
+        "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+        "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
+        "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]"
+      ],
+      "llm_candidate": false,
+      "rank": 10,
+      "representative_article": {
+        "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://www.mk.co.kr/news/realestate/12247660",
+        "source": "매일경제-부동산",
+        "published_dt": "2027-01-01 10:49:28",
+        "match_score": 37.49
+      },
+      "related_articles": [
+        {
+          "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247660",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247659",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247658",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "강서구 염창동 삼성한마음 84.87㎡ 12억 3천만원… 최근 3년 신고가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247657",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:28",
+          "match_score": 37.49
+        },
+        {
+          "title": "강남구 압구정동 현대7차 69억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+          "link": "https://www.mk.co.kr/news/realestate/12247653",
+          "source": "매일경제-부동산",
+          "published_dt": "2027-01-01 10:49:18",
+          "match_score": 37.49
+        }
+      ],
+      "ranking_mode": "llm_linked"
+    }
+  ]
+}
